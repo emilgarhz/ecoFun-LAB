@@ -589,7 +589,10 @@ function render() {
   document.getElementById('main').innerHTML = view[v]();
   document.getElementById('foot').innerHTML = `<strong>${document.querySelector('.logo svg').outerHTML}<span>ECO<i>FUN</i></span></strong><p>${t('lab')}</p><small>ENES Unidad Morelia · Universidad Nacional Autónoma de México</small>`;
   /* contador: un solo elemento para no sumar visitas al cambiar de pestaña; solo en el sitio publicado */
-  if (location.hostname.endsWith('github.io')) { if (!window.hitsImg) { hitsImg = new Image(); hitsImg.className = 'hits'; hitsImg.alt = 'visitas'; hitsImg.onerror = () => hitsImg.remove(); hitsImg.src = 'https://hits.sh/emilgarhz.github.io/ecoFun-LAB.svg?label=visitas&color=3f6b3e&labelColor=2a3a26&style=flat-square'; } document.getElementById('foot').append(hitsImg); }
+  if (location.hostname.endsWith('github.io')) {
+    if (!window.hitsImg) { const im = new Image(); im.className = 'hits'; im.alt = 'visitas'; im.onerror = () => im.remove(); im.src = 'https://hits.sh/emilgarhz.github.io/ecoFun-LAB.svg?label=visitas&color=3f6b3e&labelColor=2a3a26&style=flat-square'; window.hitsImg = im; }
+    document.getElementById('foot').append(window.hitsImg);
+  }
   demos(); wire();
   const target = sub && document.getElementById('p-' + sub);
   if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
