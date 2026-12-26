@@ -228,11 +228,6 @@ content:
                 fields:
                   - { name: nombre, label: "Nombre", type: string }
                   - { name: url, label: "Dirección (https://…)", type: string }
-          - { name: cartel, label: "Cartel de reclutamiento (vacío = no se muestra)", type: image }
-          - { name: cartel_titulo_es, label: "Título del cartel (español)", type: string }
-          - { name: cartel_titulo_en, label: "Título del cartel (inglés)", type: string }
-          - { name: cartel_titulo_pt, label: "Título del cartel (portugués)", type: string }
-          - { name: cartel_titulo_fr, label: "Título del cartel (francés)", type: string }
           - name: actividades
             label: "Actividades"
             type: object
