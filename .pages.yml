@@ -272,7 +272,8 @@ content:
             fields:
               - { name: semestre, label: "Semestre UNAM (ej. 2027-2)", type: string }
               - { name: abierta, label: "¿Abierta? (apagado = cerrada)", type: boolean }
-              - { name: cartel, label: "Cartel", type: image }
+              - { name: cartel, label: "Cartel (español)", type: image }
+              - { name: cartel_en, label: "Cartel en inglés (opcional; se ve en EN, PT y FR)", type: image }
               - { name: formulario, label: "Enlace a Google Forms (opcional; vacío = formulario de la página)", type: string }
           - { name: modalidades_es, label: "Modalidades (español)", type: string, list: true }
           - { name: modalidades_en, label: "Modalidades (inglés)", type: string, list: true }

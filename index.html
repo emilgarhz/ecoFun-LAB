@@ -668,7 +668,8 @@ function applyForm(c) {
 function calls(o) {
   const a = AP[lang];
   return list(o.convocatorias).map(c => { const open = c.abierta === true, name = `${a.s} ${esc(c.semestre)}`;
-    const img = c.cartel ? `<a class="poster" href="${src(c.cartel)}" target="_blank" rel="noopener" aria-label="${a.ver}"><img src="${src(c.cartel)}" alt="${a.ver}: ${name}" width="1240" height="1754" loading="lazy"></a>` : '';
+    const pic = lang !== 'es' && c.cartel_en ? c.cartel_en : c.cartel;
+    const img = pic ? `<a class="poster" href="${src(pic)}" target="_blank" rel="noopener" aria-label="${a.ver}"><img src="${src(pic)}" alt="${a.ver}: ${name}" width="1240" height="1754" loading="lazy"></a>` : '';
     return `<details class="acc sem${open?'':' off'}"><summary><strong>${name}</strong><span>${open?a.ab:a.ce}</span></summary><div class="body">${img}${open?`<details class="acc fill"><summary><strong>${a.fill}</strong></summary><div class="body">${applyForm(c)}</div></details>`:''}</div></details>`; }).join('');
 }
 function grad(o) {

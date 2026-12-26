@@ -1262,7 +1262,8 @@
    {
     "semestre": "2027-2",
     "abierta": true,
-    "cartel": "fotos/cartel-2027-2.webp",
+    "cartel": "fotos/cartel-pared-es.webp",
+    "cartel_en": "fotos/cartel-pared-en.webp",
     "formulario": ""
    }
   ],
