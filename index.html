@@ -194,7 +194,7 @@ main[data-v] .title{background-color:var(--ink)}main[data-v] .join .title{backgr
 .tesis{list-style:none;padding:0;margin:0}.tesis li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}.tesis li>b{font-size:1.25rem;color:var(--azul)}.tesis li div{display:flex;flex-direction:column;gap:3px}.tesis small{opacity:.75}.tesis .rol{font-style:normal;color:var(--verde);font-weight:600}
 .gal{padding-bottom:0!important}.gal .lead{max-width:52ch;margin-bottom:34px}
 .pano{overflow-x:auto;height:min(58vh,520px);min-height:260px;cursor:grab;clip-path:polygon(0 4%,23% 0,52% 3%,79% 0,100% 5%,100% 96%,74% 100%,46% 97%,19% 100%,0 95%)}
-.pano img{height:100%;width:auto;max-width:none;display:block}.panocap{margin-top:8px}
+.pano{scrollbar-width:none;touch-action:pan-x pan-y}.pano::-webkit-scrollbar{display:none}.pano img{height:100%;width:auto;max-width:none;display:block;user-select:none}body[data-v=galeria]{--acc:#002B5C}.panocap{margin-top:8px}
 .gtabs{display:flex;flex-wrap:wrap;gap:10px;margin:56px 0 28px}
 .gtabs button{font:700 14px 'EF',sans-serif;text-transform:uppercase;border:0;background:rgba(0,43,92,.08);color:var(--azul);padding:12px 20px;cursor:pointer;clip-path:polygon(3% 8%,55% 0,100% 6%,96% 94%,40% 100%,0 90%)}
 .gtabs button[aria-pressed=true]{background:var(--azul);color:#fff}
@@ -758,7 +758,8 @@ function galInit() {
   galIO?.disconnect();
   const v = document.querySelector('.gfondo video');
   if (v && !matchMedia('(prefers-reduced-motion: reduce)').matches) { galIO = new IntersectionObserver(([e]) => e.isIntersecting ? v.play().catch(()=>{}) : v.pause()); galIO.observe(v); }
-  const p = document.querySelector('.pano'); if (p) { const im = p.querySelector('img'), mid = () => p.scrollLeft = (p.scrollWidth - p.clientWidth) / 2; im.complete ? mid() : im.onload = mid; }
+  const p = document.querySelector('.pano'); if (p) { const im = p.querySelector('img'), mid = () => p.scrollLeft = (p.scrollWidth - p.clientWidth) / 2; im.complete ? mid() : im.onload = mid;
+    im.draggable = false; p.onpointerdown = e => { if (e.pointerType !== 'mouse') return; let x = e.clientX; p.setPointerCapture(e.pointerId); p.onpointermove = m => { p.scrollLeft -= m.clientX - x; x = m.clientX; }; p.onpointerup = p.onpointercancel = () => p.onpointermove = null; }; }
 }
 document.addEventListener('click', e => {
   const tab = e.target.closest('[data-tab]'), ph = e.target.closest('[data-gal]');
