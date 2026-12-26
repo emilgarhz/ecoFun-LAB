@@ -451,7 +451,7 @@ function coGraph(works, since, min) {
 /* Disposición por fuerzas con semilla fija: los dos tutores anclan, lo compartido queda en medio */
 function coLayout(G, width) {
   const wide = width > 640, r = rnd(11); r();
-  const short = s => { const z = String(s).trim().split(/\s+/); return z.length < 2 ? z[0] : z[0][0] + '. ' + z.slice(1).filter(x => !/^[A-Z]\.?$/.test(x)).join(' '); };
+  const short = s => { const z = String(s).trim().split(/\s+/); const end = z[z.length-1]; return z.length < 2 ? z[0] : z[0][0] + '. ' + (/[-\u2010]/.test(end) ? end : z.slice(1).filter(x => !/^[A-Z]\.?$/.test(x)).join(' ')); };
   const few = G.nodes.length <= (wide ? 45 : 32);
   const N = G.nodes.map(p => { const lab = few || p.n >= (wide ? 3 : 4), rad = 5 + 3*Math.sqrt(p.n), text = short(p.name);
     return {p, rad, lab, text, w: lab ? Math.max(rad*2, text.length*5.9) + 6 : rad*2 + 5, h: rad*2 + (lab ? 15 : 5)}; });
