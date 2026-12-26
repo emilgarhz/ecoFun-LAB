@@ -1599,7 +1599,9 @@
     "titulo_es": "",
     "titulo_en": "",
     "lugar": "Guerrero",
-    "proyecto": ""
+    "proyecto": "mangrove",
+    "pano360": "fotos/galeria/pano360.webp",
+    "r": 2.909
    },
    {
     "n": 15,
@@ -1608,25 +1610,21 @@
     "titulo_es": "",
     "titulo_en": "",
     "lugar": "Jalisco",
-    "proyecto": ""
+    "proyecto": "mangrove",
+    "r": 1.778
    },
    {
-    "n": 25,
-    "grupo": "manglar",
-    "archivo": "fotos/galeria/g25.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "Jalisco",
-    "proyecto": ""
-   },
-   {
-    "n": 24,
-    "grupo": "manglar",
-    "archivo": "fotos/galeria/g24.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "Jalisco",
-    "proyecto": ""
+    "n": 31,
+    "grupo": "video",
+    "archivo": "fotos/galeria/v31.webp",
+    "titulo_es": "Muestreando encinos arbustivos en la periferia de Morelia.",
+    "titulo_en": "Sampling shrub oaks on the outskirts of Morelia.",
+    "lugar": "Morelia, Michoacán",
+    "proyecto": "quercus",
+    "video": "fotos/galeria/v31.mp4",
+    "titulo_pt": "Amostrando carvalhos arbustivos na periferia de Morelia.",
+    "titulo_fr": "Échantillonnage de chênes arbustifs en périphérie de Morelia.",
+    "r": 1.778
    },
    {
     "n": 13,
@@ -1635,16 +1633,18 @@
     "titulo_es": "",
     "titulo_en": "",
     "lugar": "Guerrero",
-    "proyecto": ""
+    "proyecto": "mangrove",
+    "r": 0.75
    },
    {
-    "n": 5,
+    "n": 25,
     "grupo": "manglar",
-    "archivo": "fotos/galeria/g05.webp",
+    "archivo": "fotos/galeria/g25.webp",
     "titulo_es": "",
     "titulo_en": "",
-    "lugar": "Sonora",
-    "proyecto": ""
+    "lugar": "Jalisco",
+    "proyecto": "mangrove",
+    "r": 0.75
    },
    {
     "n": 22,
@@ -1653,79 +1653,82 @@
     "titulo_es": "",
     "titulo_en": "",
     "lugar": "Sonora",
-    "proyecto": ""
+    "proyecto": "mangrove",
+    "r": 1.333
    },
    {
-    "n": 14,
-    "grupo": "paisaje",
-    "archivo": "fotos/galeria/g14.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "",
-    "proyecto": ""
-   },
-   {
-    "n": 23,
-    "grupo": "paisaje",
-    "archivo": "fotos/galeria/g23.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "",
-    "proyecto": ""
-   },
-   {
-    "n": 18,
-    "grupo": "paisaje",
-    "archivo": "fotos/galeria/g18.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "",
-    "proyecto": ""
-   },
-   {
-    "n": 17,
-    "grupo": "paisaje",
-    "archivo": "fotos/galeria/g17.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "",
-    "proyecto": ""
-   },
-   {
-    "n": 10,
-    "grupo": "paisaje",
-    "archivo": "fotos/galeria/g10.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "Jalisco",
-    "proyecto": ""
+    "n": 4,
+    "grupo": "video",
+    "archivo": "fotos/galeria/v04.webp",
+    "titulo_es": "Muestreando con dron encinos enanos.",
+    "titulo_en": "Surveying dwarf oaks by drone.",
+    "lugar": "Lagunillas, Michoacán",
+    "proyecto": "dwarfoak",
+    "video": "fotos/galeria/v04.mp4",
+    "vertical": true,
+    "titulo_pt": "Amostrando carvalhos anões com drone.",
+    "titulo_fr": "Échantillonnage de chênes nains par drone.",
+    "r": 0.562
    },
    {
     "n": 16,
     "grupo": "campo",
     "archivo": "fotos/galeria/g16.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "",
-    "proyecto": ""
+    "titulo_es": "Midiendo potencial hídrico a mediodía.",
+    "titulo_en": "Measuring midday water potential.",
+    "lugar": "Morelia, Michoacán",
+    "proyecto": "quercus",
+    "titulo_pt": "Medindo o potencial hídrico ao meio-dia.",
+    "titulo_fr": "Mesure du potentiel hydrique à midi.",
+    "r": 0.75
    },
    {
     "n": 21,
     "grupo": "campo",
     "archivo": "fotos/galeria/g21.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "",
-    "proyecto": ""
+    "titulo_es": "Muestreamos encinos con dron.",
+    "titulo_en": "Surveying oaks by drone.",
+    "lugar": "Morelia, Michoacán",
+    "proyecto": "quercus",
+    "titulo_pt": "Amostrando carvalhos com drone.",
+    "titulo_fr": "Échantillonnage des chênes par drone.",
+    "r": 0.75
    },
    {
-    "n": 20,
-    "grupo": "campo",
-    "archivo": "fotos/galeria/g20.webp",
+    "n": 24,
+    "grupo": "manglar",
+    "archivo": "fotos/galeria/g24.webp",
     "titulo_es": "",
     "titulo_en": "",
-    "lugar": "Guerrero",
-    "proyecto": ""
+    "lugar": "Jalisco",
+    "proyecto": "mangrove",
+    "r": 1.778
+   },
+   {
+    "n": 6,
+    "grupo": "video",
+    "archivo": "fotos/galeria/v06.webp",
+    "titulo_es": "Un día normal en campo buscando poblaciones de encinos enanos.",
+    "titulo_en": "An ordinary field day looking for dwarf oak populations.",
+    "lugar": "Pico del Águila, Michoacán",
+    "proyecto": "dwarfoak",
+    "video": "fotos/galeria/v06.mp4",
+    "vertical": true,
+    "titulo_pt": "Um dia normal de campo procurando populações de carvalhos anões.",
+    "titulo_fr": "Une journée ordinaire de terrain à la recherche de populations de chênes nains.",
+    "r": 0.562
+   },
+   {
+    "n": 10,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g10.webp",
+    "titulo_es": "El team (Rafa y Polo) sacando el trabajo de campo.",
+    "titulo_en": "The team (Rafa and Polo) getting the fieldwork done.",
+    "lugar": "Puerto Vallarta, Jalisco",
+    "proyecto": "mangrove",
+    "titulo_pt": "A equipe (Rafa e Polo) no trabalho de campo.",
+    "titulo_fr": "L’équipe (Rafa et Polo) au travail sur le terrain.",
+    "r": 1.333
    },
    {
     "n": 9,
@@ -1734,25 +1737,42 @@
     "titulo_es": "",
     "titulo_en": "",
     "lugar": "Nayarit",
-    "proyecto": ""
+    "proyecto": "mangrove",
+    "r": 0.75
    },
    {
-    "n": 2,
+    "n": 12,
     "grupo": "lab",
-    "archivo": "fotos/galeria/g02.webp",
-    "titulo_es": "",
-    "titulo_en": "",
+    "archivo": "fotos/galeria/g12.webp",
+    "titulo_es": "Preparación con parafina de cortes de hojas.",
+    "titulo_en": "Preparing leaf sections in paraffin.",
     "lugar": "Morelia, Michoacán",
-    "proyecto": ""
+    "proyecto": "general",
+    "titulo_pt": "Preparo de cortes de folhas em parafina.",
+    "titulo_fr": "Préparation de coupes de feuilles en paraffine.",
+    "r": 0.75
    },
    {
-    "n": 28,
-    "grupo": "lab",
-    "archivo": "fotos/galeria/g28.webp",
+    "n": 23,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g23.webp",
+    "titulo_es": "Muestreamos las comunidades de encinos enanos.",
+    "titulo_en": "Sampling dwarf oak communities.",
+    "lugar": "San Bernabé, Michoacán",
+    "proyecto": "quercus",
+    "titulo_pt": "Amostrando as comunidades de carvalhos anões.",
+    "titulo_fr": "Échantillonnage des communautés de chênes nains.",
+    "r": 0.75
+   },
+   {
+    "n": 5,
+    "grupo": "manglar",
+    "archivo": "fotos/galeria/g05.webp",
     "titulo_es": "",
     "titulo_en": "",
-    "lugar": "",
-    "proyecto": ""
+    "lugar": "Sonora",
+    "proyecto": "mangrove",
+    "r": 1.333
    },
    {
     "n": 19,
@@ -1761,59 +1781,92 @@
     "titulo_es": "",
     "titulo_en": "",
     "lugar": "Tepic, Nayarit",
-    "proyecto": ""
+    "proyecto": "mangrove",
+    "r": 0.75
    },
    {
-    "n": 12,
+    "n": 14,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g14.webp",
+    "titulo_es": "Bosque tropical seco de Guanajuato.",
+    "titulo_en": "Tropical dry forest in Guanajuato.",
+    "lugar": "Guanajuato",
+    "proyecto": "dryforest",
+    "titulo_pt": "Floresta tropical seca de Guanajuato.",
+    "titulo_fr": "Forêt tropicale sèche du Guanajuato.",
+    "r": 1.333
+   },
+   {
+    "n": 20,
+    "grupo": "campo",
+    "archivo": "fotos/galeria/g20.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Guerrero",
+    "proyecto": "mangrove",
+    "r": 0.75
+   },
+   {
+    "n": 2,
     "grupo": "lab",
-    "archivo": "fotos/galeria/g12.webp",
+    "archivo": "fotos/galeria/g02.webp",
+    "titulo_es": "Curso de ecofisiología vegetal en Ciencias Ambientales.",
+    "titulo_en": "Plant ecophysiology course in Environmental Sciences.",
+    "lugar": "Morelia, Michoacán",
+    "proyecto": "general",
+    "titulo_pt": "Curso de ecofisiologia vegetal em Ciências Ambientais.",
+    "titulo_fr": "Cours d’écophysiologie végétale en sciences de l’environnement.",
+    "r": 1.333
+   },
+   {
+    "n": 17,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g17.webp",
     "titulo_es": "",
     "titulo_en": "",
     "lugar": "",
-    "proyecto": ""
+    "proyecto": "quercus",
+    "r": 1.333
+   },
+   {
+    "n": 18,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g18.webp",
+    "titulo_es": "Muestreamos las comunidades de encinos enanos.",
+    "titulo_en": "Sampling dwarf oak communities.",
+    "lugar": "Michoacán",
+    "proyecto": "quercus",
+    "titulo_pt": "Amostrando as comunidades de carvalhos anões.",
+    "titulo_fr": "Échantillonnage des communautés de chênes nains.",
+    "r": 1.333
+   },
+   {
+    "n": 28,
+    "grupo": "lab",
+    "archivo": "fotos/galeria/g28.webp",
+    "titulo_es": "Invernadero del laboratorio.",
+    "titulo_en": "The lab greenhouse.",
+    "lugar": "Morelia, Michoacán",
+    "proyecto": "general",
+    "titulo_pt": "Viveiro do laboratório.",
+    "titulo_fr": "La serre du laboratoire.",
+    "r": 0.75
    },
    {
     "n": 3,
-    "grupo": "video",
+    "grupo": "oculto",
     "archivo": "fotos/galeria/v03.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "",
-    "proyecto": "",
-    "video": "fotos/galeria/v03.mp4"
-   },
-   {
-    "n": 31,
-    "grupo": "video",
-    "archivo": "fotos/galeria/v31.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "",
-    "proyecto": "",
-    "video": "fotos/galeria/v31.mp4"
-   },
-   {
-    "n": 4,
-    "grupo": "video",
-    "archivo": "fotos/galeria/v04.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "Michoacán",
-    "proyecto": "",
-    "video": "fotos/galeria/v04.mp4",
-    "vertical": true
-   },
-   {
-    "n": 6,
-    "grupo": "video",
-    "archivo": "fotos/galeria/v06.webp",
-    "titulo_es": "",
-    "titulo_en": "",
-    "lugar": "Michoacán",
-    "proyecto": "",
-    "video": "fotos/galeria/v06.mp4",
-    "vertical": true
+    "titulo_es": "Después de una jornada de campo en manglares, con la Dra. Clara Tinoco, el Dr. Rafael Aguilar-Romero, el auxiliar de campo Jechu y un estudiante de posgrado.",
+    "titulo_en": "After a day of mangrove fieldwork, with Dr. Clara Tinoco, Dr. Rafael Aguilar-Romero, field assistant Jechu and a graduate student.",
+    "lugar": "San Carlos, Sonora",
+    "proyecto": "mangrove",
+    "video": "fotos/galeria/v03.mp4",
+    "titulo_pt": "Depois de um dia de campo em manguezais, com a Dra. Clara Tinoco, o Dr. Rafael Aguilar-Romero, o auxiliar de campo Jechu e um estudante de pós-graduação.",
+    "titulo_fr": "Après une journée de terrain en mangrove, avec la Dre Clara Tinoco, le Dr Rafael Aguilar-Romero, l’assistant de terrain Jechu et un étudiant de master ou doctorat.",
+    "r": 1.778
    }
-  ]
+  ],
+  "fondo_colab": "fotos/galeria/v03.mp4",
+  "fondo_colab_imagen": "fotos/galeria/v03.webp"
  }
 }
