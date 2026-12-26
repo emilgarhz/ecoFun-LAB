@@ -341,8 +341,10 @@ content:
           - { name: intro_pt, label: "Introducción (portugués)", type: string }
           - { name: intro_fr, label: "Introducción (francés)", type: string }
           - { name: fondo, label: "Video de fondo (ruta .mp4)", type: string }
+          - { name: fondo_hd, label: "Video de fondo en alta calidad (ruta .mp4)", type: string }
           - { name: fondo_imagen, label: "Imagen del video de fondo", type: image }
           - { name: fondo_colab, label: "Video de fondo en Colaboradores (ruta .mp4)", type: string }
+          - { name: fondo_colab_hd, label: "Video de Colaboradores en alta calidad", type: string }
           - { name: fondo_colab_imagen, label: "Imagen de ese video", type: image }
           - name: fotos
             label: "Fotos y videos"
@@ -357,6 +359,7 @@ content:
                   values: [manglar, paisaje, campo, lab, video, pano, oculto]
               - { name: archivo, label: "Foto (o imagen del video)", type: image }
               - { name: video, label: "Ruta del video .mp4 (solo videos)", type: string }
+              - { name: video_hd, label: "Video en alta calidad (ruta .mp4)", type: string }
               - { name: vertical, label: "¿Video vertical?", type: boolean }
               - { name: titulo_es, label: "Título (español)", type: string }
               - { name: titulo_en, label: "Título (inglés)", type: string }

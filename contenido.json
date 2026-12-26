@@ -1624,7 +1624,8 @@
     "video": "fotos/galeria/v31.mp4",
     "titulo_pt": "Amostrando carvalhos arbustivos na periferia de Morelia.",
     "titulo_fr": "Échantillonnage de chênes arbustifs en périphérie de Morelia.",
-    "r": 1.778
+    "r": 1.778,
+    "video_hd": "fotos/galeria/hd/v31.mp4"
    },
    {
     "n": 13,
@@ -1668,7 +1669,8 @@
     "vertical": true,
     "titulo_pt": "Amostrando carvalhos anões com drone.",
     "titulo_fr": "Échantillonnage de chênes nains par drone.",
-    "r": 0.562
+    "r": 0.562,
+    "video_hd": "fotos/galeria/hd/v04.mp4"
    },
    {
     "n": 16,
@@ -1716,7 +1718,8 @@
     "vertical": true,
     "titulo_pt": "Um dia normal de campo procurando populações de carvalhos anões.",
     "titulo_fr": "Une journée ordinaire de terrain à la recherche de populations de chênes nains.",
-    "r": 0.562
+    "r": 0.562,
+    "video_hd": "fotos/galeria/hd/v06.mp4"
    },
    {
     "n": 10,
@@ -1863,10 +1866,13 @@
     "video": "fotos/galeria/v03.mp4",
     "titulo_pt": "Depois de um dia de campo em manguezais, com a Dra. Clara Tinoco, o Dr. Rafael Aguilar-Romero, o auxiliar de campo Jechu e um estudante de pós-graduação.",
     "titulo_fr": "Après une journée de terrain en mangrove, avec la Dre Clara Tinoco, le Dr Rafael Aguilar-Romero, l’assistant de terrain Jechu et un étudiant de master ou doctorat.",
-    "r": 1.778
+    "r": 1.778,
+    "video_hd": "fotos/galeria/hd/v03.mp4"
    }
   ],
   "fondo_colab": "fotos/galeria/v03.mp4",
-  "fondo_colab_imagen": "fotos/galeria/v03.webp"
+  "fondo_colab_imagen": "fotos/galeria/v03.webp",
+  "fondo_hd": "fotos/galeria/hd/v01.mp4",
+  "fondo_colab_hd": "fotos/galeria/hd/v03.mp4"
  }
 }
