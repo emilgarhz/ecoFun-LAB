@@ -1257,7 +1257,12 @@
   "niveles_titulo_es": "¿En qué momento vas? Cada etapa tiene su ruta.",
   "niveles_titulo_en": "Where are you now? Each stage has its own route.",
   "niveles_titulo_pt": "Em que momento você está? Cada etapa tem seu caminho.",
-  "niveles_titulo_fr": "Où en êtes-vous ? Chaque étape a sa voie."
+  "niveles_titulo_fr": "Où en êtes-vous ? Chaque étape a sa voie.",
+  "cartel": "fotos/cartel-reclutamiento-2027.jpg",
+  "cartel_titulo_es": "Semestre que inicia el 28 de enero de 2027",
+  "cartel_titulo_en": "Semester starting January 28, 2027",
+  "cartel_titulo_pt": "Semestre que começa em 28 de janeiro de 2027",
+  "cartel_titulo_fr": "Semestre qui débute le 28 janvier 2027"
  },
  "noticias": [
   {

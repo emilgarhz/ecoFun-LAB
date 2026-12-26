@@ -106,6 +106,7 @@ footer{border-top-width:1px}footer strong{font-weight:600}
 .net .edges path{stroke:var(--azul);stroke-width:1px;stroke-opacity:.2}.net .edges path.on{stroke:var(--oro);stroke-width:2px;stroke-opacity:1}
 .node span{font-family:'EF';font-weight:400}.node b{font-weight:600;color:var(--azul)}
 .join{min-height:62svh;background:var(--azul)}.join .bg{filter:grayscale(1) contrast(1.1)}.join::after{background:linear-gradient(rgba(0,43,92,.62),rgba(0,43,92,.9))}.join .title{color:#F7F4EE;margin-bottom:28px}
+.cartel{margin:44px 0 0;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end}.cartel img{display:block;width:min(100%,460px);height:auto;border-radius:18px;box-shadow:0 18px 50px rgba(0,43,92,.18)}.cartel figcaption{display:flex;flex-direction:column;gap:12px;font-size:1.3rem;max-width:18ch}.cartel figcaption a{font-size:.8rem}
 .jobs h2{font-size:clamp(2rem,4.6vw,4rem);line-height:1;max-width:16ch;margin-bottom:22px}
 .jobs .index{margin:40px 0 90px;border-top:1px solid var(--line)}.jobs .index li{border-width:1px}.jobs .index a{padding:20px 0}.jobs .index strong{font-size:clamp(1.3rem,2.6vw,2.2rem)}.jobs .index a:hover{padding-left:16px}
 .does{list-style:none;margin-top:28px;border-top:1px solid var(--line)}.does li{display:grid;grid-template-columns:5fr 7fr;gap:8px 40px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}.does h3{font-size:clamp(1.2rem,2vw,1.7rem)}.does p{max-width:56ch}
@@ -495,6 +496,7 @@ function jobs() {
   return `<section class="jobs"><div class="wrap">
    <h2>${t('jh')}</h2>
    ${on?`<p class="lead">${t('jr')} ${list(g(o,'modalidades')).map(esc).join(', ').replace(/, ([^,]*)$/, ' '+t('y')+' $1')}. ${sci(g(o,'intro'))}</p>`:`<p class="lead">${t('jc')}</p>`}
+   ${on&&o.cartel?`<figure class="cartel"><a href="${src(o.cartel)}" target="_blank" rel="noopener"><img src="${src(o.cartel)}" alt="${esc(g(o,'cartel_titulo'))}" loading="lazy"></a><figcaption><strong>${esc(g(o,'cartel_titulo'))}</strong><a class="mono" href="${src(o.cartel)}" download>${({es:'Descargar cartel',en:'Download poster',pt:'Baixar cartaz',fr:'Télécharger l’affiche'})[lang]} ↓</a></figcaption></figure>`:''}
    ${on&&list(o.niveles).length?`<h3 class="mono" style="margin-top:56px">${esc(g(o,'niveles_titulo'))}</h3><ul class="does">${list(o.niveles).map(n=>`<li><h3>${sci(g(n,'titulo'))}</h3><div><p>${sci(g(n,'texto'))}</p>${list(n.enlaces).length?`<p class="links mono">${list(n.enlaces).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.nombre)} ↗</a>`).join(' ')}</p>`:''}</div></li>`).join('')}</ul>`:''}
    <ul class="index">${list(D.proyectos).map(p=>`<li><a href="#proyectos/${esc(p.id)}"><strong>${sci(g(p,'corto'))}</strong><span aria-hidden="true">→</span></a></li>`).join('')}</ul>
    ${on?`<h3 class="mono">${t('jd')}</h3><ul class="does">${list(o.actividades).map(a=>`<li><h3>${sci(g(a,'titulo'))}</h3><p>${sci(g(a,'texto'))}</p></li>`).join('')}</ul>`:''}
