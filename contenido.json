@@ -1265,7 +1265,98 @@
     "cartel": "fotos/cartel-2027-2.webp",
     "formulario": ""
    }
-  ]
+  ],
+  "posgrado": {
+   "mostrar": true,
+   "abre": "2027-02-02T10:00:00-06:00",
+   "cierra": "2027-02-15T19:00:00-06:00",
+   "titulo_es": "Posgrado en Ciencias Biológicas UNAM · 2028-1",
+   "titulo_en": "UNAM Graduate Programme in Biological Sciences · 2028-1",
+   "titulo_pt": "Pós-graduação em Ciências Biológicas UNAM · 2028-1",
+   "titulo_fr": "Master et doctorat en sciences biologiques UNAM · 2028-1",
+   "intro_es": "Convocatoria para entrar a la maestría o al doctorado. Si quieres hacerlo en EcoFun, escríbenos antes de que abra el registro.",
+   "intro_en": "Call for admission to the master’s or PhD. If you want to do it at EcoFun, write to us before registration opens.",
+   "intro_pt": "Chamada para ingressar no mestrado ou doutorado. Se quiser fazê-lo no EcoFun, escreva antes da abertura das inscrições.",
+   "intro_fr": "Appel à candidatures pour le master ou le doctorat. Pour le faire à EcoFun, écrivez-nous avant l’ouverture des inscriptions.",
+   "etapas": [
+    {
+     "etapa_es": "Registro y carga de documentos",
+     "etapa_en": "Registration and document upload",
+     "etapa_pt": "Inscrição e envio de documentos",
+     "etapa_fr": "Inscription et dépôt des documents",
+     "fecha_es": "Del 2 de febrero (10:00 h) al 15 de febrero de 2027 (19:00 h), hora del centro de México",
+     "fecha_en": "From 2 February (10:00) to 15 February 2027 (19:00), Central Mexico time",
+     "fecha_pt": "De 2 de fevereiro (10h) a 15 de fevereiro de 2027 (19h), horário do centro do México",
+     "fecha_fr": "Du 2 février (10 h) au 15 février 2027 (19 h), heure du centre du Mexique"
+    },
+    {
+     "etapa_es": "Proceso de selección",
+     "etapa_en": "Selection process",
+     "etapa_pt": "Processo seletivo",
+     "etapa_fr": "Sélection",
+     "fecha_es": "Según el instructivo del programa",
+     "fecha_en": "As set out in the programme guidelines",
+     "fecha_pt": "Conforme o edital do programa",
+     "fecha_fr": "Selon le règlement du programme"
+    },
+    {
+     "etapa_es": "Publicación de resultados",
+     "etapa_en": "Results",
+     "etapa_pt": "Resultados",
+     "etapa_fr": "Résultats",
+     "fecha_es": "15 de junio de 2027, a partir de las 12:00 h",
+     "fecha_en": "15 June 2027, from 12:00",
+     "fecha_pt": "15 de junho de 2027, a partir das 12h",
+     "fecha_fr": "15 juin 2027, à partir de 12 h"
+    },
+    {
+     "etapa_es": "Entrega documental",
+     "etapa_en": "Document delivery",
+     "etapa_pt": "Entrega de documentos",
+     "etapa_fr": "Remise des documents",
+     "fecha_es": "Del 27 de julio al 6 de agosto de 2027",
+     "fecha_en": "27 July to 6 August 2027",
+     "fecha_pt": "De 27 de julho a 6 de agosto de 2027",
+     "fecha_fr": "Du 27 juillet au 6 août 2027"
+    },
+    {
+     "etapa_es": "Inicio del semestre 2028-1",
+     "etapa_en": "Semester 2028-1 begins",
+     "etapa_pt": "Início do semestre 2028-1",
+     "etapa_fr": "Début du semestre 2028-1",
+     "fecha_es": "9 de agosto de 2027",
+     "fecha_en": "9 August 2027",
+     "fecha_pt": "9 de agosto de 2027",
+     "fecha_fr": "9 août 2027"
+    }
+   ],
+   "beca_es": "Una vez admitida o admitido, puedes solicitar la beca nacional de posgrado de la Secihti. No es automática: depende de la convocatoria de becas vigente y de cumplir sus requisitos.",
+   "beca_en": "Once admitted, you can apply for the Secihti national graduate scholarship. It is not automatic: it depends on the current scholarship call and on meeting its requirements.",
+   "beca_pt": "Após a admissão, é possível solicitar a bolsa nacional de pós-graduação da Secihti. Não é automática: depende do edital vigente e do cumprimento dos requisitos.",
+   "beca_fr": "Une fois admis, vous pouvez demander la bourse nationale de la Secihti. Elle n’est pas automatique : elle dépend de l’appel en cours et de ses conditions.",
+   "enlaces": [
+    {
+     "nombre": "Convocatoria CASE UNAM",
+     "url": "https://case.unam.mx/ingreso/convocatorias/convocatoria-posgrado-2028-1"
+    },
+    {
+     "nombre": "Instructivo maestría",
+     "url": "https://www.posgrado.unam.mx/wp-content/uploads/2026/12/Instructivo_2028-1-M-PCB_03dic26_VF.pdf"
+    },
+    {
+     "nombre": "Instructivo doctorado",
+     "url": "https://www.posgrado.unam.mx/wp-content/uploads/2026/12/Instructivo_2028-1-D-PCB_03dic26_VF.pdf"
+    },
+    {
+     "nombre": "Posgrado en Ciencias Biológicas",
+     "url": "https://pcbiol.posgrado.unam.mx/"
+    },
+    {
+     "nombre": "Becas Secihti",
+     "url": "https://secihti.mx/sistema-nacional-de-posgrados/"
+    }
+   ]
+  }
  },
  "noticias": [
   {

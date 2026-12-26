@@ -175,12 +175,15 @@ main[data-v] .title{background-color:var(--ink)}main[data-v] .join .title{backgr
 @media(max-width:760px){.cell .tag small{display:none}}
 .lab details>summary h2{margin:0}
 
-.conv{display:grid;grid-template-columns:5fr 7fr;gap:28px 48px;align-items:center;margin:32px 0 8px}.conv>a img{display:block;width:100%;max-width:420px;height:auto}
-.conv .sem{display:block;width:100%;text-align:left;border:0;background:var(--i,#002B5C);color:#FFF6E5;padding:30px 38px 34px;cursor:pointer;font:inherit;clip-path:polygon(0 12%,28% 0,63% 7%,97% 1%,100% 55%,95% 100%,58% 93%,21% 100%,2% 84%)}
-.conv .sem strong{display:block;font-size:clamp(1.8rem,4.4vw,3.2rem);line-height:1.05}.conv .sem span{display:block;margin-top:10px}.conv button.sem:hover,.conv button.sem:focus-visible{background:#1D4F91}.conv button.sem:focus-visible{outline:3px solid #D8FF3E;outline-offset:-10px}.conv div.sem{background:#77736B;cursor:default}
-@media(max-width:760px){.conv{grid-template-columns:1fr}.conv .sem{order:-1}}
+.folds{margin-top:28px}.acc{margin-top:14px}.acc>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding:18px 52px 20px 24px;position:relative;background:#ECE7DC}
+.acc>summary::-webkit-details-marker{display:none}.acc>summary::after{content:'+';position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.8rem;line-height:1}.acc[open]>summary::after{content:'–'}
+.acc>summary strong{font-size:clamp(1.15rem,2.4vw,1.6rem);line-height:1.15}.acc>summary:focus-visible{outline:3px solid #2F6FBF;outline-offset:-6px}.acc>.body{padding:20px 4px 12px}
+.acc.sem>summary,.acc.fill>summary{background:#002B5C;color:#FFF6E5;clip-path:polygon(0 10%,27% 0,64% 6%,98% 1%,100% 58%,97% 100%,57% 92%,20% 100%,1% 86%)}
+.acc.sem>summary{padding-top:26px;padding-bottom:30px}.acc.sem>summary strong{font-size:clamp(1.6rem,4vw,2.6rem)}.acc.off>summary{background:#77736B}.acc.fill>summary{background:#1D4F91}
+.poster img{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}.apply,.ready{max-width:560px;margin:0 auto}.acc.fill{max-width:640px;margin-left:auto;margin-right:auto}.small{margin-top:14px;font-size:.85rem}
+.steps div{display:grid;grid-template-columns:1fr 1.4fr;gap:6px 24px;padding:12px 0;border-bottom:1px solid var(--line)}.steps dt{font-weight:600}.steps{margin:18px 0}@media(max-width:560px){.steps div{grid-template-columns:1fr}}
 .apply label{display:block;margin-top:16px;font-size:.9rem}.apply input,.apply select,.apply textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;font:inherit;font-size:16px;color:inherit;background:#fff;border:1px solid var(--line)}
-.apply .send,.ready a,.ready button{display:inline-block;margin:20px 12px 0 0;padding:12px 20px;border:0;background:#002B5C;color:#fff;font:inherit;cursor:pointer;text-decoration:none}.ready pre{white-space:pre-wrap;font:inherit;background:#fff;border:1px solid var(--line);padding:14px;margin-top:14px}
+.apply .send,.body>p .send,.ready a,.ready button{display:inline-block;margin:20px 12px 0 0;padding:12px 20px;border:0;background:#002B5C;color:#fff;font:inherit;cursor:pointer;text-decoration:none}.ready pre{white-space:pre-wrap;font:inherit;background:#fff;border:1px solid var(--line);padding:14px;margin-top:14px}
 </style>
 </head>
 <body>
@@ -497,49 +500,53 @@ function wire() {
 }
 
 const AP = {
- es:{s:'Semestre',ab:'Convocatoria abierta · llena el formulario →',ce:'Convocatoria cerrada',ver:'Ver cartel',t:'Cuéntanos de ti',n:'Nombre completo',c:'Tu correo',u:'Universidad y carrera',av:'Semestre que cursas (o último grado)',m:'¿Qué te interesa?',ms:['Tesis','Servicio social','Estancia académica'],p:'Proyecto que te llama',ns:'Aún no lo sé',x:'¿Por qué te interesa?',go:'Preparar mi solicitud',listo:'Falta un paso: envíala por correo',nota:'Esta página no guarda tus datos. La solicitud solo llega al laboratorio cuando tú envías el correo.',cp:'Copiar solicitud',as:'Solicitud'},
- en:{s:'Semester',ab:'Open call · fill in the form →',ce:'Call closed',ver:'View poster',t:'Tell us about you',n:'Full name',c:'Your email',u:'University and programme',av:'Current semester (or last degree)',m:'What are you interested in?',ms:['Thesis','Social service','Research stay'],p:'Project that appeals to you',ns:'Not sure yet',x:'Why are you interested?',go:'Prepare my application',listo:'One step left: send it by email',nota:'This page does not store your data. The application reaches the lab only when you send the email.',cp:'Copy application',as:'Application'},
- pt:{s:'Semestre',ab:'Chamada aberta · preencha o formulário →',ce:'Chamada encerrada',ver:'Ver cartaz',t:'Conte-nos sobre você',n:'Nome completo',c:'Seu e-mail',u:'Universidade e curso',av:'Semestre atual (ou última titulação)',m:'O que te interessa?',ms:['Tese','Serviço social','Estágio acadêmico'],p:'Projeto que te atrai',ns:'Ainda não sei',x:'Por que te interessa?',go:'Preparar minha inscrição',listo:'Falta um passo: envie por e-mail',nota:'Esta página não guarda seus dados. A inscrição só chega ao laboratório quando você envia o e-mail.',cp:'Copiar inscrição',as:'Inscrição'},
- fr:{s:'Semestre',ab:'Appel ouvert · remplissez le formulaire →',ce:'Appel clos',ver:'Voir l’affiche',t:'Parlez-nous de vous',n:'Nom complet',c:'Votre e-mail',u:'Université et cursus',av:'Semestre en cours (ou dernier diplôme)',m:'Qu’est-ce qui vous intéresse ?',ms:['Mémoire ou thèse','Service social','Séjour académique'],p:'Projet qui vous attire',ns:'Je ne sais pas encore',x:'Pourquoi cela vous intéresse-t-il ?',go:'Préparer ma candidature',listo:'Dernière étape : envoyez-la par e-mail',nota:'Cette page ne conserve pas vos données. La candidature n’arrive au laboratoire que lorsque vous envoyez l’e-mail.',cp:'Copier la candidature',as:'Candidature'}};
-function calls(o) {
+ es:{s:'Semestre',ab:'Tesis, servicio social y estancias · abierta',fill:'Llenar el formulario',soon:'Registro: próximamente',now:'Registro abierto',done:'Registro cerrado',ce:'Convocatoria cerrada',ver:'Ver cartel',t:'Cuéntanos de ti',n:'Nombre completo',c:'Tu correo',u:'Universidad y carrera',av:'Semestre que cursas (o último grado)',m:'¿Qué te interesa?',ms:['Tesis','Servicio social','Estancia académica'],p:'Proyecto que te llama',ns:'Aún no lo sé',x:'¿Por qué te interesa?',go:'Preparar mi solicitud',listo:'Falta un paso: envíala por correo',nota:'Esta página no guarda tus datos. La solicitud solo llega al laboratorio cuando tú envías el correo.',cp:'Copiar solicitud',as:'Solicitud'},
+ en:{s:'Semester',ab:'Thesis, social service and stays · open',fill:'Fill in the form',soon:'Registration: coming soon',now:'Registration open',done:'Registration closed',ce:'Call closed',ver:'View poster',t:'Tell us about you',n:'Full name',c:'Your email',u:'University and programme',av:'Current semester (or last degree)',m:'What are you interested in?',ms:['Thesis','Social service','Research stay'],p:'Project that appeals to you',ns:'Not sure yet',x:'Why are you interested?',go:'Prepare my application',listo:'One step left: send it by email',nota:'This page does not store your data. The application reaches the lab only when you send the email.',cp:'Copy application',as:'Application'},
+ pt:{s:'Semestre',ab:'Tese, serviço social e estágios · aberta',fill:'Preencher o formulário',soon:'Inscrições: em breve',now:'Inscrições abertas',done:'Inscrições encerradas',ce:'Chamada encerrada',ver:'Ver cartaz',t:'Conte-nos sobre você',n:'Nome completo',c:'Seu e-mail',u:'Universidade e curso',av:'Semestre atual (ou última titulação)',m:'O que te interessa?',ms:['Tese','Serviço social','Estágio acadêmico'],p:'Projeto que te atrai',ns:'Ainda não sei',x:'Por que te interessa?',go:'Preparar minha inscrição',listo:'Falta um passo: envie por e-mail',nota:'Esta página não guarda seus dados. A inscrição só chega ao laboratório quando você envia o e-mail.',cp:'Copiar inscrição',as:'Inscrição'},
+ fr:{s:'Semestre',ab:'Mémoire, service social et séjours · ouvert',fill:'Remplir le formulaire',soon:'Inscription : bientôt',now:'Inscription ouverte',done:'Inscription close',ce:'Appel clos',ver:'Voir l’affiche',t:'Parlez-nous de vous',n:'Nom complet',c:'Votre e-mail',u:'Université et cursus',av:'Semestre en cours (ou dernier diplôme)',m:'Qu’est-ce qui vous intéresse ?',ms:['Mémoire ou thèse','Service social','Séjour académique'],p:'Projet qui vous attire',ns:'Je ne sais pas encore',x:'Pourquoi cela vous intéresse-t-il ?',go:'Préparer ma candidature',listo:'Dernière étape : envoyez-la par e-mail',nota:'Cette page ne conserve pas vos données. La candidature n’arrive au laboratoire que lorsque vous envoyez l’e-mail.',cp:'Copier la candidature',as:'Candidature'}};
+function applyForm(c) {
   const a = AP[lang];
-  return list(o.convocatorias).map(c => { const open = c.abierta === true, name = `${a.s} ${esc(c.semestre)}`;
-    return `<div class="conv">${c.cartel?`<a href="${src(c.cartel)}" target="_blank" rel="noopener" aria-label="${a.ver}"><img src="${src(c.cartel)}" alt="${a.ver}: ${name}" loading="lazy"></a>`:''}${open
-      ? `<button type="button" class="sem" data-apply="${esc(c.semestre)}"><strong>${name}</strong><span>${a.ab}</span></button>`
-      : `<div class="sem"><strong>${name}</strong><span>${a.ce}</span></div>`}</div>`; }).join('');
-}
-function openApply(sem) {
-  const c = list((D.oportunidades||{}).convocatorias).find(x => String(x.semestre) === sem);
-  if (!c || c.abierta !== true) return;
-  if (c.formulario && /^https:/.test(c.formulario)) { window.open(c.formulario, '_blank', 'noopener'); return; }
-  const a = AP[lang], d = document.getElementById('dlg'), opt = v => `<option>${esc(v)}</option>`;
+  if (c.formulario && /^https:/.test(c.formulario)) return `<p><a class="send" href="${safeUrl(c.formulario)}" target="_blank" rel="noopener">${a.t} ↗</a></p>`;
+  const opt = v => `<option>${esc(v)}</option>`;
   const field = (k, type, extra) => `<label>${a[k]}<input name="${k}" type="${type}" required ${extra||''}></label>`;
-  d.setAttribute('aria-label', a.t);
-  d.innerHTML = `<form method="dialog" style="text-align:right"><button class="mono">${t('cerrar')}</button></form><div class="mono">${a.s} ${esc(sem)}</div><h2>${a.t}</h2>
-   <form class="apply">${field('n','text','autocomplete="name"')}${field('c','email','autocomplete="email"')}${field('u','text')}${field('av','text')}
+  return `<form class="apply" data-sem="${esc(c.semestre)}">${field('n','text','autocomplete="name"')}${field('c','email','autocomplete="email"')}${field('u','text')}${field('av','text')}
    <label>${a.m}<select name="m">${a.ms.map(opt).join('')}</select></label>
    <label>${a.p}<select name="p">${opt(a.ns)}${list(D.proyectos).map(p=>opt(g(p,'corto'))).join('')}</select></label>
    <label>${a.x}<textarea name="x" rows="4" maxlength="900" required></textarea></label>
-   <button class="send" type="submit">${a.go}</button><p style="margin-top:14px;font-size:.85rem">${a.nota}</p></form>`;
-  d.querySelector('.apply').onsubmit = e => {
-    e.preventDefault();
-    const f = new FormData(e.target), to = D.general.correo;
-    const su = `${a.as} EcoFun ${sem}: ${f.get('m')} – ${f.get('n')}`;
-    const body = ['n','c','u','av','m','p','x'].map(k => `${a[k]}: ${f.get(k)}`).join('\n');
-    const q = encodeURIComponent;
-    e.target.outerHTML = `<div class="ready"><h3>${a.listo}</h3><a href="https://mail.google.com/mail/?view=cm&fs=1&to=${q(to)}&su=${q(su)}&body=${q(body)}" target="_blank" rel="noopener">${t('gmail')}</a><a href="mailto:${esc(to)}?subject=${q(su)}&body=${q(body)}">${t('app')}</a><button type="button" data-copy="${esc(to+'\n'+su+'\n\n'+body)}">${a.cp}</button><pre>${esc(to)}\n${esc(su)}\n\n${esc(body)}</pre></div>`;
-  };
-  d.showModal(); d.scrollTop = 0;
+   <button class="send" type="submit">${a.go}</button><p class="small">${a.nota}</p></form>`;
 }
+function calls(o) {
+  const a = AP[lang];
+  return list(o.convocatorias).map(c => { const open = c.abierta === true, name = `${a.s} ${esc(c.semestre)}`;
+    const img = c.cartel ? `<a class="poster" href="${src(c.cartel)}" target="_blank" rel="noopener" aria-label="${a.ver}"><img src="${src(c.cartel)}" alt="${a.ver}: ${name}" width="1240" height="1754" loading="lazy"></a>` : '';
+    return `<details class="acc sem${open?'':' off'}"><summary><strong>${name}</strong><span>${open?a.ab:a.ce}</span></summary><div class="body">${img}${open?`<details class="acc fill"><summary><strong>${a.fill}</strong></summary><div class="body">${applyForm(c)}</div></details>`:''}</div></details>`; }).join('');
+}
+function grad(o) {
+  const p = o.posgrado; if (!p || p.mostrar === false) return '';
+  const a = AP[lang], now = Date.now(), from = Date.parse(p.abre), to = Date.parse(p.cierra);
+  const state = now < from ? a.soon : now <= to ? a.now : a.done;
+  return `<details class="acc"><summary><strong>${sci(g(p,'titulo'))}</strong><span>${isNaN(from)||isNaN(to)?'':state}</span></summary><div class="body"><p>${sci(g(p,'intro'))}</p>
+   <dl class="steps">${list(p.etapas).map(e=>`<div><dt>${sci(g(e,'etapa'))}</dt><dd>${sci(g(e,'fecha'))}</dd></div>`).join('')}</dl><p>${sci(g(p,'beca'))}</p>
+   <p class="links mono">${list(p.enlaces).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.nombre)} ↗</a>`).join('')}</p></div></details>`;
+}
+addEventListener('submit', e => {
+  const form = e.target.closest('form.apply'); if (!form) return;
+  e.preventDefault();
+  const a = AP[lang], f = new FormData(form), to = D.general.correo, q = encodeURIComponent;
+  const su = `${a.as} EcoFun ${form.dataset.sem}: ${f.get('m')} – ${f.get('n')}`;
+  const body = ['n','c','u','av','m','p','x'].map(k => `${a[k]}: ${f.get(k)}`).join('\n');
+  form.outerHTML = `<div class="ready" tabindex="-1"><h3>${a.listo}</h3><a href="https://mail.google.com/mail/?view=cm&fs=1&to=${q(to)}&su=${q(su)}&body=${q(body)}" target="_blank" rel="noopener">${t('gmail')}</a><a href="mailto:${esc(to)}?subject=${q(su)}&body=${q(body)}">${t('app')}</a><button type="button" data-copy="${esc(to+'\n'+su+'\n\n'+body)}">${a.cp}</button><pre>${esc(to)}\n${esc(su)}\n\n${esc(body)}</pre></div>`;
+  document.querySelector('.ready').focus();
+});
 function jobs() {
   const o = D.oportunidades || {}, on = o.abiertas !== false;
   return `<section class="jobs"><div class="wrap">
    <h2>${t('jh')}</h2>
-   ${calls(o)}
+   <div class="folds">${calls(o)}${grad(o)}</div>
    ${on?`<p class="lead">${t('jr')} ${list(g(o,'modalidades')).map(esc).join(', ').replace(/, ([^,]*)$/, ' '+t('y')+' $1')}. ${sci(g(o,'intro'))}</p>`:`<p class="lead">${t('jc')}</p>`}
-   ${on&&list(o.niveles).length?`<h3 class="mono" style="margin-top:56px">${esc(g(o,'niveles_titulo'))}</h3><ul class="does">${list(o.niveles).map(n=>`<li><h3>${sci(g(n,'titulo'))}</h3><div><p>${sci(g(n,'texto'))}</p>${list(n.enlaces).length?`<p class="links mono">${list(n.enlaces).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.nombre)} ↗</a>`).join(' ')}</p>`:''}</div></li>`).join('')}</ul>`:''}
+   ${on&&list(o.niveles).length?`<details class="acc"><summary><strong>${esc(g(o,'niveles_titulo'))}</strong></summary><div class="body"><ul class="does">${list(o.niveles).map(n=>`<li><h3>${sci(g(n,'titulo'))}</h3><div><p>${sci(g(n,'texto'))}</p>${list(n.enlaces).length?`<p class="links mono">${list(n.enlaces).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.nombre)} ↗</a>`).join(' ')}</p>`:''}</div></li>`).join('')}</ul></div></details>`:''}
    <ul class="index">${list(D.proyectos).map(p=>`<li><a href="#proyectos/${esc(p.id)}"><strong>${sci(g(p,'corto'))}</strong><span aria-hidden="true">→</span></a></li>`).join('')}</ul>
-   ${on?`<h3 class="mono">${t('jd')}</h3><ul class="does">${list(o.actividades).map(a=>`<li><h3>${sci(g(a,'titulo'))}</h3><p>${sci(g(a,'texto'))}</p></li>`).join('')}</ul>`:''}
+   ${on?`<details class="acc"><summary><strong>${t('jd')}</strong></summary><div class="body"><ul class="does">${list(o.actividades).map(a=>`<li><h3>${sci(g(a,'titulo'))}</h3><p>${sci(g(a,'texto'))}</p></li>`).join('')}</ul></div></details>`:''}
    <div class="talk"><p class="lead">${sci(g(D.general,'ideas'))}</p>${mail()}</div>
   </div></section>`;
 }
@@ -670,11 +677,10 @@ document.addEventListener('click', e => {
   const l = e.target.closest('[data-lang]'), p = e.target.closest('[data-person]');
   if (l) { lang = l.dataset.lang; try { localStorage.setItem('ecofun-lang', lang); } catch (err) {} render(); }
   if (p) openPerson(+p.dataset.person);
-  const ap = e.target.closest('[data-apply]'); if (ap) openApply(ap.dataset.apply);
   if (e.target.id === 'dlg') e.target.close();
 });
 window.addEventListener('hashchange', render);
-narrow.addEventListener('change', render);
+narrow.addEventListener('change', () => { if (!location.hash.startsWith('#unete')) render(); });
 (window.ECOFUN_DATA ? Promise.resolve(window.ECOFUN_DATA) : fetch('contenido.json', {cache:'no-cache'}).then(r => r.json()))
   .then(data => { D = data; render(); })
   .catch(() => { document.getElementById('main').innerHTML = '<p class="wrap" style="padding-top:60px">No se pudo leer <b>contenido.json</b>. En línea: revisa que esté junto a index.html. En tu computadora: abre vista-previa.html.</p>'; });

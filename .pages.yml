@@ -196,6 +196,45 @@ content:
         type: object
         fields:
           - { name: abiertas, label: "¿Convocatoria abierta?", type: boolean }
+          - name: posgrado
+            label: "Convocatoria de posgrado (desplegable)"
+            type: object
+            fields:
+              - { name: mostrar, label: "¿Mostrar?", type: boolean }
+              - { name: abre, label: "Abre el registro (2027-02-02T10:00:00-06:00)", type: string }
+              - { name: cierra, label: "Cierra el registro (2027-02-15T19:00:00-06:00)", type: string }
+              - { name: titulo_es, label: "Título (español)", type: string }
+              - { name: titulo_en, label: "Título (inglés)", type: string }
+              - { name: titulo_pt, label: "Título (portugués)", type: string }
+              - { name: titulo_fr, label: "Título (francés)", type: string }
+              - { name: intro_es, label: "Introducción (español)", type: text }
+              - { name: intro_en, label: "Introducción (inglés)", type: text }
+              - { name: intro_pt, label: "Introducción (portugués)", type: text }
+              - { name: intro_fr, label: "Introducción (francés)", type: text }
+              - { name: beca_es, label: "Beca (español)", type: text }
+              - { name: beca_en, label: "Beca (inglés)", type: text }
+              - { name: beca_pt, label: "Beca (portugués)", type: text }
+              - { name: beca_fr, label: "Beca (francés)", type: text }
+              - name: etapas
+                label: "Calendario"
+                type: object
+                list: true
+                fields:
+                  - { name: etapa_es, label: "Etapa (español)", type: string }
+                  - { name: etapa_en, label: "Etapa (inglés)", type: string }
+                  - { name: etapa_pt, label: "Etapa (portugués)", type: string }
+                  - { name: etapa_fr, label: "Etapa (francés)", type: string }
+                  - { name: fecha_es, label: "Fecha (español)", type: string }
+                  - { name: fecha_en, label: "Fecha (inglés)", type: string }
+                  - { name: fecha_pt, label: "Fecha (portugués)", type: string }
+                  - { name: fecha_fr, label: "Fecha (francés)", type: string }
+              - name: enlaces
+                label: "Enlaces"
+                type: object
+                list: true
+                fields:
+                  - { name: nombre, label: "Nombre", type: string }
+                  - { name: url, label: "Dirección (https://…)", type: string }
           - name: convocatorias
             label: "Convocatorias por semestre (con formulario)"
             type: object
