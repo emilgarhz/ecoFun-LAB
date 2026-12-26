@@ -169,7 +169,7 @@ main[data-v] .title{background-color:var(--ink)}main[data-v] .join .title{backgr
 .red .col b{font-size:13px;font-weight:600;line-height:1.2;background:var(--bg,#F7F4EE);padding:0 3px}.red .col[aria-pressed=true] i{transform:scale(1.35)}
 .red-info{margin:8px auto 0;max-width:420px;text-align:center;display:flex;flex-direction:column;gap:4px}.red-info[hidden]{display:none}.red-info small{opacity:.75}
 .red.muchos{height:auto;display:flex;flex-wrap:wrap;gap:18px;justify-content:center}.red.muchos>svg,.red.muchos .hub{display:none}.red.muchos .col{position:static;transform:none}
-.hits{margin-top:14px;font-size:13px;color:#C9C6B8;letter-spacing:.02em}.hits b{font-size:22px;font-weight:600;color:#B9CF8A;margin-right:7px;letter-spacing:-.03em}img.hits{display:block;height:20px}
+.hits{margin-top:14px;font-size:13px;color:#C9C6B8;letter-spacing:.02em}.hits b{font-size:22px;font-weight:600;color:#B9CF8A;margin-right:7px;letter-spacing:-.03em}
 /* menos ruido */
 .net .edges path{stroke-opacity:.2}
 @media(max-width:760px){.cell .tag small{display:none}}
@@ -591,16 +591,12 @@ function demos() {
     $('dia').oninput = draw; draw();
   }
 }
-/* contador: se pide una sola vez y se escribe con la letra del sitio; si no se puede leer, se muestra la insignia */
+/* contador (Abacus): suma una visita por carga y escribe el número con la letra del sitio */
 let visitas;
 function contador() {
-  const url = 'https://hits.sh/emilgarhz.github.io/ecoFun-LAB.svg?label=visitas';
-  visitas = visitas || fetch(url).then(r => { if (!r.ok) throw 0; return r.text(); }).then(s => {
-    const n = [...new DOMParser().parseFromString(s,'image/svg+xml').querySelectorAll('text')].map(x=>x.textContent.trim()).filter(x=>/^[\d.,]+[kKM]?$/.test(x)).pop();
-    if (!n) throw 0; return {n}; }).catch(() => { const im = new Image(); im.className = 'hits'; im.alt = 'visitas'; im.onerror = () => im.remove(); im.src = url + '&color=3f6b3e&labelColor=2a3a26&style=flat-square'; return {im}; });
-  visitas.then(v => { const f = document.getElementById('foot'); f.querySelector('.hits')?.remove();
-    if (v.im) return f.append(v.im);
-    f.insertAdjacentHTML('beforeend', `<p class="hits"><b>${esc(v.n)}</b>${({es:'visitas',en:'visits',pt:'visitas',fr:'visites'})[lang]}</p>`); });
+  visitas = visitas || fetch('https://abacus.jasoncameron.dev/hit/ecofun-lab-emilgarhz/visitas').then(r => r.ok ? r.json() : null).then(d => d && d.value).catch(() => null);
+  visitas.then(n => { if (!n) return; const f = document.getElementById('foot'); f.querySelector('.hits')?.remove();
+    f.insertAdjacentHTML('beforeend', `<p class="hits"><b>${Number(n).toLocaleString(lang)}</b>${({es:'visitas',en:'visits',pt:'visitas',fr:'visites'})[lang]}</p>`); });
 }
 function render() {
   if (!D) return;
