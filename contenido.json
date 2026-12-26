@@ -1480,5 +1480,107 @@
    "tema_pt": "Genética da conservação",
    "tema_fr": "Génétique de la conservation"
   }
+ ],
+ "coautoria": {
+  "mostrar": true,
+  "autores": [
+   {
+    "nombre": "Fernando Pineda-García",
+    "orcid": "0000-0003-0514-9325"
+   },
+   {
+    "nombre": "Rafael Aguilar-Romero",
+    "orcid": "0000-0002-5396-9283"
+   }
+  ],
+  "excluir_doi": [
+   "10.15741/revbio.09.e1208"
+  ]
+ },
+ "tesis": [
+  {
+   "anio": 2023,
+   "nivel_es": "Maestría · UNAM",
+   "nivel_en": "Master’s · UNAM",
+   "nivel_pt": "Mestrado · UNAM",
+   "nivel_fr": "Master · UNAM",
+   "autor": "Alejandra Villaseñor Villanueva",
+   "titulo": "Relaciones hídricas entre diez especies del género Quercus de la Sierra de Santa Rosa, Guanajuato",
+   "rol_es": "Fernando Pineda-García: tutor principal. Comité: Antonio González-Rodríguez y Guillermo Ángeles",
+   "rol_en": "Fernando Pineda-García: main advisor. Committee: Antonio González-Rodríguez and Guillermo Ángeles",
+   "rol_pt": "Fernando Pineda-García: orientador principal. Comitê: Antonio González-Rodríguez e Guillermo Ángeles",
+   "rol_fr": "Fernando Pineda-García : directeur principal. Comité : Antonio González-Rodríguez et Guillermo Ángeles",
+   "url": "https://ru.dgb.unam.mx/jspui/bitstream/20.500.14330/TES01000834893/3/0834893.pdf"
+  },
+  {
+   "anio": 2023,
+   "nivel_es": "Maestría · UMSNH",
+   "nivel_en": "Master’s · UMSNH",
+   "nivel_pt": "Mestrado · UMSNH",
+   "nivel_fr": "Master · UMSNH",
+   "autor": "Hilda Sánchez Sosa",
+   "titulo": "Plasticidad en atributos anatómicos del xilema entre especies de encinos de una comunidad semiárida de México",
+   "rol_es": "Asesoría: Mariela Gómez-Romero y Fernando Pineda-García",
+   "rol_en": "Advisors: Mariela Gómez-Romero and Fernando Pineda-García",
+   "rol_pt": "Orientação: Mariela Gómez-Romero e Fernando Pineda-García",
+   "rol_fr": "Encadrement : Mariela Gómez-Romero et Fernando Pineda-García",
+   "url": "https://bibliotecavirtual.dgb.umich.mx/images/PDF/listastesis/maestria.pdf"
+  },
+  {
+   "anio": 2020,
+   "nivel_es": "Licenciatura · ENES Morelia, Ecología",
+   "nivel_en": "Undergraduate · ENES Morelia, Ecología",
+   "nivel_pt": "Graduação · ENES Morelia, Ecología",
+   "nivel_fr": "Licence · ENES Morelia, Ecología",
+   "autor": "Alejandra Villaseñor Villanueva",
+   "titulo": "Resistencia a la sequía en distintas especies de árboles del género Quercus en México",
+   "rol_es": "Fernando Pineda-García: director",
+   "rol_en": "Fernando Pineda-García: advisor",
+   "rol_pt": "Fernando Pineda-García: orientador",
+   "rol_fr": "Fernando Pineda-García : directeur",
+   "url": "https://app.ecologiagto.mx/servicios/archivosc/cuenca_de_la_esperanza/Resistencia_a_la_sequia.pdf"
+  },
+  {
+   "anio": 2020,
+   "nivel_es": "Licenciatura · ENES Morelia, Ciencias Ambientales",
+   "nivel_en": "Undergraduate · ENES Morelia, Ciencias Ambientales",
+   "nivel_pt": "Graduação · ENES Morelia, Ciencias Ambientales",
+   "nivel_fr": "Licence · ENES Morelia, Ciencias Ambientales",
+   "autor": "Alejandro López Mendoza",
+   "titulo": "Conectividad de bosques de Quercus (encinos) en la Cuenca del Lago de Cuitzeo",
+   "rol_es": "Rafael Aguilar-Romero: director. Fernando Pineda-García: codirector",
+   "rol_en": "Rafael Aguilar-Romero: advisor. Fernando Pineda-García: co-advisor",
+   "rol_pt": "Rafael Aguilar-Romero: orientador. Fernando Pineda-García: coorientador",
+   "rol_fr": "Rafael Aguilar-Romero : directeur. Fernando Pineda-García : codirecteur",
+   "url": "https://ru.dgb.unam.mx/server/api/core/bitstreams/7ffece07-ba34-4763-9941-4c0224e9c184/content"
+  },
+  {
+   "anio": 2019,
+   "nivel_es": "Maestría · UNAM",
+   "nivel_en": "Master’s · UNAM",
+   "nivel_pt": "Mestrado · UNAM",
+   "nivel_fr": "Master · UNAM",
+   "autor": "Graciela Jiménez Guzmán",
+   "titulo": "La dimensión fractal como medida descriptiva de la complejidad del dosel y demografía de Quercus castanea y Quercus obtusata en el área voluntaria a la conservación Tsíntani Renacer, Acuitzio del Canje, Michoacán",
+   "rol_es": "Fernando Pineda-García: comité tutor",
+   "rol_en": "Fernando Pineda-García: advisory committee",
+   "rol_pt": "Fernando Pineda-García: comitê tutorial",
+   "rol_fr": "Fernando Pineda-García : comité tutoral",
+   "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000789472/3/0789472.pdf"
+  },
+  {
+   "anio": 2015,
+   "nivel_es": "Licenciatura · UMSNH, Biología",
+   "nivel_en": "Undergraduate · UMSNH, Biología",
+   "nivel_pt": "Graduação · UMSNH, Biología",
+   "nivel_fr": "Licence · UMSNH, Biología",
+   "autor": "Ana Dilia Mota Gutiérrez",
+   "titulo": "Vulnerabilidad del xilema a la formación de embolismos en dos especies del género Quercus (Fagaceae)",
+   "rol_es": "En la lista de estudiantes de Fernando Pineda-García",
+   "rol_en": "Listed among Fernando Pineda-García’s students",
+   "rol_pt": "Na lista de estudantes de Fernando Pineda-García",
+   "rol_fr": "Dans la liste des étudiants de Fernando Pineda-García",
+   "url": "http://www.lanase.unam.mx/members/fernando-pineda.html"
+  }
  ]
 }

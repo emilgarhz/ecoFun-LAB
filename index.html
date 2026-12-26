@@ -184,6 +184,14 @@ main[data-v] .title{background-color:var(--ink)}main[data-v] .join .title{backgr
 .steps div{display:grid;grid-template-columns:1fr 1.4fr;gap:6px 24px;padding:12px 0;border-bottom:1px solid var(--line)}.steps dt{font-weight:600}.steps{margin:18px 0}@media(max-width:560px){.steps div{grid-template-columns:1fr}}
 .apply label{display:block;margin-top:16px;font-size:.9rem}.apply input,.apply select,.apply textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;font:inherit;font-size:16px;color:inherit;background:#fff;border:1px solid var(--line)}
 .apply .send,.body>p .send,.ready a,.ready button{display:inline-block;margin:20px 12px 0 0;padding:12px 20px;border:0;background:#002B5C;color:#fff;font:inherit;cursor:pointer;text-decoration:none}.ready pre{white-space:pre-wrap;font:inherit;background:#fff;border:1px solid var(--line);padding:14px;margin-top:14px}
+.co{min-height:120px}.co-bar{display:flex;flex-wrap:wrap;gap:14px}.co-bar label{display:flex;flex-direction:column;gap:4px;font-size:.85rem}.co-bar select{font:inherit;padding:8px 10px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.co-stats{margin:12px 0 4px;font-weight:600}.co-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.85rem;margin:0}.co-key span::before{content:'';display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:46% 54% 42% 58%;background:var(--azul)}.co-key .b::before{background:var(--safranina)}.co-key .ab::before{background:var(--verde)}
+.co-net{display:block;overflow:visible;margin-top:8px}.co-net line{stroke-linecap:round}.co-net .cc{stroke:var(--ink);stroke-opacity:.09}.co-net .tc{stroke:var(--azul);stroke-opacity:.2}.co-net .tc.t1{stroke:var(--safranina)}.co-net .tt{stroke:var(--verde);stroke-opacity:.35}
+.co-n{cursor:pointer}.co-n path{fill:var(--azul)}.co-n.b path{fill:var(--safranina)}.co-n.ab path{fill:var(--verde)}.co-net text{font-size:11px;text-anchor:middle;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}.co-net text.hide{display:none}.co-hub path{fill:#22301f}.co-hub text{font-size:15px;font-weight:700}
+.co-net.pick line{stroke-opacity:.04}.co-net.pick line.on{stroke-opacity:.85}.co-net.pick .co-n{opacity:.25}.co-net.pick .co-n.on{opacity:1}.co-n.on text.hide,.co-n:hover text.hide,.co-n:focus text.hide{display:block}.co-n.me path,.co-n:focus-visible path{stroke:var(--oro);stroke-width:3px}
+.co-info{margin:12px 0;padding:16px 20px;background:#ECE7DC;display:flex;flex-direction:column;gap:4px}.co-info ul{margin:8px 0 0;padding-left:18px;font-size:.9rem}.co-info li{margin-bottom:6px}
+.co-more{margin-top:10px}.co-more>summary{cursor:pointer;font-weight:600;padding:8px 0}.co-more .scroll{overflow:auto;max-height:420px}.co-more table{width:100%;border-collapse:collapse;font-size:.85rem}.co-more th,.co-more td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}.co-csv{margin-top:10px;font:inherit;padding:10px 16px;border:1px solid var(--azul);background:none;color:var(--azul);cursor:pointer}
+.tesis{list-style:none;padding:0;margin:0}.tesis li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}.tesis li>b{font-size:1.25rem;color:var(--azul)}.tesis li div{display:flex;flex-direction:column;gap:3px}.tesis small{opacity:.75}.tesis .rol{font-style:normal;color:var(--verde);font-weight:600}
 </style>
 </head>
 <body>
@@ -238,7 +246,7 @@ const FECHA = {en:{Ago:'Aug',Mayo:'May',Enero:'Jan',Recurrente:'Recurring'},pt:{
 const fecha = s => String(s||'').replace(/^(Ago|Mayo|Enero|Recurrente)/, m => FECHA[lang]?.[m] || m);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* Nombres científicos en itálicas. Para añadir especies, agrégalas al inicio de esta lista. */
-const sci = s => esc(s).replace(/\b(Avicennia germinans|Quercus microphylla|Quercus purhepecha|Quercus oyamae|Quercus deserticola|Quercus laeta|Quercus castanea|Abies religiosa|Q\. purhepecha|Q\. oyamae|Quercus|Avicennia|Abies)\b/g, '<em>$1</em>');
+const sci = s => esc(s).replace(/\b(Avicennia germinans|Quercus microphylla|Quercus purhepecha|Quercus oyamae|Quercus deserticola|Quercus laeta|Quercus castanea|Quercus obtusata|Abies religiosa|Q\. purhepecha|Q\. oyamae|Quercus|Avicennia|Abies)\b/g, '<em>$1</em>');
 const safeUrl = u => /^(https?:|mailto:)/i.test(u || '') ? esc(u) : '#';
 const list = a => Array.isArray(a) ? a.filter(Boolean) : [];
 const src = p => esc(String(p || '').replace(/^\//, ''));
@@ -370,8 +378,8 @@ const TOCA = {es:'Toca un nombre para ver su especialidad e institución.',en:'T
 function collab() {
   const C = list(D.colaboradores); if (!C.length) return '';
   const n = C.length, P = C.map((_,i) => { const a = -Math.PI/2 + i*2*Math.PI/n; return [50 + 35*Math.cos(a), 50 + 37*Math.sin(a)]; });
-  const [tit] = RED[lang] || RED.es, corto = s => String(s).replace(/^(Dra?\.)\s+/,'');
-  return `<h2 style="margin:70px 0 10px">${tit}</h2><p>${TOCA[lang]||TOCA.es}</p><div class="red${n>9?' muchos':''}"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${P.map(([x,y])=>`<path d="M50 50L${x} ${y}"/>`).join('')}</svg><div class="hub">${document.querySelector('.logo svg').outerHTML}</div>${C.map((c,i)=>`<button type="button" class="col" data-col="${i}" aria-pressed="false" style="left:${P[i][0]}%;top:${P[i][1]}%"><i></i><b>${esc(corto(c.nombre))}</b></button>`).join('')}</div><div class="red-info" aria-live="polite" hidden></div>`;
+  const corto = s => String(s).replace(/^(Dra?\.)\s+/,'');
+  return `<p>${TOCA[lang]||TOCA.es}</p><div class="red${n>9?' muchos':''}"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${P.map(([x,y])=>`<path d="M50 50L${x} ${y}"/>`).join('')}</svg><div class="hub">${document.querySelector('.logo svg').outerHTML}</div>${C.map((c,i)=>`<button type="button" class="col" data-col="${i}" aria-pressed="false" style="left:${P[i][0]}%;top:${P[i][1]}%"><i></i><b>${esc(corto(c.nombre))}</b></button>`).join('')}</div><div class="red-info" aria-live="polite" hidden></div>`;
 }
 addEventListener('click', e => {
   const b = e.target.closest('[data-col]'); if (!b) return;
@@ -381,6 +389,148 @@ addEventListener('click', e => {
   box.hidden = false;
   box.innerHTML = `<strong>${esc(c.nombre)}</strong><span>${esc(g(c,'tema'))}</span><small>${esc(c.institucion)}</small>${c.url?`<a href="${safeUrl(c.url)}" target="_blank" rel="noopener">${t('ver')}</a>`:''}`;
 });
+/* ---------- redes desplegables: colegas, coautorías (OpenAlex) y tesis ---------- */
+const CO = {
+ es:{net:'Red de colaboración',nsub:'colegas de otras instituciones',t:'Red de coautorías',sub:'Fernando Pineda-García y Rafael Aguilar-Romero, según sus publicaciones',load:'Consultando OpenAlex…',fail:'No se pudo consultar OpenAlex. Inténtalo más tarde.',per:'Periodo',all:'Todo',since:'Desde',min:'Publicaciones compartidas (mínimo)',stats:(n,w,e)=>`${n} coautores · ${w} publicaciones · ${e} vínculos entre coautores`,both:'Con ambos',only:'Solo con',tip:'Toca un nombre para ver su institución y las publicaciones compartidas.',list:'Ver como tabla',name:'Nombre',inst:'Institución',csv:'Descargar enlaces (CSV para Gephi o VOSviewer)',shared:'Publicaciones compartidas',how:'Cómo se construye',howp:'Datos en vivo de OpenAlex, buscados por ORCID. Cada punto es una persona; su tamaño crece con el número de publicaciones compartidas con el laboratorio. Una línea gruesa indica más trabajos en común. Las líneas tenues unen a coautores entre sí, solo dentro de publicaciones donde participan Fernando o Rafael (se omiten en trabajos con más de 25 autores). Se excluyen registros de homónimos, erratas y preprints. La cobertura de OpenAlex no es completa y puede tener errores de atribución: la red describe coautorías registradas, no la intensidad real de una colaboración.',th:'Tesis y comités tutorales',thsub:'registros públicos localizados',thnote:'Lista parcial: solo incluye registros que pudimos verificar en una fuente pública. Puede faltar participación en comités y jurados.',src:'Fuente'},
+ en:{net:'Collaboration network',nsub:'colleagues at other institutions',t:'Co-authorship network',sub:'Fernando Pineda-García and Rafael Aguilar-Romero, from their publications',load:'Querying OpenAlex…',fail:'OpenAlex could not be reached. Please try later.',per:'Period',all:'All',since:'Since',min:'Shared publications (minimum)',stats:(n,w,e)=>`${n} co-authors · ${w} publications · ${e} links between co-authors`,both:'With both',only:'Only with',tip:'Tap a name to see their institution and the shared publications.',list:'View as table',name:'Name',inst:'Institution',csv:'Download edges (CSV for Gephi or VOSviewer)',shared:'Shared publications',how:'How it is built',howp:'Live data from OpenAlex, queried by ORCID. Each dot is a person; its size grows with the number of publications shared with the lab. A thicker line means more joint works. Faint lines link co-authors to each other, only within publications that include Fernando or Rafael (omitted for works with more than 25 authors). Records from namesakes, errata and preprints are excluded. OpenAlex coverage is incomplete and may contain attribution errors: the network shows recorded co-authorship, not the real intensity of a collaboration.',th:'Theses and advisory committees',thsub:'public records found',thnote:'Partial list: only records we could verify in a public source. Committee and jury service may be missing.',src:'Source'},
+ pt:{net:'Rede de colaboração',nsub:'colegas de outras instituições',t:'Rede de coautorias',sub:'Fernando Pineda-García e Rafael Aguilar-Romero, segundo suas publicações',load:'Consultando o OpenAlex…',fail:'Não foi possível consultar o OpenAlex. Tente mais tarde.',per:'Período',all:'Tudo',since:'Desde',min:'Publicações em comum (mínimo)',stats:(n,w,e)=>`${n} coautores · ${w} publicações · ${e} vínculos entre coautores`,both:'Com ambos',only:'Só com',tip:'Toque em um nome para ver a instituição e as publicações em comum.',list:'Ver como tabela',name:'Nome',inst:'Instituição',csv:'Baixar ligações (CSV para Gephi ou VOSviewer)',shared:'Publicações em comum',how:'Como é construída',howp:'Dados ao vivo do OpenAlex, buscados por ORCID. Cada ponto é uma pessoa; o tamanho cresce com o número de publicações em comum com o laboratório. Linha mais grossa indica mais trabalhos conjuntos. Linhas tênues ligam coautores entre si, apenas em publicações com Fernando ou Rafael (omitidas em trabalhos com mais de 25 autores). Excluímos homônimos, erratas e preprints. A cobertura do OpenAlex é incompleta e pode ter erros de atribuição: a rede mostra coautorias registradas, não a intensidade real de uma colaboração.',th:'Teses e comitês tutoriais',thsub:'registros públicos encontrados',thnote:'Lista parcial: apenas registros que pudemos verificar em fonte pública. Podem faltar participações em comitês e bancas.',src:'Fonte'},
+ fr:{net:'Réseau de collaboration',nsub:'collègues d’autres institutions',t:'Réseau de cosignatures',sub:'Fernando Pineda-García et Rafael Aguilar-Romero, d’après leurs publications',load:'Interrogation d’OpenAlex…',fail:'OpenAlex est inaccessible. Réessayez plus tard.',per:'Période',all:'Tout',since:'Depuis',min:'Publications communes (minimum)',stats:(n,w,e)=>`${n} coauteurs · ${w} publications · ${e} liens entre coauteurs`,both:'Avec les deux',only:'Seulement avec',tip:'Touchez un nom pour voir son institution et les publications communes.',list:'Voir en tableau',name:'Nom',inst:'Institution',csv:'Télécharger les liens (CSV pour Gephi ou VOSviewer)',shared:'Publications communes',how:'Méthode',howp:'Données en direct d’OpenAlex, interrogées par ORCID. Chaque point est une personne ; sa taille croît avec le nombre de publications communes avec le laboratoire. Un trait épais indique plus de travaux communs. Les traits fins relient les coauteurs entre eux, uniquement dans les publications avec Fernando ou Rafael (omis au-delà de 25 auteurs). Les homonymes, errata et prépublications sont exclus. La couverture d’OpenAlex est incomplète et peut contenir des erreurs d’attribution : le réseau montre des cosignatures enregistrées, pas l’intensité réelle d’une collaboration.',th:'Mémoires, thèses et comités tutoraux',thsub:'traces publiques trouvées',thnote:'Liste partielle : seulement ce que nous avons pu vérifier dans une source publique. Des comités et jurys peuvent manquer.',src:'Source'}};
+const coCfg = () => { const c = D.coautoria || {}; return c.mostrar !== false && list(c.autores).length ? c : null; };
+function redes() {
+  const a = CO[lang] || CO.es, n = list(D.colaboradores).length, th = list(D.tesis), cfg = coCfg();
+  const fold = (cls, t, s, body) => `<details class="acc ${cls}"><summary><strong>${t}</strong><span>${s}</span></summary><div class="body">${body}</div></details>`;
+  return `<div class="folds">${n ? fold('', a.net, `${n} ${a.nsub}`, collab()) : ''}${cfg ? fold('coacc', a.t, a.sub, `<div class="co"><p class="co-msg">${a.load}</p></div>`) : ''}${th.length ? fold('', a.th, `${th.length} ${a.thsub}`, `<ol class="tesis">${th.slice().sort((x,y)=>y.anio-x.anio).map(x=>`<li><b>${esc(x.anio)}</b><div><small>${esc(g(x,'nivel'))}</small><strong>${esc(x.autor)}</strong><span>${sci(x.titulo)}</span><em class="rol">${esc(g(x,'rol'))}</em>${x.url?`<a href="${safeUrl(x.url)}" target="_blank" rel="noopener">${a.src} ↗</a>`:''}</div></li>`).join('')}</ol><p class="small">${a.thnote}</p>`) : ''}</div>`;
+}
+/* Trae y depura las publicaciones. Una sola consulta por sesión */
+let coData;
+function coFetch() {
+  const cfg = coCfg(), ids = list(cfg.autores).map(x => x.orcid).join('|');
+  const url = `https://api.openalex.org/works?filter=author.orcid:${ids}&per-page=100&select=id,doi,title,publication_year,type,primary_topic,authorships`;
+  return coData = coData || (async () => {
+    let cur = '*', out = [];
+    while (cur) { const r = await fetch(url + '&cursor=' + encodeURIComponent(cur)); if (!r.ok) throw r.status; const j = await r.json(); out.push(...j.results); cur = j.results.length ? j.meta.next_cursor : null; }
+    return coClean(out, cfg);
+  })().catch(e => { coData = null; throw e; });
+}
+function coClean(works, cfg) {
+  const bare = d => String(d || '').toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '');
+  const no = new Set(list(cfg.excluir_doi).map(bare)), seen = new Set();
+  return works.filter(w => {
+    const key = String(w.title || '').toLowerCase().replace(/<[^>]+>/g,'').replace(/[^a-z0-9áéíóúñ]+/g, '');
+    const ok = key && ['article','review','book','book-chapter'].includes(w.type)
+      && !/^(correction|erratum|corrigendum)/i.test(w.title)
+      && !/financial stability|estabilidad financiera/i.test(w.title)
+      && !/fields\/(14|20)$/.test(w.primary_topic?.field?.id || '')
+      && !no.has(bare(w.doi)) && !seen.has(key);
+    seen.add(key); return ok;
+  });
+}
+/* Nodos = personas; peso = publicaciones compartidas */
+function coGraph(works, since, min) {
+  const T = list(coCfg().autores), W = works.filter(w => (w.publication_year || 0) >= since), P = new Map();
+  const oid = a => String(a.orcid || '').replace(/^.*orcid\.org\//, '');
+  const tutorIds = new Map();
+  W.forEach(w => w.authorships.forEach(s => { const i = T.findIndex(t => t.orcid === oid(s.author)); if (i >= 0) tutorIds.set(s.author.id, i); }));
+  const people = w => { const m = new Map(); w.authorships.forEach(s => { if (s.author?.id) { const k = tutorIds.has(s.author.id) ? 'T' + tutorIds.get(s.author.id) : s.author.id; m.set(k, s); } }); return m; };
+  W.forEach(w => { const m = people(w), mine = T.map((_,i) => m.has('T'+i));
+    if (!mine.some(Boolean)) return;
+    m.forEach((s, k) => { if (k[0] === 'T') return;
+      const p = P.get(k) || {id:k, name:s.author.display_name, inst:new Map(), n:0, by:T.map(()=>0), works:[]};
+      p.n++; mine.forEach((v,i) => { if (v) p.by[i]++; }); p.works.push(w);
+      list(s.institutions).forEach(x => p.inst.set(x.display_name, (p.inst.get(x.display_name)||0)+1)); P.set(k, p); }); });
+  const nodes = [...P.values()].filter(p => p.n >= min).sort((a,b) => b.n-a.n || a.name.localeCompare(b.name));
+  nodes.forEach(p => p.where = [...p.inst].sort((a,b)=>b[1]-a[1])[0]?.[0] || '—');
+  const idx = new Map(nodes.map((p,i)=>[p.id,i])), E = new Map();
+  let joint = 0;
+  W.forEach(w => { const m = people(w); if (m.has('T0') && m.has('T1')) joint++;
+    if (w.authorships.length > 25) return;
+    const ks = [...m.keys()].filter(k => idx.has(k)).map(k => idx.get(k));
+    ks.forEach(a => ks.forEach(b => { if (a < b) E.set(a+'-'+b, (E.get(a+'-'+b)||0)+1); })); });
+  return {T, nodes, edges:[...E].map(([k,n]) => [...k.split('-').map(Number), n]), joint, works:W.length};
+}
+/* Disposición por fuerzas con semilla fija: los dos tutores anclan, lo compartido queda en medio */
+function coLayout(G, width) {
+  const wide = width > 640, r = rnd(11); r();
+  const short = s => { const z = String(s).trim().split(/\s+/); return z.length < 2 ? z[0] : z[0][0] + '. ' + z.slice(1).filter(x => !/^[A-Z]\.?$/.test(x)).join(' '); };
+  const few = G.nodes.length <= (wide ? 45 : 14);
+  const N = G.nodes.map(p => { const lab = few || p.n >= (wide ? 3 : 4), rad = 5 + 3*Math.sqrt(p.n), text = short(p.name);
+    return {p, rad, lab, text, w: lab ? Math.max(rad*2, text.length*5.9) + 6 : rad*2 + 5, h: rad*2 + (lab ? 15 : 5)}; });
+  const H = Math.max(wide ? 600 : 640, Math.min(1500, N.reduce((s,n)=>s+n.w*n.h,0) * 2.4 / width));
+  const hubs = (wide ? [[.34,.5],[.68,.5]] : [[.5,.3],[.5,.72]]).slice(0, G.T.length).map(([x,y],i) => ({x:x*width, y:y*H, rad:24, w:110, h:66, fix:true, i}));
+  N.forEach(n => { const t = n.p.by[0] + (n.p.by[1]||0) || 1;
+    const cx = hubs.reduce((s,h,i)=>s+h.x*n.p.by[i],0)/t, cy = hubs.reduce((s,h,i)=>s+h.y*n.p.by[i],0)/t, ang = r()*6.283, d = 60 + r()*Math.min(width,H)*.35;
+    n.x = cx + d*Math.cos(ang); n.y = cy + d*Math.sin(ang); });
+  const all = [...hubs, ...N], k = Math.sqrt(width*H/(all.length+1));
+  for (let it=0; it<320; it++) {
+    const cool = 1 - it/340, F = N.map(()=>[0,0]);
+    N.forEach((n,i) => {
+      all.forEach(m => { if (m === n) return; let dx=n.x-m.x, dy=n.y-m.y, d2=dx*dx+dy*dy||1; const f=Math.min(k*k*(m.fix?.6:.25)/d2, 1.5)*.12; F[i][0]+=dx*f; F[i][1]+=dy*f; });
+      hubs.forEach((h,j) => { if (!n.p.by[j]) return; const dx=h.x-n.x, dy=h.y-n.y, d=Math.hypot(dx,dy)||1, rest=Math.max(80, Math.min(k*1.3, 260) - 12*n.p.n), f=(d-rest)/d*.09; F[i][0]+=dx*f; F[i][1]+=dy*f; }); });
+    G.edges.forEach(([a,b,w]) => { const dx=N[b].x-N[a].x, dy=N[b].y-N[a].y, f=.0025*Math.min(w,4); F[a][0]+=dx*f; F[a][1]+=dy*f; F[b][0]-=dx*f; F[b][1]-=dy*f; });
+    N.forEach((n,i) => { const d=Math.hypot(...F[i])||1, step=Math.min(d, 18*cool+1); n.x+=F[i][0]/d*step; n.y+=F[i][1]/d*step; });
+    for (let i=0;i<all.length;i++) for (let j=0;j<i;j++) { const a=all[i], b=all[j]; if (a.fix && b.fix) continue;
+      const ox=(a.w+b.w)/2 - Math.abs(a.x-b.x), oy=(a.h+b.h)/2 - Math.abs(a.y-b.y); if (ox<=0 || oy<=0) continue;
+      const share = a.fix||b.fix ? 1 : .5;
+      if (ox < oy) { const s=Math.sign(a.x-b.x)||1; if (!a.fix) a.x+=s*ox*share; if (!b.fix) b.x-=s*ox*share; }
+      else { const s=Math.sign(a.y-b.y)||1; if (!a.fix) a.y+=s*oy*share; if (!b.fix) b.y-=s*oy*share; } }
+    N.forEach(n => { n.x=Math.max(n.w/2, Math.min(width-n.w/2, n.x)); n.y=Math.max(n.h/2, Math.min(H-n.h/2, n.y)); });
+  }
+  return {N, hubs, H};
+}
+/* Célula irregular */
+function blob(x, y, rad, seed) {
+  const r = rnd(seed); r(); const n = 7;
+  return 'M' + Array.from({length:n}, (_,i) => { const a = i*6.283/n + r()*.3, q = rad*(.8 + r()*.45); return `${(x+q*Math.cos(a)).toFixed(1)} ${(y+q*Math.sin(a)).toFixed(1)}`; }).join('L') + 'Z';
+}
+const coState = {since:0, min:2};
+let coView;
+function coDraw() {
+  const box = document.querySelector('.coacc[open] .co'); if (!box) return;
+  const a = CO[lang] || CO.es;
+  coFetch().then(works => {
+    if (!box.isConnected) return;
+    const G = coGraph(works, coState.since, coState.min), W = Math.max(300, box.clientWidth), L = coLayout(G, W), sur = s => s.split(' ').slice(1).join(' ') || s;
+    coView = {G, L};
+    const kind = p => p.by[0] && p.by[1] ? 'ab' : p.by[0] ? 'a' : 'b';
+    const hubs = L.hubs, line = (x1,y1,x2,y2,w,cls,i,j) => `<line class="${cls}" data-i="${i}" data-j="${j}" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke-width="${w.toFixed(1)}"/>`;
+    const lines = G.edges.map(([i,j,w]) => line(L.N[i].x, L.N[i].y, L.N[j].x, L.N[j].y, .6+.35*(w-1), 'cc', i, j)).join('')
+      + L.N.map((n,i) => hubs.map((h,t) => n.p.by[t] ? line(h.x, h.y, n.x, n.y, .7+.75*(n.p.by[t]-1), 'tc t'+t, i, 'h') : '').join('')).join('')
+      + (hubs.length > 1 && G.joint ? line(hubs[0].x, hubs[0].y, hubs[1].x, hubs[1].y, 2+G.joint, 'tt', 'h', 'h') : '');
+    const years = [0, 2016, 2021];
+    box.innerHTML = `<div class="co-bar"><label>${a.per}<select data-co="since">${years.map(y=>`<option value="${y}"${y===coState.since?' selected':''}>${y ? a.since+' '+y : a.all}</option>`).join('')}</select></label><label>${a.min}<select data-co="min">${[1,2,3,5].map(v=>`<option${v===coState.min?' selected':''}>${v}</option>`).join('')}</select></label></div>
+    <p class="co-stats" aria-live="polite">${a.stats(G.nodes.length, G.works, G.edges.length)}</p>
+    <p class="co-key"><span class="a">${a.only} ${esc(sur(G.T[0].nombre))}</span>${G.T[1]?`<span class="b">${a.only} ${esc(sur(G.T[1].nombre))}</span><span class="ab">${a.both}</span>`:''}</p>
+    <svg class="co-net" viewBox="0 0 ${W} ${L.H}" width="100%" height="${L.H}" role="group" aria-label="${a.t}">${lines}
+    ${L.N.map((n,i)=>`<g class="co-n ${kind(n.p)}" data-co-n="${i}" tabindex="0" role="button" aria-label="${esc(n.p.name)}: ${n.p.n}"><path d="${blob(n.x, n.y-(n.lab?6:0), n.rad, i+3)}"/><text x="${n.x.toFixed(1)}" y="${(n.y-(n.lab?6:0)+n.rad+11).toFixed(1)}"${n.lab?'':' class="hide"'}>${esc(n.text)}</text><title>${esc(n.p.name)} · ${n.p.n}</title></g>`).join('')}
+    ${hubs.map((h,i)=>`<g class="co-hub"><path d="${blob(h.x, h.y-9, h.rad, 40+i)}"/><text x="${h.x}" y="${h.y+27}">${esc(sur(G.T[i].nombre))}</text></g>`).join('')}</svg>
+    <div class="co-info" aria-live="polite"><span>${a.tip}</span></div>
+    <details class="co-more"><summary>${a.list}</summary><div class="scroll"><table><thead><tr><th>${a.name}</th><th>${a.inst}</th>${G.T.map(t=>`<th>${esc(sur(t.nombre))}</th>`).join('')}</tr></thead><tbody>${G.nodes.map(p=>`<tr><td>${esc(p.name)}</td><td>${esc(p.where)}</td>${p.by.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div><button type="button" class="co-csv">${a.csv}</button></details>
+    <details class="co-more"><summary>${a.how}</summary><p>${a.howp}</p></details>`;
+  }).catch(() => { box.innerHTML = `<p class="co-msg">${a.fail}</p>`; });
+}
+function coPick(i) {
+  const {G} = coView, p = G.nodes[i], a = CO[lang] || CO.es, svg = document.querySelector('.co-net');
+  const near = new Set([i]); G.edges.forEach(([x,y]) => { if (x===i) near.add(y); if (y===i) near.add(x); });
+  svg.classList.add('pick');
+  svg.querySelectorAll('.co-n').forEach(n => n.classList.toggle('on', near.has(+n.dataset.coN)));
+  svg.querySelectorAll('.co-n').forEach(n => n.classList.toggle('me', +n.dataset.coN === i));
+  svg.querySelectorAll('line').forEach(l => l.classList.toggle('on', l.dataset.i == i || l.dataset.j == i));
+  const plain = s => String(s).replace(/<[^>]+>/g,'');
+  document.querySelector('.co-info').innerHTML = `<strong>${esc(p.name)}</strong><small>${esc(p.where)}</small><span>${a.shared}: ${p.n}</span><ul>${p.works.slice().sort((x,y)=>y.publication_year-x.publication_year).map(w=>`<li>${w.publication_year} · ${w.doi?`<a href="${safeUrl(w.doi)}" target="_blank" rel="noopener">${sci(plain(w.title))} ↗</a>`:sci(plain(w.title))}</li>`).join('')}</ul>`;
+}
+addEventListener('click', e => {
+  const n = e.target.closest('[data-co-n]'); if (n) return coPick(+n.dataset.coN);
+  if (!e.target.closest('.co-csv')) return;
+  const {G} = coView, q = s => `"${String(s).replace(/"/g,'""')}"`, rows = [['Source','Target','Weight']];
+  G.nodes.forEach(p => p.by.forEach((v,t) => { if (v) rows.push([G.T[t].nombre, p.name, v]); }));
+  if (G.T[1] && G.joint) rows.push([G.T[0].nombre, G.T[1].nombre, G.joint]);
+  G.edges.forEach(([x,y,w]) => rows.push([G.nodes[x].name, G.nodes[y].name, w]));
+  const l = document.createElement('a'); l.href = URL.createObjectURL(new Blob(['\ufeff' + rows.map(r=>r.map(q).join(',')).join('\n')], {type:'text/csv'})); l.download = 'ecofun-coautorias.csv'; l.click(); setTimeout(() => URL.revokeObjectURL(l.href), 1000);
+});
+addEventListener('keydown', e => { const n = e.target.closest?.('[data-co-n]'); if (n && (e.key==='Enter'||e.key===' ')) { e.preventDefault(); coPick(+n.dataset.coN); } });
+addEventListener('change', e => { const s = e.target.closest('[data-co]'); if (s) { coState[s.dataset.co] = +s.value; coDraw(); } });
+addEventListener('toggle', e => { if (e.target.classList?.contains('coacc') && e.target.open && !e.target.querySelector('.co-net')) coDraw(); }, true);
+let coW = innerWidth, coT; addEventListener('resize', () => { if (innerWidth === coW) return; coW = innerWidth; clearTimeout(coT); coT = setTimeout(coDraw, 200); });
 const narrow = matchMedia('(max-width:760px)');
 function network(people) {
   const P = people.map(x=>[x, rnd(seedOf(x[0].nombre))()]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
@@ -589,7 +739,7 @@ const view = {
   </div></section>`; },
  equipo: () => { const E = list(D.equipo).map((m,i)=>[m,i]);
   return `<section><div class="wrap"><h1 class="title">${t('equipo')}</h1><p>${t('red')}</p>${network(E.filter(([m])=>m.estado!=='anterior'))}
-  <h2 style="margin:60px 0 24px">${t('anteriores')}</h2><div class="former">${E.filter(([m])=>m.estado==='anterior').map(([m,i])=>`<button data-person="${i}"><strong>${esc(m.nombre)}</strong><br><span class="note">${sci(g(m,'rol'))}</span></button>`).join('')}</div>${collab()}</div></section>`; },
+  <h2 style="margin:60px 0 24px">${t('anteriores')}</h2><div class="former">${E.filter(([m])=>m.estado==='anterior').map(([m,i])=>`<button data-person="${i}"><strong>${esc(m.nombre)}</strong><br><span class="note">${sci(g(m,'rol'))}</span></button>`).join('')}</div>${redes()}</div></section>`; },
  divulgacion: () => `<section><div class="wrap"><h1 class="title">${t('divulgacion')}</h1><div class="cards">${list(D.divulgacion).map((a,i)=>`<article>${photo(a.foto,g(a,'titulo'),'')||(DIBUJO[a.ilustracion]?DIBUJO[a.ilustracion](g(a,'titulo')):art(g(a,'titulo'), i))}<div class="mono">${esc(fecha(a.fecha))} · ${esc(a.lugar)}</div><h3>${sci(g(a,'titulo'))}</h3><p>${sci(g(a,'texto'))}</p>${a.url?`<a href="${safeUrl(a.url)}" target="_blank" rel="noopener">${t('ver')}</a>`:''}</article>`).join('')}</div>
   ${list(D.seminarios).length?`<h2 style="margin:80px 0 24px">${t('sem')}</h2><ul class="index">${list(D.seminarios).map(s=>`<li style="padding:20px 0"><div class="mono">${esc(s.fecha)} · ${esc(s.lugar)}</div><h3>${sci(g(s,'titulo'))}</h3><p>${esc(s.ponente)}</p></li>`).join('')}</ul>`:''}</div></section>`,
  unete: () => `<section class="join">${D.general.foto_portada?`<img class="bg" src="${src(D.general.foto_portada)}" alt="">`:''}<div class="wrap"><h1 class="title">${t('unete')}</h1><p class="lead">${sci(g(D.general,'unete'))}</p></div></section>${jobs()}`,

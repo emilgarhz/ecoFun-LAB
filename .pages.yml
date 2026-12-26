@@ -142,6 +142,36 @@ content:
           - { name: nota_en, label: "Por qué leerla (inglés)", type: string }
           - { name: nota_pt, label: "Por qué leerla (portugués)", type: string }
           - { name: nota_fr, label: "Por qué leerla (francés)", type: string }
+      - name: coautoria
+        label: "Red de coautorías (OpenAlex)"
+        type: object
+        fields:
+          - { name: mostrar, label: "Mostrar la red", type: boolean }
+          - name: autores
+            label: "Autores (ORCID)"
+            type: object
+            list: true
+            fields:
+              - { name: nombre, label: "Nombre", type: string }
+              - { name: orcid, label: "ORCID (solo el número)", type: string }
+          - { name: excluir_doi, label: "DOI a excluir (homónimos o errores)", type: string, list: true }
+      - name: tesis
+        label: "Tesis y comités tutorales"
+        type: object
+        list: true
+        fields:
+          - { name: anio, label: "Año", type: number }
+          - { name: nivel_es, label: "Nivel e institución (español)", type: string }
+          - { name: nivel_en, label: "Nivel e institución (inglés)", type: string }
+          - { name: nivel_pt, label: "Nivel e institución (portugués)", type: string }
+          - { name: nivel_fr, label: "Nivel e institución (francés)", type: string }
+          - { name: autor, label: "Estudiante", type: string }
+          - { name: titulo, label: "Título", type: string }
+          - { name: rol_es, label: "Participación (español)", type: string }
+          - { name: rol_en, label: "Participación (inglés)", type: string }
+          - { name: rol_pt, label: "Participación (portugués)", type: string }
+          - { name: rol_fr, label: "Participación (francés)", type: string }
+          - { name: url, label: "Fuente pública (enlace)", type: string }
       - name: colaboradores
         label: "Red de colaboración"
         type: object
