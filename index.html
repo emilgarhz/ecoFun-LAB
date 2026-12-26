@@ -192,6 +192,27 @@ main[data-v] .title{background-color:var(--ink)}main[data-v] .join .title{backgr
 .co-info{margin:12px 0;padding:16px 20px;background:#ECE7DC;display:flex;flex-direction:column;gap:4px}.co-info ul{margin:8px 0 0;padding-left:18px;font-size:.9rem}.co-info li{margin-bottom:6px}
 .co-more{margin-top:10px}.co-more>summary{cursor:pointer;font-weight:600;padding:8px 0}.co-more .scroll{overflow:auto;max-height:420px}.co-more table{width:100%;border-collapse:collapse;font-size:.85rem}.co-more th,.co-more td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}.co-csv{margin-top:10px;font:inherit;padding:10px 16px;border:1px solid var(--azul);background:none;color:var(--azul);cursor:pointer}
 .tesis{list-style:none;padding:0;margin:0}.tesis li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}.tesis li>b{font-size:1.25rem;color:var(--azul)}.tesis li div{display:flex;flex-direction:column;gap:3px}.tesis small{opacity:.75}.tesis .rol{font-style:normal;color:var(--verde);font-weight:600}
+.gal{padding-bottom:0!important}.gal .lead{max-width:52ch;margin-bottom:34px}
+.pano{overflow-x:auto;height:min(58vh,520px);min-height:260px;cursor:grab;clip-path:polygon(0 4%,23% 0,52% 3%,79% 0,100% 5%,100% 96%,74% 100%,46% 97%,19% 100%,0 95%)}
+.pano img{height:100%;width:auto;max-width:none;display:block}.panocap{margin-top:8px}
+.gtabs{display:flex;flex-wrap:wrap;gap:10px;margin:56px 0 28px}
+.gtabs button{font:700 14px 'EF',sans-serif;text-transform:uppercase;border:0;background:rgba(0,43,92,.08);color:var(--azul);padding:12px 20px;cursor:pointer;clip-path:polygon(3% 8%,55% 0,100% 6%,96% 94%,40% 100%,0 90%)}
+.gtabs button[aria-pressed=true]{background:var(--azul);color:#fff}
+.gmos{columns:3 280px;column-gap:18px}.gmos[hidden]{display:none}
+.gal figure{margin:0 0 22px;break-inside:avoid}
+.gt button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
+.gt img{display:block;width:100%;height:auto;transition:transform .7s}.gt button:hover img{transform:scale(1.05)}
+.gt.s0 button{clip-path:polygon(0 3%,44% 0,100% 2%,97% 97%,52% 100%,2% 96%)}.gt.s1 button{clip-path:polygon(3% 0,100% 4%,98% 55%,100% 98%,38% 96%,0 100%,2% 42%)}
+.gt.s2 button{clip-path:polygon(0 0,60% 3%,100% 0,96% 100%,31% 97%,3% 99%)}.gt.s3 button{clip-path:polygon(2% 4%,71% 0,98% 3%,100% 95%,64% 100%,0 97%)}
+.gal figcaption,#dlg figcaption{padding-top:8px;display:flex;flex-direction:column;gap:2px}.gal figcaption span,#dlg figcaption span{font-size:12px;opacity:.7}
+.gvids{display:flex;flex-wrap:wrap;gap:22px;margin:56px 0 70px;align-items:flex-start}.gv{flex:1 1 420px;min-width:0}.gal .gv.v{flex:0 1 300px}.gv.v video{aspect-ratio:9/16}
+.gv video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#101512}
+.gfondo{position:relative;min-height:min(80vh,620px);display:flex;align-items:flex-end;color:#fff;background:#101512;overflow:hidden}
+.gfondo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gfondo::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(10,14,12,.75))}
+.gfondo .wrap{position:relative;z-index:1;width:100%;padding-bottom:48px}.gfondo h2{font-size:clamp(1.8rem,4vw,3.4rem);line-height:1.05;max-width:18ch;margin-bottom:18px}
+.gfondo .send{display:inline-block;width:auto;background:#fff;color:#002B5C;padding:12px 22px;text-decoration:none;font-weight:700}
+dialog#dlg.foto{width:min(1100px,94vw);max-width:94vw}#dlg.foto figure{margin:0}#dlg.foto figure img{display:block;max-width:100%;max-height:74vh;margin:auto}
 </style>
 </head>
 <body>
@@ -238,7 +259,7 @@ const UI = {
   les:'Feuille et bois : deux axes',lesD:'Placez une espèce selon sa masse foliaire surfacique (LMA) et la densité de son bois (WD). Les axes restent séparés car ils ne covarient pas toujours.',lesN:'Schéma conceptuel, pas un modèle ajusté. Les pointillés coupent en deux la gamme affichée ; ce ne sont pas des seuils biologiques.',
   q:['feuille peu coûteuse · bois dense','feuille coûteuse · bois dense','feuille peu coûteuse · bois léger','feuille coûteuse · bois léger']}
 };
-const VIEWS = ['inicio','proyectos','explora','equipo','noticias','divulgacion','unete','contacto'];
+const VIEWS = ['inicio','proyectos','galeria','explora','equipo','noticias','divulgacion','unete','contacto'];
 const t = k => UI[lang][k];
 /* si falta un idioma se usa inglés y, si no, español */
 const g = (o, k) => (o && [o[k+'_'+lang], lang!=='es' && o[k+'_en'], o[k+'_es']].find(v => v && v.length)) || '';
@@ -701,7 +722,54 @@ function jobs() {
    <div class="talk"><p class="lead">${sci(g(D.general,'ideas'))}</p>${mail()}</div>
   </div></section>`;
 }
+/* ---------- Galería ---------- */
+const GA = {
+ es:{galeria:'Galería',g:{manglar:'Manglar',paisaje:'Paisajes',campo:'En el campo',lab:'Laboratorio y vivero'},pano:'Panorámica 360°. Desliza para recorrerla.',dron:'Video de campo',sal:'¿Quieres salir al campo con nosotros?',ir:'Únete'},
+ en:{galeria:'Gallery',g:{manglar:'Mangrove',paisaje:'Landscapes',campo:'In the field',lab:'Lab and greenhouse'},pano:'360° panorama. Swipe to explore it.',dron:'Field video',sal:'Want to come to the field with us?',ir:'Join'},
+ pt:{galeria:'Galeria',g:{manglar:'Manguezal',paisaje:'Paisagens',campo:'Em campo',lab:'Laboratório e viveiro'},pano:'Panorâmica 360°. Deslize para percorrer.',dron:'Vídeo de campo',sal:'Quer ir a campo com a gente?',ir:'Participe'},
+ fr:{galeria:'Galerie',g:{manglar:'Mangrove',paisaje:'Paysages',campo:'Sur le terrain',lab:'Laboratoire et pépinière'},pano:'Panorama à 360°. Faites glisser pour l’explorer.',dron:'Vidéo de terrain',sal:'Envie de venir sur le terrain avec nous ?',ir:'Rejoindre'}};
+Object.keys(GA).forEach(k => UI[k].galeria = GA[k].galeria);
+let galTab = 'manglar';
+const galProj = id => list(D.proyectos).find(p => p.id === id);
+function galCap(f) {
+  const p = galProj(f.proyecto), tit = g(f,'titulo'), meta = [f.lugar, p ? g(p,'corto') : ''].filter(Boolean).map(sci).join(' · ');
+  return tit || meta ? `<figcaption>${tit?`<strong>${sci(tit)}</strong>`:''}${meta?`<span class="mono">${meta}</span>`:''}</figcaption>` : '';
+}
+function galTile(f, i) {
+  const label = esc(g(f,'titulo') || GA[lang].g[f.grupo] || GA[lang].dron);
+  if (f.video) return `<figure class="gv${f.vertical?' v':''}"><video src="${src(f.video)}" poster="${src(f.archivo)}" controls playsinline preload="none" aria-label="${label}"></video>${galCap(f)}</figure>`;
+  return `<figure class="gt s${i%4}"><button type="button" data-gal="${esc(f.n)}" aria-label="${label}"><img src="${src(f.archivo)}" alt="${label}" loading="lazy"></button>${galCap(f)}</figure>`;
+}
+function galleryView() {
+  const G = D.galeria || {}, a = GA[lang], F = list(G.fotos);
+  const groups = Object.keys(a.g).filter(k => F.some(f => !f.video && f.grupo === k));
+  if (!groups.includes(galTab)) galTab = groups[0];
+  const pano = F.find(f => f.grupo === 'pano'), vids = F.filter(f => f.video);
+  return `<section class="gal"><div class="wrap"><h1 class="title">${a.galeria}</h1><p class="lead">${sci(g(G,'intro'))}</p></div>
+   ${pano?`<div class="pano" tabindex="0" aria-label="${a.pano}"><img src="${src(pano.archivo)}" alt="${a.pano}"></div><div class="wrap panocap"><p class="mono">${a.pano}</p>${galCap(pano)}</div>`:''}
+   <div class="wrap"><div class="gtabs" role="group">${groups.map(k=>`<button type="button" data-tab="${k}" aria-pressed="${k===galTab}">${a.g[k]}</button>`).join('')}</div>
+   ${groups.map(k=>`<div class="gmos" data-grupo="${k}"${k===galTab?'':' hidden'}>${F.filter(f=>!f.video&&f.grupo===k).map(galTile).join('')}</div>`).join('')}
+   ${vids.length?`<div class="gvids">${vids.map(galTile).join('')}</div>`:''}</div>
+   ${G.fondo?`<div class="gfondo"><video src="${src(G.fondo)}" poster="${src(G.fondo_imagen)}" muted loop playsinline preload="none" aria-hidden="true"></video><div class="wrap"><h2>${a.sal}</h2><a class="send" href="#unete">${a.ir} →</a></div></div>`:''}
+  </section>`;
+}
+let galIO;
+function galInit() {
+  galIO?.disconnect();
+  const v = document.querySelector('.gfondo video');
+  if (v && !matchMedia('(prefers-reduced-motion: reduce)').matches) { galIO = new IntersectionObserver(([e]) => e.isIntersecting ? v.play().catch(()=>{}) : v.pause()); galIO.observe(v); }
+  const p = document.querySelector('.pano'); if (p) { const im = p.querySelector('img'), mid = () => p.scrollLeft = (p.scrollWidth - p.clientWidth) / 2; im.complete ? mid() : im.onload = mid; }
+}
+document.addEventListener('click', e => {
+  const tab = e.target.closest('[data-tab]'), ph = e.target.closest('[data-gal]');
+  if (tab) { galTab = tab.dataset.tab; document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed', b===tab)); document.querySelectorAll('[data-grupo]').forEach(d=>d.hidden = d.dataset.grupo !== galTab); }
+  if (ph) { const f = list(D.galeria.fotos).find(x => String(x.n) === ph.dataset.gal), d = document.getElementById('dlg');
+    d.setAttribute('aria-label', ph.getAttribute('aria-label')); d.classList.add('foto');
+    d.innerHTML = `<form method="dialog" style="text-align:right"><button class="mono">${t('cerrar')}</button></form><figure><img src="${src(f.archivo)}" alt="${esc(ph.getAttribute('aria-label'))}">${galCap(f)}</figure>`;
+    d.showModal(); d.scrollTop = 0; d.addEventListener('close', () => d.classList.remove('foto'), {once:true}); }
+});
 const view = {
+ galeria: galleryView,
  inicio: () => `
   <div class="sky"><div class="wrap">
    ${emblem()}
@@ -811,7 +879,7 @@ function render() {
   document.getElementById('foot').innerHTML = `<strong>${document.querySelector('.logo svg').outerHTML}<span>ECO<i>FUN</i></span></strong><p>${t('lab')}</p><small>ENES Unidad Morelia · Universidad Nacional Autónoma de México</small>`;
   /* contador: un solo elemento para no sumar visitas al cambiar de pestaña; solo en el sitio publicado */
   if (location.hostname.endsWith('github.io')) contador();
-  demos(); wire();
+  demos(); wire(); galInit();
   const target = sub && document.getElementById('p-' + sub);
   if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
 }

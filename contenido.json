@@ -1583,5 +1583,237 @@
    "rol_fr": "Dans la liste des étudiants de Fernando Pineda-García",
    "url": "http://www.lanase.unam.mx/members/fernando-pineda.html"
   }
- ]
+ ],
+ "galeria": {
+  "intro_es": "Lo que hacemos, visto desde el campo, el aire y el laboratorio.",
+  "intro_en": "What we do, seen from the field, the air and the lab.",
+  "intro_pt": "O que fazemos, visto do campo, do ar e do laboratório.",
+  "intro_fr": "Ce que nous faisons, vu du terrain, des airs et du laboratoire.",
+  "fondo": "fotos/galeria/v01.mp4",
+  "fondo_imagen": "fotos/galeria/v01.webp",
+  "fotos": [
+   {
+    "n": 7,
+    "grupo": "pano",
+    "archivo": "fotos/galeria/pano.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Guerrero",
+    "proyecto": ""
+   },
+   {
+    "n": 15,
+    "grupo": "manglar",
+    "archivo": "fotos/galeria/g15.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Jalisco",
+    "proyecto": ""
+   },
+   {
+    "n": 25,
+    "grupo": "manglar",
+    "archivo": "fotos/galeria/g25.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Jalisco",
+    "proyecto": ""
+   },
+   {
+    "n": 24,
+    "grupo": "manglar",
+    "archivo": "fotos/galeria/g24.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Jalisco",
+    "proyecto": ""
+   },
+   {
+    "n": 13,
+    "grupo": "manglar",
+    "archivo": "fotos/galeria/g13.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Guerrero",
+    "proyecto": ""
+   },
+   {
+    "n": 5,
+    "grupo": "manglar",
+    "archivo": "fotos/galeria/g05.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Sonora",
+    "proyecto": ""
+   },
+   {
+    "n": 22,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g22.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Sonora",
+    "proyecto": ""
+   },
+   {
+    "n": 14,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g14.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": ""
+   },
+   {
+    "n": 23,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g23.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": ""
+   },
+   {
+    "n": 18,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g18.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": ""
+   },
+   {
+    "n": 17,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g17.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": ""
+   },
+   {
+    "n": 10,
+    "grupo": "paisaje",
+    "archivo": "fotos/galeria/g10.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Jalisco",
+    "proyecto": ""
+   },
+   {
+    "n": 16,
+    "grupo": "campo",
+    "archivo": "fotos/galeria/g16.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": ""
+   },
+   {
+    "n": 21,
+    "grupo": "campo",
+    "archivo": "fotos/galeria/g21.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": ""
+   },
+   {
+    "n": 20,
+    "grupo": "campo",
+    "archivo": "fotos/galeria/g20.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Guerrero",
+    "proyecto": ""
+   },
+   {
+    "n": 9,
+    "grupo": "campo",
+    "archivo": "fotos/galeria/g09.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Nayarit",
+    "proyecto": ""
+   },
+   {
+    "n": 2,
+    "grupo": "lab",
+    "archivo": "fotos/galeria/g02.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Morelia, Michoacán",
+    "proyecto": ""
+   },
+   {
+    "n": 28,
+    "grupo": "lab",
+    "archivo": "fotos/galeria/g28.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": ""
+   },
+   {
+    "n": 19,
+    "grupo": "lab",
+    "archivo": "fotos/galeria/g19.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Tepic, Nayarit",
+    "proyecto": ""
+   },
+   {
+    "n": 12,
+    "grupo": "lab",
+    "archivo": "fotos/galeria/g12.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": ""
+   },
+   {
+    "n": 3,
+    "grupo": "video",
+    "archivo": "fotos/galeria/v03.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": "",
+    "video": "fotos/galeria/v03.mp4"
+   },
+   {
+    "n": 31,
+    "grupo": "video",
+    "archivo": "fotos/galeria/v31.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "",
+    "proyecto": "",
+    "video": "fotos/galeria/v31.mp4"
+   },
+   {
+    "n": 4,
+    "grupo": "video",
+    "archivo": "fotos/galeria/v04.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Michoacán",
+    "proyecto": "",
+    "video": "fotos/galeria/v04.mp4",
+    "vertical": true
+   },
+   {
+    "n": 6,
+    "grupo": "video",
+    "archivo": "fotos/galeria/v06.webp",
+    "titulo_es": "",
+    "titulo_en": "",
+    "lugar": "Michoacán",
+    "proyecto": "",
+    "video": "fotos/galeria/v06.mp4",
+    "vertical": true
+   }
+  ]
+ }
 }
