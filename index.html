@@ -162,6 +162,15 @@ footer strong span{font-size:inherit;letter-spacing:-.05em;font-family:'EF';opac
 @media(max-width:760px){.sky h1,main[data-v] .title{filter:none}}
 main[data-v] .title{background-color:var(--ink)}main[data-v] .join .title{background-color:#F3E1C4}
 .flow img{aspect-ratio:auto;height:auto;border-radius:34px 58px 30px 50px/48px 34px 54px 32px;margin-bottom:12px}
+.red{position:relative;height:600px;margin-top:28px}.red>svg{position:absolute;inset:0;width:100%;height:100%}.red path{fill:none;stroke:var(--verde);stroke-width:2px;stroke-opacity:.45;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.red .hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:104px;height:104px;display:grid;place-items:center;background:#22301f;border-radius:48% 52% 44% 56%/55% 46% 54% 45%;box-shadow:0 0 0 2px var(--verde)}.red .hub svg{width:74px;height:74px}.red .hub svg path[fill="#002B5C"]{fill:#9DC3CC}
+.red .col{position:absolute;transform:translate(-50%,-50%);width:208px;padding:18px 18px 20px;text-align:center;color:var(--ink);text-decoration:none;border-radius:46% 54% 42% 58%/58% 44% 56% 42%;background:#DCE3E1;display:flex;flex-direction:column;gap:5px;line-height:1.2}
+.red .col:nth-of-type(5n+2){background:#E1E3D6;border-radius:56% 44% 52% 48%/44% 58% 42% 56%}.red .col:nth-of-type(5n+3){background:#E9DFD5}.red .col:nth-of-type(5n+4){background:#EBDCDA;border-radius:52% 48% 58% 42%/48% 52% 48% 52%}.red .col:nth-of-type(5n){background:#EDE3D0}
+.red .col b{font-size:15px}.red .col span{font-size:13px}.red .col small{font-size:11px;opacity:.75}a.col:hover{box-shadow:0 0 0 2px var(--verde)}
+.red.muchos,.red.muchos .col{height:auto}
+@media(max-width:760px){.red,.red.muchos{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}.red>svg{display:none}.red .hub{position:static;transform:none;grid-column:1/-1;justify-self:center}.red .col{position:static;transform:none;width:auto;padding:22px 12px;border-radius:34px 46px 30px 44px}.red .col:nth-child(odd):last-child{grid-column:1/-1;justify-self:center;width:62%}}
+.red.muchos{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.red.muchos>svg,.red.muchos .hub{display:none}.red.muchos .col{position:static;transform:none}
+#foot .hits{display:block;margin-top:18px;height:20px}
 </style>
 </head>
 <body>
@@ -342,6 +351,14 @@ function art(key, i) {
 const refs = a => `<ul class="refs">${list(a).map(r=>`<li><span class="lvl">${r.nivel==='profundizar'?X[lang].more:X[lang].must}</span>${r.url?`<a href="${safeUrl(r.url)}" target="_blank" rel="noopener">${sci(r.referencia)} ↗</a>`:sci(r.referencia)} <i>${esc(r.revista)}</i>, ${esc(r.anio)}.<span class="n">${sci(g(r,'nota'))}</span></li>`).join('')}</ul>`;
 
 /* Red sobre tejido: cada persona se conecta con todas. Sin centro, sin orden y del mismo tamaño */
+/* Red de colaboración: EcoFun al centro, colaboradores alrededor (posiciones según cuántos haya) */
+const RED = {es:['Red de colaboración','Trabajamos con colegas de otras instituciones, entre ellas:'],en:['Collaboration network','We work with colleagues at other institutions, including:'],pt:['Rede de colaboração','Trabalhamos com colegas de outras instituições, entre elas:'],fr:['Réseau de collaboration','Nous travaillons avec des collègues d’autres institutions, notamment :']};
+function collab() {
+  const C = list(D.colaboradores); if (!C.length) return '';
+  const n = C.length, P = C.map((_,i) => { const a = -Math.PI/2 + i*2*Math.PI/n; return [50 + 36*Math.cos(a), 50 + 39*Math.sin(a)]; });
+  const [tit, intro] = RED[lang] || RED.es;
+  return `<h2 style="margin:70px 0 10px">${tit}</h2><p>${intro}</p><div class="red${n>8?' muchos':''}"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${P.map(([x,y],i)=>`<path d="M50 50Q${(50+x)/2+(i%2?7:-7)} ${(50+y)/2+(i%3?-6:6)} ${x} ${y}"/>`).join('')}</svg><div class="hub">${document.querySelector('.logo svg').outerHTML}</div>${C.map((c,i)=>`<${c.url?`a href="${safeUrl(c.url)}" target="_blank" rel="noopener"`:'div'} class="col" style="left:${P[i][0]}%;top:${P[i][1]}%"><b>${esc(c.nombre)}</b><span>${esc(g(c,'tema'))}</span><small>${esc(c.institucion)}</small></${c.url?'a':'div'}>`).join('')}</div>`;
+}
 const narrow = matchMedia('(max-width:760px)');
 function network(people) {
   const P = people.map(x=>[x, rnd(seedOf(x[0].nombre))()]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
@@ -509,7 +526,7 @@ const view = {
   </div></section>`; },
  equipo: () => { const E = list(D.equipo).map((m,i)=>[m,i]);
   return `<section><div class="wrap"><h1 class="title">${t('equipo')}</h1><p>${t('red')}</p>${network(E.filter(([m])=>m.estado!=='anterior'))}
-  <h2 style="margin:60px 0 24px">${t('anteriores')}</h2><div class="former">${E.filter(([m])=>m.estado==='anterior').map(([m,i])=>`<button data-person="${i}"><strong>${esc(m.nombre)}</strong><br><span class="note">${sci(g(m,'rol'))}</span></button>`).join('')}</div></div></section>`; },
+  <h2 style="margin:60px 0 24px">${t('anteriores')}</h2><div class="former">${E.filter(([m])=>m.estado==='anterior').map(([m,i])=>`<button data-person="${i}"><strong>${esc(m.nombre)}</strong><br><span class="note">${sci(g(m,'rol'))}</span></button>`).join('')}</div>${collab()}</div></section>`; },
  divulgacion: () => `<section><div class="wrap"><h1 class="title">${t('divulgacion')}</h1><div class="cards">${list(D.divulgacion).map((a,i)=>`<article>${photo(a.foto,g(a,'titulo'),'')||(DIBUJO[a.ilustracion]?DIBUJO[a.ilustracion](g(a,'titulo')):art(g(a,'titulo'), i))}<div class="mono">${esc(fecha(a.fecha))} · ${esc(a.lugar)}</div><h3>${sci(g(a,'titulo'))}</h3><p>${sci(g(a,'texto'))}</p>${a.url?`<a href="${safeUrl(a.url)}" target="_blank" rel="noopener">${t('ver')}</a>`:''}</article>`).join('')}</div>
   ${list(D.seminarios).length?`<h2 style="margin:80px 0 24px">${t('sem')}</h2><ul class="index">${list(D.seminarios).map(s=>`<li style="padding:20px 0"><div class="mono">${esc(s.fecha)} · ${esc(s.lugar)}</div><h3>${sci(g(s,'titulo'))}</h3><p>${esc(s.ponente)}</p></li>`).join('')}</ul>`:''}</div></section>`,
  unete: () => `<section class="join">${D.general.foto_portada?`<img class="bg" src="${src(D.general.foto_portada)}" alt="">`:''}<div class="wrap"><h1 class="title">${t('unete')}</h1><p class="lead">${sci(g(D.general,'unete'))}</p></div></section>${jobs()}`,
@@ -571,6 +588,8 @@ function render() {
   document.getElementById('main').dataset.v = v;
   document.getElementById('main').innerHTML = view[v]();
   document.getElementById('foot').innerHTML = `<strong>${document.querySelector('.logo svg').outerHTML}<span>ECO<i>FUN</i></span></strong><p>${t('lab')}</p><small>ENES Unidad Morelia · Universidad Nacional Autónoma de México</small>`;
+  /* contador: un solo elemento para no sumar visitas al cambiar de pestaña; solo en el sitio publicado */
+  if (location.hostname.endsWith('github.io')) { if (!window.hitsImg) { hitsImg = new Image(); hitsImg.className = 'hits'; hitsImg.alt = 'visitas'; hitsImg.onerror = () => hitsImg.remove(); hitsImg.src = 'https://hits.sh/emilgarhz.github.io/ecoFun-LAB.svg?label=visitas&color=3f6b3e&labelColor=2a3a26&style=flat-square'; } document.getElementById('foot').append(hitsImg); }
   demos(); wire();
   const target = sub && document.getElementById('p-' + sub);
   if (target) target.scrollIntoView(); else window.scrollTo(0, 0);

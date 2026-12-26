@@ -142,6 +142,18 @@ content:
           - { name: nota_en, label: "Por qué leerla (inglés)", type: string }
           - { name: nota_pt, label: "Por qué leerla (portugués)", type: string }
           - { name: nota_fr, label: "Por qué leerla (francés)", type: string }
+      - name: colaboradores
+        label: "Red de colaboración"
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: "Nombre (con Dr./Dra.)", type: string }
+          - { name: institucion, label: "Institución y ciudad", type: string }
+          - { name: url, label: "Enlace (opcional)", type: string }
+          - { name: tema_es, label: "Especialidad (español)", type: string }
+          - { name: tema_en, label: "Especialidad (inglés)", type: string }
+          - { name: tema_pt, label: "Especialidad (portugués)", type: string }
+          - { name: tema_fr, label: "Especialidad (francés)", type: string }
       - name: noticias
         label: "Noticias"
         type: object

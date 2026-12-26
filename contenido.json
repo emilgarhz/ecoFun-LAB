@@ -1262,5 +1262,52 @@
    "titulo_fr": "Poster au Congrès mexicain d’écologie",
    "texto_fr": "Hilda Sánchez Sosa a présenté un poster sur ses travaux au 10e Congrès mexicain d’écologie et 1er Congrès du Réseau latino-américain d’écologie, à Puebla."
   }
+ ],
+ "colaboradores": [
+  {
+   "nombre": "Dra. Clara Tinoco-Ojanguren",
+   "institucion": "Instituto de Ecología, UNAM · Hermosillo, México",
+   "url": "https://web.siia.unam.mx/siia-publico/c/busqueda_individual.php?id=72324",
+   "tema_es": "Ecofisiología vegetal",
+   "tema_en": "Plant ecophysiology",
+   "tema_pt": "Ecofisiologia vegetal",
+   "tema_fr": "Écophysiologie végétale"
+  },
+  {
+   "nombre": "Dr. Guillermo Ángeles",
+   "institucion": "INECOL · Xalapa, México",
+   "url": "",
+   "tema_es": "Anatomía de la madera",
+   "tema_en": "Wood anatomy",
+   "tema_pt": "Anatomia da madeira",
+   "tema_fr": "Anatomie du bois"
+  },
+  {
+   "nombre": "Dr. Santiago Trueba",
+   "institucion": "IRD · AMAP, Montpellier, Francia",
+   "url": "https://santiagotrueba.wordpress.com",
+   "tema_es": "Hidráulica y anatomía funcional",
+   "tema_en": "Hydraulics and functional anatomy",
+   "tema_pt": "Hidráulica e anatomia funcional",
+   "tema_fr": "Hydraulique et anatomie fonctionnelle"
+  },
+  {
+   "nombre": "Dr. Enrico A. Yépez",
+   "institucion": "Instituto Tecnológico de Sonora · Ciudad Obregón, México",
+   "url": "https://nextgensd.com/researchers/researcher/yepezglzgmail-com",
+   "tema_es": "Ecohidrología",
+   "tema_en": "Ecohydrology",
+   "tema_pt": "Eco-hidrologia",
+   "tema_fr": "Écohydrologie"
+  },
+  {
+   "nombre": "Dr. Antonio González Rodríguez",
+   "institucion": "IIES, UNAM · Morelia, México",
+   "url": "https://www.iies.unam.mx/laboratorios/genetica-conservacion/",
+   "tema_es": "Genética de la conservación",
+   "tema_en": "Conservation genetics",
+   "tema_pt": "Genética da conservação",
+   "tema_fr": "Génétique de la conservation"
+  }
  ]
 }
