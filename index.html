@@ -202,7 +202,7 @@ main[data-v] .title{background-color:var(--ink)}main[data-v] .join .title{backgr
 .gtabs{display:flex;flex-wrap:wrap;gap:10px;margin:52px 0 22px}
 .gtabs button{font:700 14px 'EF',sans-serif;text-transform:uppercase;border:0;background:rgba(0,43,92,.08);color:var(--azul);padding:12px 20px;cursor:pointer;clip-path:polygon(3% 8%,55% 0,100% 6%,96% 94%,40% 100%,0 90%)}
 .gtabs button[aria-pressed=true]{background:var(--azul);color:#fff}
-.mosaic{position:relative;margin:0 clamp(6px,1.4vw,22px) 60px}
+.mosaic{position:relative;overflow:hidden;margin:0 clamp(6px,1.4vw,22px) 60px}
 .mt{position:absolute;display:block;padding:0;border:0;margin:0;cursor:zoom-in;overflow:hidden;background:#d9d4ca;color:#fff;text-align:left;font:inherit}
 .mt img,.mt video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}.mt:hover img,.mt:hover video,.mt:focus-visible img{transform:scale(1.06)}
 .mt .cap{position:absolute;inset:auto 0 0 0;padding:44px var(--in) var(--in);display:flex;flex-direction:column;gap:3px;background:linear-gradient(transparent,rgba(8,14,20,.82));opacity:0;transition:opacity .3s;font-size:14px;line-height:1.25}
@@ -773,7 +773,7 @@ function galleryView() {
 /* Mosaico: filas justificadas cuyos bordes irregulares se comparten entre piezas vecinas, así encajan sin huecos */
 function galMosaic() {
   const box = document.querySelector('.mosaic'); if (!box) return;
-  const W = box.clientWidth, small = W < 700, gap = small ? 5 : 9, H = small ? 210 : 340, J = small ? 13 : 30;
+  const W = box._w = box.clientWidth, small = W < 700, gap = small ? 5 : 9, H = small ? 210 : 340, J = small ? 13 : 30;
   const items = galItems(), els = [...box.children];
   const ratio = (f) => f.r || (f.video ? (f.vertical ? .5625 : 1.7778) : 1.33);
   const rows = []; let row = [], sum = 0;
@@ -846,15 +846,17 @@ function galPano() {
   };
   im.src = src(pano.pano360);
 }
-let galIO, galW = 0;
+let galIO;
 function galWatch() {
   galIO?.disconnect();
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   galIO = new IntersectionObserver(es => es.forEach(({target:v, isIntersecting}) => isIntersecting ? v.play().catch(()=>{}) : v.pause()), {threshold:.2});
   document.querySelectorAll('video[data-auto]').forEach(v => { v.muted = true; galIO.observe(v); });
 }
-function galInit() { galW = innerWidth; galMosaic(); galPano(); galWatch(); }
-addEventListener('resize', () => { if (innerWidth !== galW) { galW = innerWidth; galMosaic(); } });
+function galInit() {
+  galMosaic(); galPano(); galWatch();
+  const m = document.querySelector('.mosaic'); if (m) new ResizeObserver(() => { if (m.clientWidth !== m._w) galMosaic(); }).observe(m);
+}
 document.addEventListener('click', e => {
   const tab = e.target.closest('[data-tab]'), ph = e.target.closest('[data-gal]');
   if (tab) { galTab = tab.dataset.tab; document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed', b===tab));
