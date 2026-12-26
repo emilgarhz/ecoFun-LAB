@@ -204,6 +204,30 @@ content:
           - { name: intro_en, label: "Introducción (inglés)", type: text }
           - { name: intro_pt, label: "Introducción (portugués)", type: text }
           - { name: intro_fr, label: "Introducción (francés)", type: text }
+          - { name: niveles_titulo_es, label: "Encabezado de niveles (español)", type: string }
+          - { name: niveles_titulo_en, label: "Encabezado de niveles (inglés)", type: string }
+          - { name: niveles_titulo_pt, label: "Encabezado de niveles (portugués)", type: string }
+          - { name: niveles_titulo_fr, label: "Encabezado de niveles (francés)", type: string }
+          - name: niveles
+            label: "Niveles y financiamiento"
+            type: object
+            list: true
+            fields:
+              - { name: titulo_es, label: "Título (español)", type: string }
+              - { name: titulo_en, label: "Título (inglés)", type: string }
+              - { name: titulo_pt, label: "Título (portugués)", type: string }
+              - { name: titulo_fr, label: "Título (francés)", type: string }
+              - { name: texto_es, label: "Texto (español)", type: text }
+              - { name: texto_en, label: "Texto (inglés)", type: text }
+              - { name: texto_pt, label: "Texto (portugués)", type: text }
+              - { name: texto_fr, label: "Texto (francés)", type: text }
+              - name: enlaces
+                label: "Enlaces"
+                type: object
+                list: true
+                fields:
+                  - { name: nombre, label: "Nombre", type: string }
+                  - { name: url, label: "Dirección (https://…)", type: string }
           - name: actividades
             label: "Actividades"
             type: object

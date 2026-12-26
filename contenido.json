@@ -1103,11 +1103,17 @@
   "modalidades_es": [
    "tesis",
    "servicio social",
+   "maestría",
+   "doctorado",
+   "estancias posdoctorales",
    "estancias académicas cortas"
   ],
   "modalidades_en": [
    "thesis",
    "social service",
+   "master’s",
+   "PhD",
+   "postdoctoral stays",
    "short research stays"
   ],
   "intro_es": "Aprende a leer cómo una planta vive con poca agua. Revisa los proyectos y, con base en ellos, platicamos qué harías.",
@@ -1177,15 +1183,81 @@
   "modalidades_pt": [
    "teses",
    "serviço social",
+   "mestrado",
+   "doutorado",
+   "estágios de pós-doutorado",
    "estágios acadêmicos curtos"
   ],
   "intro_pt": "Aprenda a ler como uma planta vive com pouca água. Veja os projetos e, a partir deles, conversamos sobre o que você faria.",
   "modalidades_fr": [
    "des thèses",
    "le service social",
+   "des masters",
+   "des doctorats",
+   "des séjours postdoctoraux",
    "de courts séjours académiques"
   ],
-  "intro_fr": "Apprenez à lire comment une plante vit avec peu d’eau. Regardez les projets et, à partir d’eux, nous discuterons de ce que vous feriez."
+  "intro_fr": "Apprenez à lire comment une plante vit avec peu d’eau. Regardez les projets et, à partir d’eux, nous discuterons de ce que vous feriez.",
+  "niveles": [
+   {
+    "titulo_es": "Tesis y servicio social",
+    "texto_es": "Tu primera pregunta propia: del corte histológico al análisis de datos. Según el proyecto, puede haber beca o apoyo económico; no es automático, se platica caso por caso.",
+    "titulo_en": "Thesis and social service",
+    "texto_en": "Your first question of your own, from histological section to data analysis. Depending on the project there may be a scholarship or financial support; it is not automatic and is discussed case by case.",
+    "titulo_pt": "Tese e serviço social",
+    "texto_pt": "Sua primeira pergunta própria: do corte histológico à análise de dados. Conforme o projeto, pode haver bolsa ou apoio financeiro; não é automático, conversa-se caso a caso.",
+    "titulo_fr": "Thèse et service social",
+    "texto_fr": "Votre première question à vous : de la coupe histologique à l’analyse des données. Selon le projet, une bourse ou un soutien financier est possible ; rien d’automatique, cela se discute au cas par cas."
+   },
+   {
+    "titulo_es": "Maestría y doctorado",
+    "texto_es": "Aceptamos estudiantes de maestría y doctorado. El grado puede cursarse en la UNAM, dentro del Posgrado en Ciencias Biológicas, o en la Universidad Michoacana (UMSNH), con la coordinación que corresponda. Se puede solicitar la beca nacional de posgrado de la Secihti, para programas del Sistema Nacional de Posgrados; depende de tu admisión y de la convocatoria vigente.",
+    "titulo_en": "Master’s and PhD",
+    "texto_en": "We accept master’s and PhD students. You can enrol at UNAM, in the Graduate Program in Biological Sciences, or at the Universidad Michoacana (UMSNH), with the corresponding program office. You may apply for Secihti’s national graduate scholarship, for programs in the National Graduate System (SNP); it depends on your admission and on the current call.",
+    "titulo_pt": "Mestrado e doutorado",
+    "texto_pt": "Aceitamos estudantes de mestrado e doutorado. O grau pode ser cursado na UNAM, no Programa de Pós-Graduação em Ciências Biológicas, ou na Universidad Michoacana (UMSNH), com a respectiva coordenação. É possível solicitar a bolsa nacional de pós-graduação da Secihti, para programas do Sistema Nacional de Pós-Graduação; depende da sua admissão e do edital vigente.",
+    "titulo_fr": "Master et doctorat",
+    "texto_fr": "Nous accueillons des étudiants en master et en doctorat. L’inscription peut se faire à l’UNAM, au programme de troisième cycle en sciences biologiques, ou à l’Universidad Michoacana (UMSNH), auprès de la coordination concernée. Il est possible de demander la bourse nationale de la Secihti, pour les programmes du Système national des études de troisième cycle ; elle dépend de l’admission et de l’appel en cours.",
+    "enlaces": [
+     {
+      "nombre": "Posgrado en Ciencias Biológicas UNAM",
+      "url": "https://pcbiol.posgrado.unam.mx/"
+     },
+     {
+      "nombre": "Maestría UMSNH",
+      "url": "https://www.pimcb.umich.mx/"
+     },
+     {
+      "nombre": "Becas Secihti",
+      "url": "https://secihti.mx/sistema-nacional-de-posgrados/"
+     }
+    ]
+   },
+   {
+    "titulo_es": "Posdoctorado y colaboraciones",
+    "texto_es": "Recibimos posdoctorantes y colaboraciones de cualquier parte del mundo. Trae tu pregunta, tu método o tus datos, y platicamos cómo cruzarlos con los nuestros y qué vías de financiamiento existen.",
+    "titulo_en": "Postdocs and collaborations",
+    "texto_en": "We welcome postdocs and collaborations from anywhere in the world. Bring your question, method or data, and we will talk about how to combine them with ours and what funding routes exist.",
+    "titulo_pt": "Pós-doutorado e colaborações",
+    "texto_pt": "Recebemos pós-doutorandos e colaborações de qualquer parte do mundo. Traga sua pergunta, seu método ou seus dados, e conversamos sobre como cruzá-los com os nossos e que vias de financiamento existem.",
+    "titulo_fr": "Postdoctorat et collaborations",
+    "texto_fr": "Nous accueillons des postdoctorants et des collaborations du monde entier. Apportez votre question, votre méthode ou vos données : nous verrons comment les croiser avec les nôtres et quelles voies de financement existent."
+   },
+   {
+    "titulo_es": "Estancias académicas cortas",
+    "texto_es": "Son bienvenidas para aprender una técnica o arrancar una colaboración. Por lo general no hay beca para ellas: conviene planearlas con apoyo de tu institución o recursos propios.",
+    "titulo_en": "Short research stays",
+    "texto_en": "Welcome for learning a technique or starting a collaboration. There is generally no scholarship for them: plan on support from your institution or your own funds.",
+    "titulo_pt": "Estágios acadêmicos curtos",
+    "texto_pt": "São bem-vindos para aprender uma técnica ou iniciar uma colaboração. Em geral não há bolsa: convém planejá-los com apoio da sua instituição ou recursos próprios.",
+    "titulo_fr": "Courts séjours académiques",
+    "texto_fr": "Bienvenus pour apprendre une technique ou lancer une collaboration. Il n’y a généralement pas de bourse : prévoyez un soutien de votre établissement ou vos propres moyens."
+   }
+  ],
+  "niveles_titulo_es": "¿En qué momento vas? Cada etapa tiene su ruta.",
+  "niveles_titulo_en": "Where are you now? Each stage has its own route.",
+  "niveles_titulo_pt": "Em que momento você está? Cada etapa tem seu caminho.",
+  "niveles_titulo_fr": "Où en êtes-vous ? Chaque étape a sa voie."
  },
  "noticias": [
   {

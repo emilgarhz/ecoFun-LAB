@@ -495,6 +495,7 @@ function jobs() {
   return `<section class="jobs"><div class="wrap">
    <h2>${t('jh')}</h2>
    ${on?`<p class="lead">${t('jr')} ${list(g(o,'modalidades')).map(esc).join(', ').replace(/, ([^,]*)$/, ' '+t('y')+' $1')}. ${sci(g(o,'intro'))}</p>`:`<p class="lead">${t('jc')}</p>`}
+   ${on&&list(o.niveles).length?`<h3 class="mono" style="margin-top:56px">${esc(g(o,'niveles_titulo'))}</h3><ul class="does">${list(o.niveles).map(n=>`<li><h3>${sci(g(n,'titulo'))}</h3><div><p>${sci(g(n,'texto'))}</p>${list(n.enlaces).length?`<p class="links mono">${list(n.enlaces).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.nombre)} ↗</a>`).join(' ')}</p>`:''}</div></li>`).join('')}</ul>`:''}
    <ul class="index">${list(D.proyectos).map(p=>`<li><a href="#proyectos/${esc(p.id)}"><strong>${sci(g(p,'corto'))}</strong><span aria-hidden="true">→</span></a></li>`).join('')}</ul>
    ${on?`<h3 class="mono">${t('jd')}</h3><ul class="does">${list(o.actividades).map(a=>`<li><h3>${sci(g(a,'titulo'))}</h3><p>${sci(g(a,'texto'))}</p></li>`).join('')}</ul>`:''}
    <div class="talk"><p class="lead">${sci(g(D.general,'ideas'))}</p>${mail()}</div>
