@@ -175,6 +175,12 @@ main[data-v] .title{background-color:var(--ink)}main[data-v] .join .title{backgr
 @media(max-width:760px){.cell .tag small{display:none}}
 .lab details>summary h2{margin:0}
 
+.conv{display:grid;grid-template-columns:5fr 7fr;gap:28px 48px;align-items:center;margin:32px 0 8px}.conv>a img{display:block;width:100%;max-width:420px;height:auto}
+.conv .sem{display:block;width:100%;text-align:left;border:0;background:var(--i,#002B5C);color:#FFF6E5;padding:30px 38px 34px;cursor:pointer;font:inherit;clip-path:polygon(0 12%,28% 0,63% 7%,97% 1%,100% 55%,95% 100%,58% 93%,21% 100%,2% 84%)}
+.conv .sem strong{display:block;font-size:clamp(1.8rem,4.4vw,3.2rem);line-height:1.05}.conv .sem span{display:block;margin-top:10px}.conv button.sem:hover,.conv button.sem:focus-visible{background:#1D4F91}.conv button.sem:focus-visible{outline:3px solid #D8FF3E;outline-offset:-10px}.conv div.sem{background:#77736B;cursor:default}
+@media(max-width:760px){.conv{grid-template-columns:1fr}.conv .sem{order:-1}}
+.apply label{display:block;margin-top:16px;font-size:.9rem}.apply input,.apply select,.apply textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;font:inherit;font-size:16px;color:inherit;background:#fff;border:1px solid var(--line)}
+.apply .send,.ready a,.ready button{display:inline-block;margin:20px 12px 0 0;padding:12px 20px;border:0;background:#002B5C;color:#fff;font:inherit;cursor:pointer;text-decoration:none}.ready pre{white-space:pre-wrap;font:inherit;background:#fff;border:1px solid var(--line);padding:14px;margin-top:14px}
 </style>
 </head>
 <body>
@@ -490,10 +496,46 @@ function wire() {
   net.querySelectorAll('.node').forEach(b => { b.onpointerenter = b.onfocus = () => light(b.dataset.k); b.onpointerleave = b.onblur = () => light(null); });
 }
 
+const AP = {
+ es:{s:'Semestre',ab:'Convocatoria abierta · llena el formulario →',ce:'Convocatoria cerrada',ver:'Ver cartel',t:'Cuéntanos de ti',n:'Nombre completo',c:'Tu correo',u:'Universidad y carrera',av:'Semestre que cursas (o último grado)',m:'¿Qué te interesa?',ms:['Tesis','Servicio social','Estancia académica'],p:'Proyecto que te llama',ns:'Aún no lo sé',x:'¿Por qué te interesa?',go:'Preparar mi solicitud',listo:'Falta un paso: envíala por correo',nota:'Esta página no guarda tus datos. La solicitud solo llega al laboratorio cuando tú envías el correo.',cp:'Copiar solicitud',as:'Solicitud'},
+ en:{s:'Semester',ab:'Open call · fill in the form →',ce:'Call closed',ver:'View poster',t:'Tell us about you',n:'Full name',c:'Your email',u:'University and programme',av:'Current semester (or last degree)',m:'What are you interested in?',ms:['Thesis','Social service','Research stay'],p:'Project that appeals to you',ns:'Not sure yet',x:'Why are you interested?',go:'Prepare my application',listo:'One step left: send it by email',nota:'This page does not store your data. The application reaches the lab only when you send the email.',cp:'Copy application',as:'Application'},
+ pt:{s:'Semestre',ab:'Chamada aberta · preencha o formulário →',ce:'Chamada encerrada',ver:'Ver cartaz',t:'Conte-nos sobre você',n:'Nome completo',c:'Seu e-mail',u:'Universidade e curso',av:'Semestre atual (ou última titulação)',m:'O que te interessa?',ms:['Tese','Serviço social','Estágio acadêmico'],p:'Projeto que te atrai',ns:'Ainda não sei',x:'Por que te interessa?',go:'Preparar minha inscrição',listo:'Falta um passo: envie por e-mail',nota:'Esta página não guarda seus dados. A inscrição só chega ao laboratório quando você envia o e-mail.',cp:'Copiar inscrição',as:'Inscrição'},
+ fr:{s:'Semestre',ab:'Appel ouvert · remplissez le formulaire →',ce:'Appel clos',ver:'Voir l’affiche',t:'Parlez-nous de vous',n:'Nom complet',c:'Votre e-mail',u:'Université et cursus',av:'Semestre en cours (ou dernier diplôme)',m:'Qu’est-ce qui vous intéresse ?',ms:['Mémoire ou thèse','Service social','Séjour académique'],p:'Projet qui vous attire',ns:'Je ne sais pas encore',x:'Pourquoi cela vous intéresse-t-il ?',go:'Préparer ma candidature',listo:'Dernière étape : envoyez-la par e-mail',nota:'Cette page ne conserve pas vos données. La candidature n’arrive au laboratoire que lorsque vous envoyez l’e-mail.',cp:'Copier la candidature',as:'Candidature'}};
+function calls(o) {
+  const a = AP[lang];
+  return list(o.convocatorias).map(c => { const open = c.abierta === true, name = `${a.s} ${esc(c.semestre)}`;
+    return `<div class="conv">${c.cartel?`<a href="${src(c.cartel)}" target="_blank" rel="noopener" aria-label="${a.ver}"><img src="${src(c.cartel)}" alt="${a.ver}: ${name}" loading="lazy"></a>`:''}${open
+      ? `<button type="button" class="sem" data-apply="${esc(c.semestre)}"><strong>${name}</strong><span>${a.ab}</span></button>`
+      : `<div class="sem"><strong>${name}</strong><span>${a.ce}</span></div>`}</div>`; }).join('');
+}
+function openApply(sem) {
+  const c = list((D.oportunidades||{}).convocatorias).find(x => String(x.semestre) === sem);
+  if (!c || c.abierta !== true) return;
+  if (c.formulario && /^https:/.test(c.formulario)) { window.open(c.formulario, '_blank', 'noopener'); return; }
+  const a = AP[lang], d = document.getElementById('dlg'), opt = v => `<option>${esc(v)}</option>`;
+  const field = (k, type, extra) => `<label>${a[k]}<input name="${k}" type="${type}" required ${extra||''}></label>`;
+  d.setAttribute('aria-label', a.t);
+  d.innerHTML = `<form method="dialog" style="text-align:right"><button class="mono">${t('cerrar')}</button></form><div class="mono">${a.s} ${esc(sem)}</div><h2>${a.t}</h2>
+   <form class="apply">${field('n','text','autocomplete="name"')}${field('c','email','autocomplete="email"')}${field('u','text')}${field('av','text')}
+   <label>${a.m}<select name="m">${a.ms.map(opt).join('')}</select></label>
+   <label>${a.p}<select name="p">${opt(a.ns)}${list(D.proyectos).map(p=>opt(g(p,'corto'))).join('')}</select></label>
+   <label>${a.x}<textarea name="x" rows="4" maxlength="900" required></textarea></label>
+   <button class="send" type="submit">${a.go}</button><p style="margin-top:14px;font-size:.85rem">${a.nota}</p></form>`;
+  d.querySelector('.apply').onsubmit = e => {
+    e.preventDefault();
+    const f = new FormData(e.target), to = D.general.correo;
+    const su = `${a.as} EcoFun ${sem}: ${f.get('m')} – ${f.get('n')}`;
+    const body = ['n','c','u','av','m','p','x'].map(k => `${a[k]}: ${f.get(k)}`).join('\n');
+    const q = encodeURIComponent;
+    e.target.outerHTML = `<div class="ready"><h3>${a.listo}</h3><a href="https://mail.google.com/mail/?view=cm&fs=1&to=${q(to)}&su=${q(su)}&body=${q(body)}" target="_blank" rel="noopener">${t('gmail')}</a><a href="mailto:${esc(to)}?subject=${q(su)}&body=${q(body)}">${t('app')}</a><button type="button" data-copy="${esc(to+'\n'+su+'\n\n'+body)}">${a.cp}</button><pre>${esc(to)}\n${esc(su)}\n\n${esc(body)}</pre></div>`;
+  };
+  d.showModal(); d.scrollTop = 0;
+}
 function jobs() {
   const o = D.oportunidades || {}, on = o.abiertas !== false;
   return `<section class="jobs"><div class="wrap">
    <h2>${t('jh')}</h2>
+   ${calls(o)}
    ${on?`<p class="lead">${t('jr')} ${list(g(o,'modalidades')).map(esc).join(', ').replace(/, ([^,]*)$/, ' '+t('y')+' $1')}. ${sci(g(o,'intro'))}</p>`:`<p class="lead">${t('jc')}</p>`}
    ${on&&list(o.niveles).length?`<h3 class="mono" style="margin-top:56px">${esc(g(o,'niveles_titulo'))}</h3><ul class="does">${list(o.niveles).map(n=>`<li><h3>${sci(g(n,'titulo'))}</h3><div><p>${sci(g(n,'texto'))}</p>${list(n.enlaces).length?`<p class="links mono">${list(n.enlaces).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.nombre)} ↗</a>`).join(' ')}</p>`:''}</div></li>`).join('')}</ul>`:''}
    <ul class="index">${list(D.proyectos).map(p=>`<li><a href="#proyectos/${esc(p.id)}"><strong>${sci(g(p,'corto'))}</strong><span aria-hidden="true">→</span></a></li>`).join('')}</ul>
@@ -628,6 +670,7 @@ document.addEventListener('click', e => {
   const l = e.target.closest('[data-lang]'), p = e.target.closest('[data-person]');
   if (l) { lang = l.dataset.lang; try { localStorage.setItem('ecofun-lang', lang); } catch (err) {} render(); }
   if (p) openPerson(+p.dataset.person);
+  const ap = e.target.closest('[data-apply]'); if (ap) openApply(ap.dataset.apply);
   if (e.target.id === 'dlg') e.target.close();
 });
 window.addEventListener('hashchange', render);
