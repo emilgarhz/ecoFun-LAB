@@ -1,0 +1,1266 @@
+{
+ "general": {
+  "correo": "fpineda@enesmorelia.unam.mx",
+  "telefono": "(443) 689 3500 Ext. 80598",
+  "direccion": "Antigua Carretera a Pátzcuaro No. 8701, Col. Ex Hacienda de San José de la Huerta, C.P. 58190 Morelia, Michoacán, México",
+  "foto_portada": "fotos/portada.webp",
+  "titular_es": "Cómo funciona, resiste y evoluciona el agua en las plantas de México.",
+  "titular_en": "How water moves, endures, and evolves across Mexico’s flora.",
+  "intro_es": "En EcoFun (ENES Morelia, UNAM) estudiamos cómo las plantas manejan el agua y enfrentan la sequía y el déficit de presión de vapor (VPD), desde la hoja y la madera hasta los vasos del xilema: encinos (Quercus), encinos enanos, bosque tropical seco y manglares (Avicennia germinans), con trabajo de campo, histología y análisis de imagen.",
+  "intro_en": "At EcoFun (ENES Morelia, UNAM) we study how plants manage water and cope with drought and vapour pressure deficit (VPD), from leaves and wood down to xylem vessels: oaks (Quercus), dwarf oaks, tropical dry forest and mangroves (Avicennia germinans), combining fieldwork, histology and image analysis.",
+  "unete_es": "Buscamos gente con curiosidad por cómo se mueve el agua en las plantas: en el campo, frente al microscopio o escribiendo código.",
+  "unete_en": "We are looking for people curious about how water moves through plants: in the field, at the microscope or writing code.",
+  "ideas_es": "¿Tienes un tema en mente que crees que puede ser parte del equipo? Cuéntanos: estamos abiertos a escuchar ideas nuevas, creativas e interesantes.",
+  "ideas_en": "Do you have a topic in mind that you think could be part of the team? Tell us: we are open to new, creative and interesting ideas.",
+  "titular_pt": "Como a água funciona, resiste e evolui nas plantas do México.",
+  "intro_pt": "No EcoFun (ENES Morelia, UNAM) estudamos como as plantas manejam a água e enfrentam a seca e o déficit de pressão de vapor (VPD), da folha e da madeira até os vasos do xilema: carvalhos (Quercus), carvalhos anões, floresta tropical seca e manguezais (Avicennia germinans), com trabalho de campo, histologia e análise de imagens.",
+  "unete_pt": "Procuramos pessoas curiosas sobre como a água se move nas plantas: no campo, ao microscópio ou escrevendo código.",
+  "ideas_pt": "Você tem um tema em mente que acha que pode fazer parte da equipe? Conte para nós: estamos abertos a ideias novas, criativas e interessantes.",
+  "titular_fr": "Comment l’eau fonctionne, résiste et évolue chez les plantes du Mexique.",
+  "intro_fr": "À EcoFun (ENES Morelia, UNAM), nous étudions comment les plantes gèrent l’eau et affrontent la sécheresse et le déficit de pression de vapeur (VPD), de la feuille et du bois jusqu’aux vaisseaux du xylème : chênes (Quercus), chênes nains, forêt tropicale sèche et mangroves (Avicennia germinans), en associant terrain, histologie et analyse d’images.",
+  "unete_fr": "Nous cherchons des personnes curieuses de savoir comment l’eau circule dans les plantes : sur le terrain, au microscope ou en écrivant du code.",
+  "ideas_fr": "Vous avez en tête un sujet qui pourrait trouver sa place dans l’équipe ? Parlez-nous-en : nous sommes ouverts aux idées nouvelles, créatives et intéressantes."
+ },
+ "proyectos": [
+  {
+   "id": "quercus",
+   "corto_es": "Encinos",
+   "corto_en": "Oaks",
+   "foto": "fotos/proyecto-encinos.webp",
+   "etiqueta_es": "Cuenca de Pátzcuaro · Proyecto doctoral",
+   "etiqueta_en": "Pátzcuaro Basin · Doctoral project",
+   "titulo_es": "Xilogénesis y arquitectura hidráulica en encinos",
+   "titulo_en": "Xylogenesis & hydraulic architecture in oaks",
+   "dato_es": "~17 sitios · Ribera del Lago de Pátzcuaro",
+   "dato_en": "~17 sites · Lake Pátzcuaro shore",
+   "resumen_es": "Seguimiento del crecimiento secundario del xilema (xilogénesis) y arquitectura hidráulica en comunidades de Quercus alrededor de la cuenca del Lago de Pátzcuaro.",
+   "resumen_en": "Tracking secondary xylem growth through seasonal xylogenesis alongside hydraulic architecture across Quercus communities around the Lake Pátzcuaro basin.",
+   "importancia_es": "México concentra una de las mayores diversidades de encinos (Quercus) del planeta. Entender cuándo y cómo construyen sus vasos de xilema a lo largo del año ayuda a leer qué especies toleran mejor las sequías cada vez más intensas y los cambios en el paisaje.",
+   "importancia_en": "Mexico holds one of the highest oak (Quercus) diversities on Earth. Knowing when and how oaks build their xylem vessels across the year helps forecast which species will cope with intensifying drought and landscape change.",
+   "detalle_es": "A lo largo de cerca de 17 sitios en la ribera de la cuenca del Lago de Pátzcuaro, combinamos muestreos estacionales de xilogénesis con atributos anatómicos del xilema e hidráulica vegetal, conectando lo que queda escrito en la madera con el funcionamiento del dosel.",
+   "detalle_en": "Across roughly 17 sites bordering the Lake Pátzcuaro basin, this project combines seasonal xylogenesis sampling with wood-anatomy plasticity and hydraulic architecture — bridging microscopic records in wood with canopy water transport.",
+   "lecturas": [
+    {
+     "nivel": "imprescindible",
+     "anio": "2016",
+     "revista": "Frontiers in Plant Science",
+     "referencia": "Rathgeber CBK, Cuny HE, Fonti P. Biological basis of tree-ring formation: a crash course. 7: 734.",
+     "url": "https://doi.org/10.3389/fpls.2016.00734",
+     "nota_es": "Empieza aquí: cómo el cámbium produce la madera, fase por fase.",
+     "nota_en": "Start here: how the cambium builds wood, phase by phase.",
+     "nota_pt": "Comece aqui: como o câmbio produz a madeira, fase por fase.",
+     "nota_fr": "Commencez ici : comment le cambium produit le bois, phase par phase."
+    },
+    {
+     "nivel": "imprescindible",
+     "anio": "1989",
+     "revista": "Annual Review of Plant Physiology and Plant Molecular Biology",
+     "referencia": "Tyree MT, Sperry JS. Vulnerability of xylem to cavitation and embolism. 40: 19–38.",
+     "url": "https://sperry.biology.utah.edu/publications/Tyree_Sperry%201989%20ARPPMB.pdf",
+     "nota_es": "La base conceptual de cavitación y embolismo.",
+     "nota_en": "The conceptual basis of cavitation and embolism.",
+     "nota_pt": "A base conceitual de cavitação e embolismo.",
+     "nota_fr": "Les bases conceptuelles de la cavitation et de l’embolie."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2016",
+     "revista": "New Phytologist",
+     "referencia": "Pérez-de-Lis G, et al. Do changes in spring phenology affect earlywood vessels? 209: 521–530.",
+     "url": "https://doi.org/10.1111/nph.13610",
+     "nota_es": "Xilogénesis y vasos en dos encinos de porosidad anular (España).",
+     "nota_en": "Xylogenesis and vessels in two ring-porous oaks (Spain).",
+     "nota_pt": "Xilogênese e vasos em dois carvalhos de porosidade em anel (Espanha).",
+     "nota_fr": "Xylogenèse et vaisseaux chez deux chênes à zone poreuse (Espagne)."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2018",
+     "revista": "Plant Physiology",
+     "referencia": "Skelton RP, et al. Low vulnerability to xylem embolism in leaves and stems of North American oaks. 177: 1066–1077.",
+     "url": "https://doi.org/10.1104/pp.18.00103",
+     "nota_es": "Encinos de California más resistentes de lo que se pensaba; atención al método.",
+     "nota_en": "Californian oaks more resistant than previously thought; mind the method.",
+     "nota_pt": "Carvalhos da Califórnia mais resistentes do que se pensava; atenção ao método.",
+     "nota_fr": "Des chênes de Californie plus résistants qu’on ne le pensait ; attention à la méthode."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2019",
+     "revista": "New Phytologist",
+     "referencia": "Cavender-Bares J. Diversification, adaptation, and community assembly of the American oaks. 221: 669–692.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30368821/",
+     "nota_es": "El marco ecológico y evolutivo de los encinos americanos.",
+     "nota_en": "The ecological and evolutionary frame for American oaks.",
+     "nota_pt": "O quadro ecológico e evolutivo dos carvalhos americanos.",
+     "nota_fr": "Le cadre écologique et évolutif des chênes américains."
+    }
+   ],
+   "corto_pt": "Carvalhos",
+   "etiqueta_pt": "Bacia de Pátzcuaro · Projeto de doutorado",
+   "titulo_pt": "Xilogênese e arquitetura hidráulica em carvalhos",
+   "dato_pt": "~17 locais · Margem do Lago de Pátzcuaro",
+   "resumen_pt": "Acompanhamento do crescimento secundário do xilema (xilogênese) e da arquitetura hidráulica em comunidades de Quercus no entorno da bacia do Lago de Pátzcuaro.",
+   "importancia_pt": "O México concentra uma das maiores diversidades de carvalhos (Quercus) do planeta. Entender quando e como eles constroem seus vasos ao longo do ano ajuda a ler quais espécies toleram melhor as secas cada vez mais intensas e as mudanças na paisagem.",
+   "detalle_pt": "Em cerca de 17 locais na margem da bacia do Lago de Pátzcuaro, combinamos amostragens sazonais de xilogênese com atributos anatômicos do xilema e hidráulica vegetal, conectando o que fica registrado na madeira ao funcionamento do dossel.",
+   "corto_fr": "Chênes",
+   "etiqueta_fr": "Bassin de Pátzcuaro · Projet doctoral",
+   "titulo_fr": "Xylogenèse et architecture hydraulique chez les chênes",
+   "dato_fr": "~17 sites · Rives du lac de Pátzcuaro",
+   "resumen_fr": "Suivi de la croissance secondaire du xylème (xylogenèse) et de l’architecture hydraulique dans des communautés de Quercus autour du bassin du lac de Pátzcuaro.",
+   "importancia_fr": "Le Mexique abrite l’une des plus grandes diversités de chênes (Quercus) de la planète. Comprendre quand et comment ils construisent leurs vaisseaux au fil de l’année aide à savoir quelles espèces tolèrent le mieux des sécheresses toujours plus intenses et les changements du paysage.",
+   "detalle_fr": "Sur environ 17 sites des rives du bassin du lac de Pátzcuaro, nous combinons des échantillonnages saisonniers de xylogenèse avec des traits anatomiques du xylème et l’hydraulique des plantes, en reliant ce qui s’inscrit dans le bois au fonctionnement de la canopée."
+  },
+  {
+   "id": "mangrove",
+   "corto_es": "Manglar",
+   "corto_en": "Mangrove",
+   "foto": "fotos/proyecto-manglar.webp",
+   "etiqueta_es": "Proyecto PAPIIT · UNAM",
+   "etiqueta_en": "PAPIIT Grant · UNAM",
+   "titulo_es": "Manglares del Pacífico mexicano (Avicennia germinans)",
+   "titulo_en": "Mexican Pacific mangroves (Avicennia germinans)",
+   "dato_es": "9 poblaciones · Límite más norteño del Pacífico",
+   "dato_en": "9 populations · Northernmost Pacific forest",
+   "resumen_es": "Respuestas ecofisiológicas, anatómicas y de vulnerabilidad hidráulica en nueve poblaciones de Avicennia germinans a lo largo de la costa del Pacífico mexicano — donde México resguarda el bosque de manglar más al norte del Pacífico.",
+   "resumen_en": "Ecophysiological, anatomical, and hydraulic-vulnerability characterization of nine Avicennia germinans populations along Mexico’s Pacific coast — home to the northernmost mangrove forest on the Pacific.",
+   "importancia_es": "En el Pacífico, México alberga el bosque de manglar más septentrional del océano, justo en la frontera donde la salinidad, la aridez y las heladas ocasionales marcan el límite de expansión hacia los polos. Estudiar este gradiente natural es clave para entender cómo podrían migrar, resistir o transformarse los manglares con el cambio climático.",
+   "importancia_en": "On the Pacific side, Mexico hosts the ocean’s northernmost mangrove forest, right where salinity, aridity, and occasional cold snaps set the threshold for poleward expansion. Studying this natural gradient illuminates how mangroves may migrate, persist, or shift under climate change.",
+   "detalle_es": "Dentro de un proyecto PAPIIT (DGAPA-UNAM), caracterizamos nueve poblaciones de Avicennia germinans a lo largo de un gradiente de salinidad y aridez en el Pacífico mexicano. Integramos curvas de vulnerabilidad hidráulica, histología vegetal y herramientas propias de análisis de imagen para explorar cómo operan sus rasgos cerca del límite fisiológico.",
+   "detalle_en": "Within a PAPIIT grant (DGAPA-UNAM), nine Avicennia germinans populations spanning a broad salinity and aridity gradient along the Mexican Pacific are evaluated through hydraulic vulnerability curves, plant histology, and custom image-analysis workflows.",
+   "lecturas": [
+    {
+     "nivel": "imprescindible",
+     "anio": "1988",
+     "revista": "Trees",
+     "referencia": "Ball MC. Ecophysiology of mangroves. 2: 129–142.",
+     "url": "https://doi.org/10.1007/BF00196018",
+     "nota_es": "El texto clásico de ecofisiología del manglar.",
+     "nota_en": "The classic text on mangrove ecophysiology.",
+     "nota_pt": "O texto clássico de ecofisiologia do manguezal.",
+     "nota_fr": "L’ouvrage classique d’écophysiologie de la mangrove."
+    },
+    {
+     "nivel": "imprescindible",
+     "anio": "2015",
+     "revista": "Annals of Botany",
+     "referencia": "Reef R, Lovelock CE. Regulation of water balance in mangroves. 115: 385–395.",
+     "url": "https://doi.org/10.1093/aob/mcu174",
+     "nota_es": "Cómo un árbol toma agua de un medio salino.",
+     "nota_en": "How a tree takes up water from a saline medium.",
+     "nota_pt": "Como uma árvore capta água de um meio salino.",
+     "nota_fr": "Comment un arbre prélève de l’eau dans un milieu salin."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2009",
+     "revista": "Functional Ecology",
+     "referencia": "Robert EMR, et al. A safe hydraulic architecture as wood anatomical explanation for the difference in distribution of the mangroves Avicennia and Rhizophora. 23: 649–657.",
+     "url": "https://doi.org/10.1111/j.1365-2435.2009.01551.x",
+     "nota_es": "Anatomía de vasos y salinidad en Avicennia marina (Kenia).",
+     "nota_en": "Vessel anatomy and salinity in Avicennia marina (Kenya).",
+     "nota_pt": "Anatomia de vasos e salinidade em Avicennia marina (Quênia).",
+     "nota_fr": "Anatomie des vaisseaux et salinité chez Avicennia marina (Kenya)."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2014",
+     "revista": "PNAS",
+     "referencia": "Cavanaugh KC, et al. Poleward expansion of mangroves is a threshold response to decreased frequency of extreme cold events. 111: 723–727.",
+     "url": "https://doi.org/10.1073/pnas.1315800111",
+     "nota_es": "Por qué el frío fija el límite norte del manglar (Florida).",
+     "nota_en": "Why cold sets the mangrove northern limit (Florida).",
+     "nota_pt": "Por que o frio define o limite norte do manguezal (Flórida).",
+     "nota_fr": "Pourquoi le froid fixe la limite nord de la mangrove (Floride)."
+    }
+   ],
+   "corto_pt": "Manguezal",
+   "etiqueta_pt": "Projeto PAPIIT · UNAM",
+   "titulo_pt": "Manguezais do Pacífico mexicano (Avicennia germinans)",
+   "dato_pt": "9 populações · Limite mais ao norte no Pacífico",
+   "resumen_pt": "Respostas ecofisiológicas, anatômicas e de vulnerabilidade hidráulica em nove populações de Avicennia germinans ao longo da costa do Pacífico mexicano, onde o México abriga o manguezal mais setentrional do Pacífico.",
+   "importancia_pt": "No Pacífico, o México abriga o manguezal mais setentrional do oceano, justamente na fronteira onde a salinidade, a aridez e geadas ocasionais marcam o limite de expansão em direção aos polos. Estudar esse gradiente natural é fundamental para entender como os manguezais poderiam migrar, resistir ou se transformar com as mudanças climáticas.",
+   "detalle_pt": "Dentro de um projeto PAPIIT (DGAPA-UNAM), caracterizamos nove populações de Avicennia germinans ao longo de um gradiente de salinidade e aridez no Pacífico mexicano. Integramos curvas de vulnerabilidade hidráulica, histologia vegetal e ferramentas próprias de análise de imagens para explorar como seus atributos operam perto do limite fisiológico.",
+   "corto_fr": "Mangrove",
+   "etiqueta_fr": "Projet PAPIIT · UNAM",
+   "titulo_fr": "Mangroves du Pacifique mexicain (Avicennia germinans)",
+   "dato_fr": "9 populations · Limite la plus septentrionale du Pacifique",
+   "resumen_fr": "Réponses écophysiologiques, anatomiques et de vulnérabilité hydraulique dans neuf populations d’Avicennia germinans le long de la côte pacifique mexicaine, où le Mexique abrite la mangrove la plus septentrionale du Pacifique.",
+   "importancia_fr": "Dans le Pacifique, le Mexique abrite la mangrove la plus septentrionale de l’océan, à la frontière où la salinité, l’aridité et les gelées occasionnelles marquent la limite d’expansion vers les pôles. Étudier ce gradient naturel est essentiel pour comprendre comment les mangroves pourraient migrer, résister ou se transformer avec le changement climatique.",
+   "detalle_fr": "Dans le cadre d’un projet PAPIIT (DGAPA-UNAM), nous caractérisons neuf populations d’Avicennia germinans le long d’un gradient de salinité et d’aridité dans le Pacifique mexicain. Nous associons courbes de vulnérabilité hydraulique, histologie végétale et outils maison d’analyse d’images pour explorer le fonctionnement de leurs traits près de la limite physiologique."
+  },
+  {
+   "id": "dryforest",
+   "corto_es": "Bosque seco",
+   "corto_en": "Dry forest",
+   "foto": "fotos/proyecto-bosque-seco.webp",
+   "etiqueta_es": "Colaboración · REMM (Álamos, Sonora)",
+   "etiqueta_en": "Collaboration · REMM (Álamos, Sonora)",
+   "titulo_es": "Bosque tropical seco en la Reserva Monte Mojino",
+   "titulo_en": "Tropical dry forest at Reserva Monte Mojino",
+   "dato_es": "~19 especies · ~42 parcelas · APFF Sierra de Álamos",
+   "dato_en": "~19 species · ~42 plots · APFF Sierra de Álamos",
+   "resumen_es": "Filtros ambientales, diversidad filogenética y arquitectura hidráulica de comunidades leñosas en la distribución más norteña del bosque seco en América.",
+   "resumen_en": "Environmental filtering, phylogenetic diversity, and hydraulic architecture of woody communities at the northernmost dry forest in the Americas.",
+   "importancia_es": "Más allá de su enorme biodiversidad, el bosque tropical seco sostiene los medios de vida y servicios ambientales de muchas comunidades. Comprender qué filtros ambientales arman estas comunidades en su borde norte ayuda a imaginar cómo responderán al cambio climático.",
+   "importancia_en": "Beyond its remarkable biodiversity, tropical dry forest sustains local communities and vital ecosystem services. Studying environmental filtering at its northernmost range edge illuminates how climate change may reshape species assembly.",
+   "detalle_es": "El estudio se realiza en la Parcela Permanente para el Estudio de la Dinámica de la Vegetación de Álamos, dentro de la Reserva Monte Mojino (REMM) — Área de Protección de Flora y Fauna Sierra de Álamos–Río Cuchujaqui — en colaboración académica a través del comité tutoral de Sebastián Vargas Rumbo (UMSNH).",
+   "detalle_en": "Conducted in the Álamos Permanent Vegetation Dynamics Plot inside Reserva Monte Mojino (REMM) — APFF Sierra de Álamos–Río Cuchujaqui — through doctoral advisory collaboration (Sebastián Vargas Rumbo, UMSNH).",
+   "lecturas": [
+    {
+     "nivel": "imprescindible",
+     "anio": "2000",
+     "revista": "Biological Conservation",
+     "referencia": "Trejo I, Dirzo R. Deforestation of seasonally dry tropical forest: a national and local analysis in Mexico. 94: 133–142.",
+     "url": "https://doi.org/10.1016/S0006-3207(99)00188-3",
+     "nota_es": "El estado del bosque seco en México y por qué urge estudiarlo.",
+     "nota_en": "The state of Mexican dry forest and why it matters.",
+     "nota_pt": "O estado da floresta seca no México e por que é urgente estudá-la.",
+     "nota_fr": "L’état de la forêt sèche au Mexique et l’urgence de l’étudier."
+    },
+    {
+     "nivel": "imprescindible",
+     "anio": "2012",
+     "revista": "Ecology",
+     "referencia": "Méndez-Alonzo R, et al. Coordinated evolution of leaf and stem economics in tropical dry forest trees. 93: 2397–2406.",
+     "url": "https://doi.org/10.1890/11-1213.1",
+     "nota_es": "Hoja y madera coordinadas en un bosque seco mexicano.",
+     "nota_en": "Coordinated leaf and wood traits in a Mexican dry forest.",
+     "nota_pt": "Folha e madeira coordenadas em uma floresta seca mexicana.",
+     "nota_fr": "Feuille et bois coordonnés dans une forêt sèche mexicaine."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2011",
+     "revista": "Plant, Cell & Environment",
+     "referencia": "Markesteijn L, et al. Ecological differentiation in xylem cavitation resistance is associated with stem and leaf structural traits. 34: 137–148.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20946587/",
+     "nota_es": "Resistencia a la cavitación y nicho en especies de bosque seco.",
+     "nota_en": "Cavitation resistance and niche in dry-forest species.",
+     "nota_pt": "Resistência à cavitação e nicho em espécies de floresta seca.",
+     "nota_fr": "Résistance à la cavitation et niche chez des espèces de forêt sèche."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2002",
+     "revista": "Annual Review of Ecology and Systematics",
+     "referencia": "Webb CO, et al. Phylogenies and community ecology. 33: 475–505.",
+     "url": "https://doi.org/10.1146/annurev.ecolsys.33.010802.150448",
+     "nota_es": "La base para leer la diversidad filogenética de una comunidad.",
+     "nota_en": "The basis for reading community phylogenetic diversity.",
+     "nota_pt": "A base para ler a diversidade filogenética de uma comunidade.",
+     "nota_fr": "Les bases pour lire la diversité phylogénétique d’une communauté."
+    }
+   ],
+   "corto_pt": "Floresta seca",
+   "etiqueta_pt": "Colaboração · REMM (Álamos, Sonora)",
+   "titulo_pt": "Floresta tropical seca na Reserva Monte Mojino",
+   "dato_pt": "~19 espécies · ~42 parcelas · APFF Sierra de Álamos",
+   "resumen_pt": "Filtros ambientais, diversidade filogenética e arquitetura hidráulica de comunidades lenhosas na distribuição mais setentrional da floresta seca nas Américas.",
+   "importancia_pt": "Além de sua enorme biodiversidade, a floresta tropical seca sustenta os meios de vida e os serviços ambientais de muitas comunidades. Compreender quais filtros ambientais montam essas comunidades em sua borda norte ajuda a imaginar como responderão às mudanças climáticas.",
+   "detalle_pt": "O estudo é realizado na Parcela Permanente para o Estudo da Dinâmica da Vegetação de Álamos, dentro da Reserva Monte Mojino (REMM), Área de Proteção de Flora e Fauna Sierra de Álamos–Río Cuchujaqui, em colaboração acadêmica por meio do comitê de orientação de Sebastián Vargas Rumbo (UMSNH).",
+   "corto_fr": "Forêt sèche",
+   "etiqueta_fr": "Collaboration · REMM (Álamos, Sonora)",
+   "titulo_fr": "Forêt tropicale sèche dans la réserve Monte Mojino",
+   "dato_fr": "~19 espèces · ~42 placettes · APFF Sierra de Álamos",
+   "resumen_fr": "Filtres environnementaux, diversité phylogénétique et architecture hydraulique des communautés ligneuses à la limite nord de la forêt sèche des Amériques.",
+   "importancia_fr": "Au-delà de son immense biodiversité, la forêt tropicale sèche soutient les moyens de subsistance et les services environnementaux de nombreuses communautés. Comprendre quels filtres environnementaux assemblent ces communautés à leur limite nord aide à imaginer leur réponse au changement climatique.",
+   "detalle_fr": "L’étude se déroule dans la placette permanente d’étude de la dynamique de la végétation d’Álamos, au sein de la réserve Monte Mojino (REMM), aire de protection de la flore et de la faune Sierra de Álamos–Río Cuchujaqui, en collaboration académique via le comité de thèse de Sebastián Vargas Rumbo (UMSNH)."
+  },
+  {
+   "id": "dwarfoak",
+   "corto_es": "Encinos enanos",
+   "corto_en": "Dwarf oaks",
+   "foto": "fotos/proyecto-encinos-enanos.webp",
+   "etiqueta_es": "Colaboración · Genética y ecología de encinos",
+   "etiqueta_en": "Collaboration · Oak genetics & ecology",
+   "titulo_es": "Encinos arbustivos y enanos de México",
+   "titulo_en": "Dwarf & shrub oaks of Mexico",
+   "dato_es": "Distribución en México · Colaboración interdisciplinaria",
+   "dato_en": "Distribution across Mexico · Collaborative line",
+   "resumen_es": "Exploración de cómo se distribuyen las especies de encinos arbustivos o enanos (Quercus) a lo largo del territorio mexicano y cómo se relacionan con sus rasgos fisiológicos.",
+   "resumen_en": "Exploring how dwarf and shrub oak (Quercus) species are distributed across Mexico alongside their physiological traits and botanical differentiation.",
+   "importancia_es": "Los encinos enanos habitan suelos someros, ambientes secos y laderas volcánicas donde pocas especies leñosas prosperan. Mapear su distribución y cruzarla con fisiología y genética nos acerca a entender la enorme radiación evolutiva del género Quercus en México.",
+   "importancia_en": "Dwarf oaks thrive on shallow soils, dry ridges, and volcanic slopes where few woody plants persist. Connecting their distribution with physiology and genetics sheds light on the remarkable radiation of Quercus in Mexico.",
+   "detalle_es": "Línea en desarrollo en colaboración con otro equipo especializado en genética de encinos. El foco actual está en documentar la distribución de estas especies arbustivas en México y sumar progresivamente mediciones funcionales y caracterización botánica.",
+   "detalle_en": "An ongoing line developed in collaboration with a partner group focused on oak genetics. Current efforts center on documenting the geographic distribution of shrub oak species across Mexico while building out functional characterization.",
+   "lecturas": [
+    {
+     "nivel": "imprescindible",
+     "anio": "2004",
+     "revista": "Boletín de la Sociedad Botánica de México",
+     "referencia": "Valencia-A. S. Diversidad del género Quercus (Fagaceae) en México. 75: 33–53.",
+     "url": "",
+     "nota_es": "Punto de partida sobre la diversidad de encinos en México.",
+     "nota_en": "Starting point on Mexican oak diversity.",
+     "nota_pt": "Ponto de partida sobre a diversidade de carvalhos no México.",
+     "nota_fr": "Point de départ sur la diversité des chênes au Mexique."
+    },
+    {
+     "nivel": "imprescindible",
+     "anio": "2018",
+     "revista": "New Phytologist",
+     "referencia": "Hipp AL, et al. Sympatric parallel diversification of major oak clades in the Americas and the origins of Mexican species diversity. 217: 439–452.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28921530/",
+     "nota_es": "Por qué México concentra tantas especies de encinos.",
+     "nota_en": "Why Mexico concentrates so many oak species.",
+     "nota_pt": "Por que o México concentra tantas espécies de carvalhos.",
+     "nota_fr": "Pourquoi le Mexique concentre autant d’espèces de chênes."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2019",
+     "revista": "New Phytologist",
+     "referencia": "Cavender-Bares J. Diversification, adaptation, and community assembly of the American oaks. 221: 669–692.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30368821/",
+     "nota_es": "Liga filogenia, fisiología y ensamble de comunidades.",
+     "nota_en": "Links phylogeny, physiology and community assembly.",
+     "nota_pt": "Conecta filogenia, fisiologia e montagem de comunidades.",
+     "nota_fr": "Relie phylogénie, physiologie et assemblage des communautés."
+    },
+    {
+     "nivel": "profundizar",
+     "anio": "2009",
+     "revista": "Ecology Letters",
+     "referencia": "Chave J, et al. Towards a worldwide wood economics spectrum. 12: 351–366.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19243406/",
+     "nota_es": "Qué dice la densidad de la madera sobre la estrategia de una planta.",
+     "nota_en": "What wood density tells about a plant’s strategy.",
+     "nota_pt": "O que a densidade da madeira diz sobre a estratégia de uma planta.",
+     "nota_fr": "Ce que la densité du bois dit de la stratégie d’une plante."
+    }
+   ],
+   "corto_pt": "Carvalhos anões",
+   "etiqueta_pt": "Colaboração · Genética e ecologia de carvalhos",
+   "titulo_pt": "Carvalhos arbustivos e anões do México",
+   "dato_pt": "Distribuição no México · Colaboração interdisciplinar",
+   "resumen_pt": "Exploração de como se distribuem as espécies de carvalhos arbustivos ou anões (Quercus) pelo território mexicano e como se relacionam com seus atributos fisiológicos.",
+   "importancia_pt": "Os carvalhos anões habitam solos rasos, ambientes secos e encostas vulcânicas onde poucas espécies lenhosas prosperam. Mapear sua distribuição e cruzá-la com fisiologia e genética nos aproxima de entender a enorme radiação evolutiva do gênero Quercus no México.",
+   "detalle_pt": "Linha em desenvolvimento em colaboração com outra equipe especializada em genética de carvalhos. O foco atual é documentar a distribuição dessas espécies arbustivas no México e incorporar progressivamente medições funcionais e caracterização botânica.",
+   "corto_fr": "Chênes nains",
+   "etiqueta_fr": "Collaboration · Génétique et écologie des chênes",
+   "titulo_fr": "Chênes arbustifs et nains du Mexique",
+   "dato_fr": "Répartition au Mexique · Collaboration interdisciplinaire",
+   "resumen_fr": "Étude de la répartition des espèces de chênes arbustifs ou nains (Quercus) sur le territoire mexicain et de leurs liens avec leurs traits physiologiques.",
+   "importancia_fr": "Les chênes nains occupent des sols minces, des milieux secs et des versants volcaniques où peu d’espèces ligneuses prospèrent. Cartographier leur répartition et la croiser avec la physiologie et la génétique nous rapproche d’une compréhension de l’immense radiation évolutive du genre Quercus au Mexique.",
+   "detalle_fr": "Axe en développement avec une autre équipe spécialisée en génétique des chênes. L’objectif actuel est de documenter la répartition de ces espèces arbustives au Mexique et d’ajouter progressivement des mesures fonctionnelles et une caractérisation botanique."
+  }
+ ],
+ "equipo": [
+  {
+   "nombre": "Fernando Pineda-García",
+   "foto": "fotos/fernando-pineda-garcia.webp",
+   "estado": "activo",
+   "rol_es": "Profesor Investigador · Responsable del laboratorio (investigador principal)",
+   "rol_en": "Professor-Researcher · Head of the lab (Principal Investigator)",
+   "sni": "II",
+   "etiquetas_es": [
+    "Doctorado",
+    "Encinos · Quercus",
+    "Hidráulica"
+   ],
+   "etiquetas_en": [
+    "PhD",
+    "Oaks · Quercus",
+    "Hydraulics"
+   ],
+   "semblanza_es": "Especialista en ecología funcional de plantas, mecanismos de resistencia a la sequía, vulnerabilidad al embolismo en el xilema y estrategias de uso de recursos en encinos (Quercus) y bosque tropical seco.",
+   "semblanza_en": "Specialist in plant functional ecology, drought-resistance mechanisms, xylem embolism vulnerability, and resource-use strategies across oaks (Quercus) and tropical dry forests.",
+   "trayectoria_es": "Biólogo por la UMSNH (1997–2002). Maestro (2004–2006) y Doctor en Ciencias (2008–2012) por el Posgrado en Ciencias Biológicas, UNAM. Posdoctorado en ENES Unidad Morelia, UNAM (2013–2015). Ha dirigido proyectos PAPIIT sobre vulnerabilidad a embolismos y coordinación raíz-tallo en 20 a 40 especies de Quercus.",
+   "trayectoria_en": "BSc in Biology from UMSNH (1997–2002). MSc (2004–2006) and PhD (2008–2012) in Biological Sciences, UNAM. Postdoctoral fellow at ENES Morelia, UNAM (2013–2015). PI on PAPIIT grants studying embolism vulnerability and root–shoot coordination across 20–40 Quercus species.",
+   "correo": "fpineda@enesmorelia.unam.mx",
+   "publicaciones": [
+    {
+     "anio": "2013",
+     "titulo": "Drought resistance in early and late secondary successional species from a tropical dry forest: the interplay between xylem resistance to embolism, sapwood water storage and leaf shedding.",
+     "revista": "Plant, Cell & Environment",
+     "autores": "Pineda-García F, Paz H, Meinzer FC."
+    },
+    {
+     "anio": "2013",
+     "titulo": "Leaf phenology is associated with soil water availability and xylem traits in a tropical dry forest.",
+     "revista": "Trees",
+     "autores": "Méndez-Alonzo R, Pineda-García F, Paz H, Rosell JA, Olson ME."
+    },
+    {
+     "anio": "2016",
+     "titulo": "Exploiting water versus tolerating drought: water-use strategies of trees in a secondary successional tropical dry forest.",
+     "revista": "Tree Physiology",
+     "autores": "Pineda-García F, Paz H, Meinzer FC, Angeles G."
+    }
+   ],
+   "enlaces": [
+    {
+     "nombre": "ENES UNAM",
+     "url": "https://enesmorelia.unam.mx/directorio/dr-fernando-pineda-garcia/"
+    },
+    {
+     "nombre": "ORCID",
+     "url": "https://orcid.org/0000-0003-0514-9325"
+    },
+    {
+     "nombre": "Scholar",
+     "url": "https://scholar.google.com/citations?user=0yRT2wkAAAAJ&hl=es"
+    }
+   ],
+   "hobbies_es": "Natación y ciclismo",
+   "hobbies_en": "Swimming and cycling",
+   "rol_pt": "Professor pesquisador · Responsável pelo laboratório (pesquisador principal)",
+   "etiquetas_pt": [
+    "Doutorado",
+    "Carvalhos · Quercus",
+    "Hidráulica"
+   ],
+   "semblanza_pt": "Especialista em ecologia funcional de plantas, mecanismos de resistência à seca, vulnerabilidade do xilema ao embolismo e estratégias de uso de recursos em carvalhos (Quercus) e floresta tropical seca.",
+   "trayectoria_pt": "Biólogo pela UMSNH (1997–2002). Mestre (2004–2006) e Doutor em Ciências (2008–2012) pela Pós-graduação em Ciências Biológicas, UNAM. Pós-doutorado na ENES Unidade Morelia, UNAM (2013–2015). Coordenou projetos PAPIIT sobre vulnerabilidade ao embolismo e coordenação raiz-caule em 20 a 40 espécies de Quercus.",
+   "hobbies_pt": "Natação e ciclismo",
+   "rol_fr": "Professeur-chercheur · Responsable du laboratoire (chercheur principal)",
+   "etiquetas_fr": [
+    "Doctorat",
+    "Chênes · Quercus",
+    "Hydraulique"
+   ],
+   "semblanza_fr": "Spécialiste de l’écologie fonctionnelle des plantes, des mécanismes de résistance à la sécheresse, de la vulnérabilité du xylème à l’embolie et des stratégies d’utilisation des ressources chez les chênes (Quercus) et en forêt tropicale sèche.",
+   "trayectoria_fr": "Biologiste diplômé de l’UMSNH (1997–2002). Master (2004–2006) et doctorat en sciences (2008–2012) au programme de sciences biologiques de l’UNAM. Postdoctorat à l’ENES Unidad Morelia, UNAM (2013–2015). A dirigé des projets PAPIIT sur la vulnérabilité à l’embolie et la coordination racine-tige chez 20 à 40 espèces de Quercus.",
+   "hobbies_fr": "Natation et cyclisme"
+  },
+  {
+   "nombre": "Rafael Aguilar Romero",
+   "foto": "fotos/rafael-aguilar-romero.webp",
+   "estado": "activo",
+   "rol_es": "Técnico Académico Asociado «A»",
+   "rol_en": "Associate Academic Technician “A”",
+   "sni": "I",
+   "etiquetas_es": [
+    "Doctorado",
+    "Encinos · Quercus",
+    "Madera"
+   ],
+   "etiquetas_en": [
+    "PhD",
+    "Oaks · Quercus",
+    "Wood Science"
+   ],
+   "semblanza_es": "Ingeniero y Maestro en Ciencia y Tecnología de la Madera (UMSNH). Investiga ecología y diversidad funcional en bosques templados de encino, estrategias de uso de agua y conectividad del paisaje.",
+   "semblanza_en": "Wood science and technology engineer (UMSNH). Researches functional ecology and diversity in temperate oak forests, water-use strategies, and landscape connectivity.",
+   "trayectoria_es": "Técnico Académico Asociado «A» de tiempo completo en la ENES Unidad Morelia, UNAM. Posgrado en Ciencias Biológicas (UNAM). Participa en docencia de modelación matemática, estadística y ecología funcional.",
+   "trayectoria_en": "Full-time Associate Academic Technician A at ENES Morelia, UNAM. Graduate studies in Biological Sciences (UNAM). Teaches mathematical modeling, statistics, and functional ecology.",
+   "correo": "raguilar@enesmorelia.unam.mx",
+   "publicaciones": [
+    {
+     "anio": "2012",
+     "titulo": "Sprouting productivity and allometric relationships of two oak species managed for traditional charcoal making in central Mexico.",
+     "revista": "Biomass and Bioenergy",
+     "autores": "Aguilar R, Ghilardi A, Vega E, Skutsch M, Oyama K."
+    },
+    {
+     "anio": "2017",
+     "titulo": "Differentiation in the water-use strategies among oak species from central Mexico.",
+     "revista": "Tree Physiology",
+     "autores": "Aguilar-Romero R, Pineda-García F, Paz H, González-Rodríguez A, et al."
+    },
+    {
+     "anio": "2016",
+     "titulo": "Patterns of distribution of nine Quercus species along an environmental gradient in a fragmented landscape in central Mexico.",
+     "revista": "Botanical Sciences",
+     "autores": "Aguilar-Romero R, García-Oliva F, Pineda-García F, Torres I, et al."
+    }
+   ],
+   "enlaces": [
+    {
+     "nombre": "ENES UNAM",
+     "url": "https://enesmorelia.unam.mx/directorio/mtro-rafael-aguilar-romero/"
+    },
+    {
+     "nombre": "ORCID",
+     "url": "https://orcid.org/0000-0002-5396-9283"
+    },
+    {
+     "nombre": "Scholar",
+     "url": "https://scholar.google.com/citations?user=g7IAx68AAAAJ&hl=es"
+    }
+   ],
+   "hobbies_es": "Carpintería, motos, antigüedades y correr",
+   "hobbies_en": "Woodworking, motorcycles, antiques and running",
+   "rol_pt": "Técnico Acadêmico Associado «A»",
+   "etiquetas_pt": [
+    "Doutorado",
+    "Carvalhos · Quercus",
+    "Madeira"
+   ],
+   "semblanza_pt": "Engenheiro e Mestre em Ciência e Tecnologia da Madeira (UMSNH). Pesquisa ecologia e diversidade funcional em florestas temperadas de carvalho, estratégias de uso da água e conectividade da paisagem.",
+   "trayectoria_pt": "Técnico Acadêmico Associado «A» em tempo integral na ENES Unidade Morelia, UNAM. Pós-graduação em Ciências Biológicas (UNAM). Participa do ensino de modelagem matemática, estatística e ecologia funcional.",
+   "hobbies_pt": "Marcenaria, motos, antiguidades e corrida",
+   "rol_fr": "Technicien académique associé « A »",
+   "etiquetas_fr": [
+    "Doctorat",
+    "Chênes · Quercus",
+    "Bois"
+   ],
+   "semblanza_fr": "Ingénieur et titulaire d’un master en sciences et technologie du bois (UMSNH). Il étudie l’écologie et la diversité fonctionnelle des chênaies tempérées, les stratégies d’utilisation de l’eau et la connectivité du paysage.",
+   "trayectoria_fr": "Technicien académique associé « A » à temps plein à l’ENES Unidad Morelia, UNAM. Études de troisième cycle en sciences biologiques (UNAM). Participe à l’enseignement de la modélisation mathématique, des statistiques et de l’écologie fonctionnelle.",
+   "hobbies_fr": "Menuiserie, motos, antiquités et course à pied"
+  },
+  {
+   "nombre": "Oscar de Luna-Bonilla",
+   "foto": "fotos/oscar-de-luna-bonilla.webp",
+   "estado": "activo",
+   "rol_es": "Investigador posdoctoral",
+   "rol_en": "Postdoctoral researcher",
+   "sni": "I",
+   "etiquetas_es": [
+    "Doctorado · Posdoc",
+    "Encinos enanos",
+    "Taxonomía"
+   ],
+   "etiquetas_en": [
+    "PhD · Postdoc",
+    "Dwarf oaks",
+    "Taxonomy"
+   ],
+   "semblanza_es": "Ecología funcional y fisiología vegetal, morfometría geométrica y caracterización taxonómica y botánica de encinos enanos (arbustivos) a lo largo de México.",
+   "semblanza_en": "Functional ecology and plant physiology, geometric morphometrics, and taxonomic and botanical characterization of dwarf (shrub) oaks across Mexico.",
+   "trayectoria_es": "Investigador posdoctoral en ENES Unidad Morelia, UNAM. Su trabajo integra taxonomía, ecología molecular, modelación de distribución potencial y fisiología vegetal; ha descrito nuevas especies endémicas de encinos arbustivos mexicanos (Quercus purhepecha y Q. oyamae).",
+   "trayectoria_en": "Postdoctoral researcher at ENES Morelia, UNAM. His work integrates taxonomy, molecular ecology, distribution modeling, and plant physiology; co-author of newly described Mexican shrub oak species (Quercus purhepecha and Q. oyamae).",
+   "correo": "",
+   "publicaciones": [
+    {
+     "anio": "2024",
+     "titulo": "Leaf morphometric analysis and potential distribution modelling contribute to taxonomic differentiation in the Quercus microphylla complex.",
+     "revista": "Journal of Plant Research",
+     "autores": "De Luna-Bonilla ÓÁ, Valencia-Á S, Ibarra-Manríquez G, et al."
+    },
+    {
+     "anio": "2026",
+     "titulo": "Integrative taxonomy of three Mexican shrub oak species with the description of a new taxon, Quercus oyamae O. A. De Luna-Bonilla et al.",
+     "revista": "Plant Systematics and Evolution",
+     "autores": "De Luna-Bonilla OA, Valencia-A S, Morales-Saldaña S, et al."
+    },
+    {
+     "anio": "2024",
+     "titulo": "Quercus purhepecha (Fagaceae), a new species of shrub oak endemic to the state of Michoacán, Mexico.",
+     "revista": "Phytotaxa",
+     "autores": "De Luna-Bonilla OA, González-Rodríguez A, Rodríguez-Correa H, et al."
+    }
+   ],
+   "enlaces": [
+    {
+     "nombre": "ORCID",
+     "url": "https://orcid.org/0000-0001-7082-6519"
+    },
+    {
+     "nombre": "Scholar",
+     "url": "https://scholar.google.com/citations?user=Co4UAgwAAAAJ&hl=es"
+    }
+   ],
+   "hobbies_es": "Senderismo, evolución y genética",
+   "hobbies_en": "Hiking, evolution and genetics",
+   "rol_pt": "Pesquisador de pós-doutorado",
+   "etiquetas_pt": [
+    "Doutorado · Pós-doc",
+    "Carvalhos anões",
+    "Taxonomia"
+   ],
+   "semblanza_pt": "Ecologia funcional e fisiologia vegetal, morfometria geométrica e caracterização taxonômica e botânica de carvalhos anões (arbustivos) em todo o México.",
+   "trayectoria_pt": "Pesquisador de pós-doutorado na ENES Unidade Morelia, UNAM. Seu trabalho integra taxonomia, ecologia molecular, modelagem de distribuição potencial e fisiologia vegetal; descreveu novas espécies endêmicas de carvalhos arbustivos mexicanos (Quercus purhepecha e Q. oyamae).",
+   "hobbies_pt": "Trilhas, evolução e genética",
+   "rol_fr": "Chercheur postdoctoral",
+   "etiquetas_fr": [
+    "Doctorat · Postdoc",
+    "Chênes nains",
+    "Taxonomie"
+   ],
+   "semblanza_fr": "Écologie fonctionnelle et physiologie végétale, morphométrie géométrique et caractérisation taxonomique et botanique des chênes nains (arbustifs) dans tout le Mexique.",
+   "trayectoria_fr": "Chercheur postdoctoral à l’ENES Unidad Morelia, UNAM. Ses travaux associent taxonomie, écologie moléculaire, modélisation de la répartition potentielle et physiologie végétale ; il a décrit de nouvelles espèces endémiques de chênes arbustifs mexicains (Quercus purhepecha et Q. oyamae).",
+   "hobbies_fr": "Randonnée, évolution et génétique"
+  },
+  {
+   "nombre": "Hilda Sánchez Sosa",
+   "foto": "fotos/hilda-sanchez-sosa.webp",
+   "estado": "activo",
+   "rol_es": "Estudiante de doctorado · Bióloga",
+   "rol_en": "PhD student · Biologist",
+   "sni": "",
+   "etiquetas_es": [
+    "Candidata a Doctora",
+    "Xilogénesis",
+    "Encinos · Quercus",
+    "UMSNH"
+   ],
+   "etiquetas_en": [
+    "PhD Candidate",
+    "Xylogenesis",
+    "Oaks · Quercus",
+    "UMSNH"
+   ],
+   "semblanza_es": "Trabaja con xilogénesis y plasticidad en atributos anatómicos del xilema en varias especies de encinos (Quercus) de comunidades semiáridas de México.",
+   "semblanza_en": "Researches xylogenesis and plasticity in xylem anatomical traits across multiple oak species (Quercus) in semi-arid Mexican communities.",
+   "trayectoria_es": "Bióloga egresada de la Universidad Michoacana de San Nicolás de Hidalgo. Presenta investigación sobre anatomía de la madera y dinámica del xilema en encinos mexicanos en foros nacionales e internacionales.",
+   "trayectoria_en": "Biologist from Universidad Michoacana de San Nicolás de Hidalgo (UMSNH). Presents research on oak wood anatomy and xylem dynamics at national and international ecology meetings.",
+   "correo": "",
+   "publicaciones": [],
+   "enlaces": [
+    {
+     "nombre": "ORCID",
+     "url": "https://orcid.org/0009-0003-5021-0188"
+    },
+    {
+     "nombre": "UMSNH",
+     "url": "http://bibliotecavirtual.dgb.umich.mx:8083/xmlui/handle/DGB_UMICH/2/browse?type=author&value=S%C3%A1nchez+Sosa%2C+Hilda"
+    }
+   ],
+   "hobbies_es": "Repostería y patinaje",
+   "hobbies_en": "Baking desserts and roller skating",
+   "rol_pt": "Doutoranda · Bióloga",
+   "etiquetas_pt": [
+    "Candidata a doutora",
+    "Xilogênese",
+    "Carvalhos · Quercus",
+    "UMSNH"
+   ],
+   "semblanza_pt": "Trabalha com xilogênese e plasticidade em atributos anatômicos do xilema em várias espécies de carvalhos (Quercus) de comunidades semiáridas do México.",
+   "trayectoria_pt": "Bióloga formada pela Universidad Michoacana de San Nicolás de Hidalgo. Apresenta pesquisas sobre anatomia da madeira e dinâmica do xilema em carvalhos mexicanos em fóruns nacionais e internacionais.",
+   "hobbies_pt": "Confeitaria e patinação",
+   "rol_fr": "Doctorante · Biologiste",
+   "etiquetas_fr": [
+    "Candidate au doctorat",
+    "Xylogenèse",
+    "Chênes · Quercus",
+    "UMSNH"
+   ],
+   "semblanza_fr": "Travaille sur la xylogenèse et la plasticité des traits anatomiques du xylème chez plusieurs espèces de chênes (Quercus) de communautés semi-arides du Mexique.",
+   "trayectoria_fr": "Biologiste diplômée de l’Universidad Michoacana de San Nicolás de Hidalgo. Présente ses recherches sur l’anatomie du bois et la dynamique du xylème des chênes mexicains dans des rencontres nationales et internationales.",
+   "hobbies_fr": "Pâtisserie et roller"
+  },
+  {
+   "nombre": "Sebastián Vargas Rumbo",
+   "foto": "fotos/sebastian-vargas-rumbo.webp",
+   "estado": "activo",
+   "rol_es": "Estudiante de doctorado · M. en C. Ecología Integrativa",
+   "rol_en": "PhD student · MSc Integrative Ecology",
+   "sni": "",
+   "etiquetas_es": [
+    "Candidato a Doctor",
+    "Bosque seco",
+    "REMM · Sonora",
+    "UMSNH"
+   ],
+   "etiquetas_en": [
+    "PhD Candidate",
+    "Dry forest",
+    "REMM · Sonora",
+    "UMSNH"
+   ],
+   "semblanza_es": "Originario de Zihuatanejo, Guerrero, investiga los procesos que rigen el ensamblaje de las comunidades leñosas y cómo se mantiene la diversidad de especies en el bosque tropical seco ante el cambio climático.",
+   "semblanza_en": "Originally from Zihuatanejo, Guerrero, he studies the processes governing woody plant community assembly and diversity maintenance in tropical dry forests under climate change.",
+   "trayectoria_es": "Biólogo por la UMSNH (2022) y Maestro en Ciencias en Ecología Integrativa por el INIRENA (febrero 2023; asesor Dr. Leonel López Toledo). En su tesis evalúa el papel de los filtros ambientales sobre la dinámica y diversidad filogenética de comunidades de leñosas en la Parcela Permanente para el Estudio de la Dinámica de la Vegetación de Álamos, dentro de la Reserva Monte Mojino (REMM) — Área de Protección de Flora y Fauna Sierra de Álamos–Río Cuchujaqui, la distribución más norteña del bosque seco en América.",
+   "trayectoria_en": "BSc in Biology (UMSNH, 2022) and MSc in Integrative Ecology (INIRENA, February 2023; advised by Dr. Leonel López Toledo). His thesis examines environmental filtering on dynamics and phylogenetic diversity of woody communities in the Álamos Permanent Vegetation Dynamics Plot inside Reserva Monte Mojino (REMM), APFF Sierra de Álamos–Río Cuchujaqui — the northernmost tropical dry forest in the Americas.",
+   "correo": "",
+   "publicaciones": [],
+   "enlaces": [],
+   "hobbies_es": "",
+   "hobbies_en": "",
+   "rol_pt": "Doutorando · Mestre em Ecologia Integrativa",
+   "etiquetas_pt": [
+    "Candidato a doutor",
+    "Floresta seca",
+    "REMM · Sonora",
+    "UMSNH"
+   ],
+   "semblanza_pt": "Natural de Zihuatanejo, Guerrero, investiga os processos que regem a montagem das comunidades lenhosas e como se mantém a diversidade de espécies na floresta tropical seca diante das mudanças climáticas.",
+   "trayectoria_pt": "Biólogo pela UMSNH (2022) e Mestre em Ciências em Ecologia Integrativa pelo INIRENA (fevereiro de 2023; orientador Dr. Leonel López Toledo). Em sua tese avalia o papel dos filtros ambientais sobre a dinâmica e a diversidade filogenética de comunidades lenhosas na Parcela Permanente para o Estudo da Dinâmica da Vegetação de Álamos, na Reserva Monte Mojino (REMM), Área de Proteção de Flora e Fauna Sierra de Álamos–Río Cuchujaqui, a distribuição mais setentrional da floresta seca nas Américas.",
+   "rol_fr": "Doctorant · Master en écologie intégrative",
+   "etiquetas_fr": [
+    "Candidat au doctorat",
+    "Forêt sèche",
+    "REMM · Sonora",
+    "UMSNH"
+   ],
+   "semblanza_fr": "Originaire de Zihuatanejo, dans le Guerrero, il étudie les processus qui régissent l’assemblage des communautés ligneuses et le maintien de la diversité spécifique en forêt tropicale sèche face au changement climatique.",
+   "trayectoria_fr": "Biologiste de l’UMSNH (2022) et titulaire d’un master en écologie intégrative de l’INIRENA (février 2023 ; directeur : Dr Leonel López Toledo). Sa thèse évalue le rôle des filtres environnementaux sur la dynamique et la diversité phylogénétique des communautés ligneuses dans la placette permanente d’Álamos, au sein de la réserve Monte Mojino (REMM), aire de protection de la flore et de la faune Sierra de Álamos–Río Cuchujaqui, limite nord de la forêt sèche des Amériques."
+  },
+  {
+   "nombre": "Emiliano García Hernández",
+   "foto": "fotos/emiliano-garcia-hernandez.webp",
+   "estado": "activo",
+   "rol_es": "Candidato a maestro en Ciencias Biológicas · Ambientólogo",
+   "rol_en": "MSc candidate, Biological Sciences · Environmental scientist",
+   "sni": "",
+   "etiquetas_es": [
+    "Candidato a maestro",
+    "Ciencias ambientales",
+    "Manglar",
+    "Avicennia germinans",
+    "Software"
+   ],
+   "etiquetas_en": [
+    "MSc candidate",
+    "Environmental science",
+    "Mangrove",
+    "Avicennia germinans",
+    "Software"
+   ],
+   "semblanza_es": "Estudia las respuestas anatómicas y funcionales de Avicennia germinans ante un gradiente de aridez, para entender cómo operan las especies en su rango fisiológico y cómo evolucionan bajo estrés hídrico a lo largo de patrones biogeográficos. También realiza histología vegetal y desarrollo de software de análisis de imagen.",
+   "semblanza_en": "Studies anatomical and functional responses of Avicennia germinans across an aridity gradient to understand how species operate across their physiological range and how stress-tolerant species evolve along biogeographic patterns. Also works in plant histology and image-analysis software development.",
+   "trayectoria_es": "Ambientólogo de formación (Ciencias Ambientales) y candidato a maestro en Ciencias Biológicas. Vinculado a la ENES Unidad Morelia, UNAM. Presentó una charla sobre mangle negro en la Gordon Research Conference (GRC) 2026 \"Salt and Water Stress in Plants\" en Les Diablerets, Suiza (mayo 2026). Colaborador en proyectos PAPIIT (DGAPA-UNAM) y miembro de la red Next Generation Sonoran Desert Researchers (N-Gen).",
+   "trayectoria_en": "Trained in Environmental Sciences and now an MSc candidate in Biological Sciences. Affiliated with ENES Morelia, UNAM. Gave a talk on black mangrove at the 2026 \"Salt and Water Stress in Plants\" Gordon Research Conference (GRC) in Les Diablerets, Switzerland (May 2026). Collaborator on PAPIIT (DGAPA-UNAM) grants and member of the Next Generation Sonoran Desert Researchers (N-Gen) network.",
+   "correo": "",
+   "publicaciones": [],
+   "enlaces": [
+    {
+     "nombre": "ORCID",
+     "url": "https://orcid.org/0009-0008-8685-2373"
+    },
+    {
+     "nombre": "N-Gen",
+     "url": "https://nextgensd.com/es/mentorados/"
+    },
+    {
+     "nombre": "GRC 2026",
+     "url": "https://www.grc.org/salt-and-water-stress-in-plants-conference/2026/"
+    },
+    {
+     "nombre": "Maai Vision",
+     "url": "https://lnkd.in/p/eWN9Wg3F"
+    }
+   ],
+   "hobbies_es": "Fotografía, cine, mochilear y correr",
+   "hobbies_en": "Photography, film, backpacking and running",
+   "rol_pt": "Mestrando em Ciências Biológicas · Cientista ambiental",
+   "etiquetas_pt": [
+    "Mestrando",
+    "Ciências ambientais",
+    "Manguezal",
+    "Avicennia germinans",
+    "Software"
+   ],
+   "semblanza_pt": "Estuda as respostas anatômicas e funcionais de Avicennia germinans a um gradiente de aridez, para entender como as espécies operam em sua faixa fisiológica e como evoluem sob estresse hídrico ao longo de padrões biogeográficos. Também faz histologia vegetal e desenvolve software de análise de imagens.",
+   "trayectoria_pt": "Formado em Ciências Ambientais e mestrando em Ciências Biológicas. Vinculado à ENES Unidade Morelia, UNAM. Apresentou uma palestra sobre o mangue-preto na Gordon Research Conference (GRC) 2026 \"Salt and Water Stress in Plants\" em Les Diablerets, Suíça (maio de 2026). Colaborador em projetos PAPIIT (DGAPA-UNAM) e membro da rede Next Generation Sonoran Desert Researchers (N-Gen).",
+   "hobbies_pt": "Fotografia, cinema, mochilão e corrida",
+   "rol_fr": "Étudiant en master de sciences biologiques · Environnementaliste",
+   "etiquetas_fr": [
+    "Master en cours",
+    "Sciences de l’environnement",
+    "Mangrove",
+    "Avicennia germinans",
+    "Logiciels"
+   ],
+   "semblanza_fr": "Étudie les réponses anatomiques et fonctionnelles d’Avicennia germinans à un gradient d’aridité, pour comprendre comment les espèces fonctionnent dans leur gamme physiologique et évoluent sous stress hydrique selon des patrons biogéographiques. Il pratique aussi l’histologie végétale et développe des logiciels d’analyse d’images.",
+   "trayectoria_fr": "Formé aux sciences de l’environnement, il termine un master en sciences biologiques. Rattaché à l’ENES Unidad Morelia, UNAM. A présenté un exposé sur le palétuvier noir à la Gordon Research Conference (GRC) 2026 « Salt and Water Stress in Plants » aux Diablerets, en Suisse (mai 2026). Collaborateur de projets PAPIIT (DGAPA-UNAM) et membre du réseau Next Generation Sonoran Desert Researchers (N-Gen).",
+   "hobbies_fr": "Photographie, cinéma, voyages sac au dos et course à pied"
+  },
+  {
+   "nombre": "Leonardo Meza Rico",
+   "foto": "",
+   "estado": "anterior",
+   "rol_es": "Ex-integrante (2019–2024) · Lic. en Ecología / Posgrado UNAM",
+   "rol_en": "Former member (2019–2024) · BSc Ecology / Grad UNAM",
+   "sni": "",
+   "etiquetas_es": [
+    "2019–2024",
+    "Encinos · Quercus",
+    "ENES Morelia"
+   ],
+   "etiquetas_en": [
+    "2019–2024",
+    "Oaks · Quercus",
+    "ENES Morelia"
+   ],
+   "semblanza_es": "Egresado de la Licenciatura en Ecología y estudiante del Programa de Posgrado en Ciencias Biológicas en la ENES Unidad Morelia de la UNAM. Trabajó la coordinación y el desacoplamiento entre atributos aéreos y subterráneos en diez especies de encinos mexicanos.",
+   "semblanza_en": "Ecology graduate and Biological Sciences graduate student at ENES Morelia, UNAM. His work explored coordination and decoupling between aboveground and belowground traits across ten Mexican oak species.",
+   "trayectoria_es": "Colaboró en el laboratorio entre 2019/2020 y 2024 bajo la dirección del Dr. Fernando Pineda-García en la ENES Unidad Morelia, UNAM.",
+   "trayectoria_en": "Collaborated in the lab from 2019/2020 to 2024 under the supervision of Dr. Fernando Pineda-García at ENES Morelia, UNAM.",
+   "correo": "",
+   "publicaciones": [],
+   "enlaces": [
+    {
+     "nombre": "RU DGB UNAM",
+     "url": "https://ru.dgb.unam.mx/items/eeb1c5e8-3ec6-4e29-823e-b899aa0bc7e2"
+    },
+    {
+     "nombre": "PDF Tesis",
+     "url": "https://ru.dgb.unam.mx/server/api/core/bitstreams/9da38a26-bcb0-468f-a271-76cc51d09989/content"
+    }
+   ],
+   "rol_pt": "Ex-integrante (2019–2024) · Graduação em Ecologia / Pós-graduação UNAM",
+   "etiquetas_pt": [
+    "2019–2024",
+    "Carvalhos · Quercus",
+    "ENES Morelia"
+   ],
+   "semblanza_pt": "Formado em Ecologia e estudante da Pós-graduação em Ciências Biológicas na ENES Unidade Morelia da UNAM. Trabalhou a coordenação e o desacoplamento entre atributos aéreos e subterrâneos em dez espécies de carvalhos mexicanos.",
+   "trayectoria_pt": "Colaborou no laboratório entre 2019/2020 e 2024, sob a orientação do Dr. Fernando Pineda-García na ENES Unidade Morelia, UNAM.",
+   "rol_fr": "Ancien membre (2019–2024) · Licence en écologie / 3e cycle UNAM",
+   "etiquetas_fr": [
+    "2019–2024",
+    "Chênes · Quercus",
+    "ENES Morelia"
+   ],
+   "semblanza_fr": "Diplômé de la licence en écologie et étudiant du programme de sciences biologiques à l’ENES Unidad Morelia de l’UNAM. A travaillé sur la coordination et le découplage entre traits aériens et souterrains chez dix espèces de chênes mexicains.",
+   "trayectoria_fr": "A collaboré au laboratoire entre 2019/2020 et 2024 sous la direction du Dr Fernando Pineda-García à l’ENES Unidad Morelia, UNAM."
+  },
+  {
+   "nombre": "Alejandra Villaseñor Villanueva",
+   "foto": "",
+   "estado": "anterior",
+   "rol_es": "Ex-integrante (egreso feb 2020) · Lic. en Ecología",
+   "rol_en": "Former member (grad Feb 2020) · BSc in Ecology",
+   "sni": "",
+   "etiquetas_es": [
+    "Egreso 2020",
+    "Encinos · Quercus",
+    "Ecofisiología"
+   ],
+   "etiquetas_en": [
+    "Class of 2020",
+    "Oaks · Quercus",
+    "Ecophysiology"
+   ],
+   "semblanza_es": "Egresada de la Licenciatura en Ecología por la ENES Unidad Morelia de la UNAM (febrero de 2020), con enfoque en ecofisiología vegetal y resistencia a la sequía en especies del género Quercus en México.",
+   "semblanza_en": "BSc in Ecology graduate from ENES Morelia, UNAM (February 2020), focused on plant ecophysiology and drought resistance across Mexican Quercus species.",
+   "trayectoria_es": "Realizó su tesis de licenciatura sobre resistencia a la sequía en distintas especies de árboles del género Quercus en México, dirigida por el Dr. Fernando Pineda-García.",
+   "trayectoria_en": "Completed her undergraduate thesis on drought resistance across Mexican Quercus tree species under the supervision of Dr. Fernando Pineda-García.",
+   "correo": "",
+   "publicaciones": [],
+   "enlaces": [],
+   "rol_pt": "Ex-integrante (formatura em fev. 2020) · Graduação em Ecologia",
+   "etiquetas_pt": [
+    "Formatura 2020",
+    "Carvalhos · Quercus",
+    "Ecofisiologia"
+   ],
+   "semblanza_pt": "Formada em Ecologia pela ENES Unidade Morelia da UNAM (fevereiro de 2020), com foco em ecofisiologia vegetal e resistência à seca em espécies do gênero Quercus no México.",
+   "trayectoria_pt": "Realizou sua monografia de graduação sobre resistência à seca em diferentes espécies de árvores do gênero Quercus no México, orientada pelo Dr. Fernando Pineda-García.",
+   "rol_fr": "Ancienne membre (diplômée en févr. 2020) · Licence en écologie",
+   "etiquetas_fr": [
+    "Diplômée 2020",
+    "Chênes · Quercus",
+    "Écophysiologie"
+   ],
+   "semblanza_fr": "Diplômée de la licence en écologie de l’ENES Unidad Morelia de l’UNAM (février 2020), spécialisée en écophysiologie végétale et en résistance à la sécheresse des espèces du genre Quercus au Mexique.",
+   "trayectoria_fr": "A réalisé son mémoire de licence sur la résistance à la sécheresse de différentes espèces d’arbres du genre Quercus au Mexique, sous la direction du Dr Fernando Pineda-García."
+  },
+  {
+   "nombre": "Ada Jocabeth",
+   "foto": "",
+   "estado": "anterior",
+   "rol_es": "Ex-integrante (2020–2023) · Lic. en Ecología",
+   "rol_en": "Former member (2020–2023) · BSc in Ecology",
+   "sni": "",
+   "etiquetas_es": [
+    "2020–2023",
+    "Santa Rosa de Lima",
+    "Hidráulica"
+   ],
+   "etiquetas_en": [
+    "2020–2023",
+    "Santa Rosa Range",
+    "Hydraulics"
+   ],
+   "semblanza_es": "En el laboratorio (2020–2023) investigó cómo el efecto de ladera norte y sur en la Sierra de Santa Rosa de Lima, Guanajuato, moldea los atributos funcionales y la arquitectura hidráulica de distintas especies de encinos (Quercus).",
+   "semblanza_en": "During her time in the lab (2020–2023), she investigated how north- versus south-facing slope aspect in the Sierra de Santa Rosa de Lima, Guanajuato, shapes functional traits and hydraulic architecture across oak (Quercus) species.",
+   "trayectoria_es": "Parte de la Licenciatura en Ecología (2020–2023) en líneas sobre topografía y arquitectura hidráulica en encinos.",
+   "trayectoria_en": "Undergraduate researcher in Ecology (2020–2023) studying slope aspect and hydraulic architecture in oaks.",
+   "correo": "",
+   "publicaciones": [],
+   "enlaces": [],
+   "rol_pt": "Ex-integrante (2020–2023) · Graduação em Ecologia",
+   "etiquetas_pt": [
+    "2020–2023",
+    "Santa Rosa de Lima",
+    "Hidráulica"
+   ],
+   "semblanza_pt": "No laboratório (2020–2023), investigou como o efeito das encostas norte e sul na Sierra de Santa Rosa de Lima, Guanajuato, molda os atributos funcionais e a arquitetura hidráulica de diferentes espécies de carvalhos (Quercus).",
+   "trayectoria_pt": "Parte da Graduação em Ecologia (2020–2023) em linhas sobre topografia e arquitetura hidráulica em carvalhos.",
+   "rol_fr": "Ancien membre (2020–2023) · Licence en écologie",
+   "etiquetas_fr": [
+    "2020–2023",
+    "Santa Rosa de Lima",
+    "Hydraulique"
+   ],
+   "semblanza_fr": "Au laboratoire (2020–2023), a étudié comment l’exposition nord ou sud des versants de la Sierra de Santa Rosa de Lima, Guanajuato, façonne les traits fonctionnels et l’architecture hydraulique de différentes espèces de chênes (Quercus).",
+   "trayectoria_fr": "Membre de la licence en écologie (2020–2023) sur des axes liant topographie et architecture hydraulique des chênes."
+  },
+  {
+   "nombre": "Alejandro López-Mendoza",
+   "foto": "",
+   "estado": "anterior",
+   "rol_es": "Ex-integrante · Maestro en Ciencias Biológicas",
+   "rol_en": "Former member · MSc Biological Sciences",
+   "sni": "",
+   "etiquetas_es": [
+    "UMSNH",
+    "Carbono y paisaje",
+    "Encinos · Quercus"
+   ],
+   "etiquetas_en": [
+    "UMSNH",
+    "Carbon & landscape",
+    "Oaks · Quercus"
+   ],
+   "semblanza_es": "Investigador egresado del Programa Institucional de Maestría en Ciencias Biológicas de la UMSNH, enfocado en ecología funcional, conectividad del paisaje y almacenes de carbono en bosques de encino semiáridos del centro de México.",
+   "semblanza_en": "MSc graduate from UMSNH specialized in functional ecology, landscape connectivity, and carbon stocks in semi-arid oak forests of central Mexico.",
+   "trayectoria_es": "Realizó su posgrado en la Facultad de Biología de la Universidad Michoacana de San Nicolás de Hidalgo (UMSNH). En julio de 2024 publicó su tesis sobre almacenes de carbono y orientación de ladera en un bosque manejado de encino en la Sierra de Santa Rosa de Lima, Guanajuato.",
+   "trayectoria_en": "Completed his MSc at Facultad de Biología, UMSNH. In July 2024 he published his thesis on carbon stocks and slope aspect in a managed oak forest in the Sierra de Santa Rosa de Lima, Guanajuato.",
+   "correo": "",
+   "publicaciones": [],
+   "enlaces": [
+    {
+     "nombre": "ORCID",
+     "url": "https://orcid.org/0009-0005-4550-9040"
+    }
+   ],
+   "rol_pt": "Ex-integrante · Mestre em Ciências Biológicas",
+   "etiquetas_pt": [
+    "UMSNH",
+    "Carbono e paisagem",
+    "Carvalhos · Quercus"
+   ],
+   "semblanza_pt": "Pesquisador formado no Programa Institucional de Mestrado em Ciências Biológicas da UMSNH, com foco em ecologia funcional, conectividade da paisagem e estoques de carbono em florestas semiáridas de carvalho do centro do México.",
+   "trayectoria_pt": "Fez sua pós-graduação na Faculdade de Biologia da Universidad Michoacana de San Nicolás de Hidalgo (UMSNH). Em julho de 2024 publicou sua dissertação sobre estoques de carbono e orientação da encosta em uma floresta de carvalho manejada na Sierra de Santa Rosa de Lima, Guanajuato.",
+   "rol_fr": "Ancien membre · Master en sciences biologiques",
+   "etiquetas_fr": [
+    "UMSNH",
+    "Carbone et paysage",
+    "Chênes · Quercus"
+   ],
+   "semblanza_fr": "Chercheur diplômé du programme institutionnel de master en sciences biologiques de l’UMSNH, spécialisé en écologie fonctionnelle, connectivité du paysage et stocks de carbone dans les chênaies semi-arides du centre du Mexique.",
+   "trayectoria_fr": "A effectué son master à la faculté de biologie de l’Universidad Michoacana de San Nicolás de Hidalgo (UMSNH). En juillet 2024, il a publié son mémoire sur les stocks de carbone et l’exposition des versants dans une chênaie aménagée de la Sierra de Santa Rosa de Lima, Guanajuato."
+  }
+ ],
+ "divulgacion": [
+  {
+   "tipo": "article",
+   "fecha": "Ago 2026",
+   "lugar": "Revista Saber Más · Núm. 88 (UMSNH)",
+   "foto": "fotos/divulgacion-1.webp",
+   "url": "https://sabermas.umich.mx/por-que-algunos-arboles-tiran-sus-hojas-y-otros-no/",
+   "titulo_es": "¿Por qué algunos árboles tiran sus hojas y otros no?",
+   "titulo_en": "Why do some trees shed their leaves and others don’t?",
+   "texto_es": "Artículo de divulgación escrito por Hilda Sánchez-Sosa y Fernando Pineda-García en la sección Entérate de Saber Más (UMSNH) sobre fenología foliar: árboles caducifolios, perennifolios y brevideciduos.",
+   "texto_en": "Science outreach article by Hilda Sánchez-Sosa and Fernando Pineda-García in Saber Más (Issue 88, UMSNH) exploring leaf phenology across deciduous, evergreen, and brevideciduous trees.",
+   "titulo_pt": "Por que algumas árvores perdem as folhas e outras não?",
+   "texto_pt": "Artigo de divulgação escrito por Hilda Sánchez-Sosa e Fernando Pineda-García na seção Entérate da revista Saber Más (UMSNH) sobre fenologia foliar: árvores decíduas, perenifólias e brevidecíduas.",
+   "titulo_fr": "Pourquoi certains arbres perdent-ils leurs feuilles et d’autres non ?",
+   "texto_fr": "Article de vulgarisation écrit par Hilda Sánchez-Sosa et Fernando Pineda-García dans la rubrique Entérate de la revue Saber Más (UMSNH) sur la phénologie foliaire : arbres caducifoliés, sempervirents et brévidécidus."
+  },
+  {
+   "tipo": "fair",
+   "fecha": "Mayo 2025",
+   "lugar": "UNAM Campus Morelia",
+   "foto": "fotos/divulgacion-2.webp",
+   "url": "",
+   "titulo_es": "Feria Infantil y Juvenil de Ciencias y Artes",
+   "titulo_en": "Children’s and Youth Science & Arts Fair",
+   "texto_es": "Participación en la Feria Infantil y Juvenil de Ciencias y Artes organizada por la UNAM Campus Morelia en mayo de 2025, acercando la ecología funcional y el agua en las plantas a público infantil y juvenil.",
+   "texto_en": "Lab participation in the May 2025 Children’s and Youth Science & Arts Fair organized by UNAM Campus Morelia, sharing functional ecology and plant hydraulics with young audiences.",
+   "titulo_pt": "Feira Infantil e Juvenil de Ciências e Artes",
+   "texto_pt": "Participação na Feira Infantil e Juvenil de Ciências e Artes organizada pela UNAM Campus Morelia em maio de 2025, aproximando a ecologia funcional e a água nas plantas do público infantil e juvenil.",
+   "titulo_fr": "Foire des sciences et des arts pour enfants et jeunes",
+   "texto_fr": "Participation à la foire des sciences et des arts pour enfants et jeunes organisée par l’UNAM Campus Morelia en mai 2025, pour faire découvrir l’écologie fonctionnelle et l’eau chez les plantes."
+  },
+  {
+   "tipo": "fair",
+   "fecha": "Enero 2025",
+   "lugar": "Centro Cultural Universitario · UNAM Morelia",
+   "foto": "fotos/divulgacion-3.webp",
+   "url": "",
+   "titulo_es": "Feria Vocacional UNAM Morelia",
+   "titulo_en": "UNAM Morelia Vocational Fair",
+   "texto_es": "Participación en la feria vocacional llevada a cabo en enero de 2025 en el Centro Cultural Universitario de la UNAM Morelia, platicando con estudiantes sobre ecología y biología vegetal.",
+   "texto_en": "Participation in the January 2025 vocational fair at UNAM Morelia’s Centro Cultural Universitario, talking with students about ecology and plant biology.",
+   "titulo_pt": "Feira Vocacional UNAM Morelia",
+   "texto_pt": "Participação na feira vocacional realizada em janeiro de 2025 no Centro Cultural Universitário da UNAM Morelia, conversando com estudantes sobre ecologia e biologia vegetal.",
+   "titulo_fr": "Salon d’orientation UNAM Morelia",
+   "texto_fr": "Participation au salon d’orientation tenu en janvier 2025 au Centre culturel universitaire de l’UNAM Morelia, en échangeant avec des étudiants sur l’écologie et la biologie végétale."
+  },
+  {
+   "tipo": "fair",
+   "fecha": "2023",
+   "lugar": "ENES · UNAM Campus Morelia",
+   "foto": "",
+   "url": "",
+   "titulo_es": "Feria Infantil de la Ciencia y las Humanidades",
+   "titulo_en": "Children’s Science & Humanities Fair",
+   "texto_es": "Participación en la Feria Infantil de la Ciencia y las Humanidades (2023) y en las ferias de la ciencia y humanidades organizadas en la ENES, UNAM Campus Morelia.",
+   "texto_en": "Participation in the 2023 Children’s Science & Humanities Fair and the broader science and humanities fairs at ENES, UNAM Campus Morelia.",
+   "ilustracion": "infantil",
+   "titulo_pt": "Feira Infantil da Ciência e das Humanidades",
+   "texto_pt": "Participação na Feira Infantil da Ciência e das Humanidades (2023) e nas feiras de ciências e humanidades organizadas na ENES, UNAM Campus Morelia.",
+   "titulo_fr": "Foire des sciences et des humanités pour enfants",
+   "texto_fr": "Participation à la foire des sciences et des humanités pour enfants (2023) et aux foires organisées à l’ENES, UNAM Campus Morelia."
+  },
+  {
+   "tipo": "fair",
+   "fecha": "Recurrente",
+   "lugar": "Morelia · UMSNH",
+   "foto": "",
+   "url": "",
+   "titulo_es": "Tianguis de la Ciencia",
+   "titulo_en": "Tianguis de la Ciencia",
+   "texto_es": "Presencia en el Tianguis de la Ciencia organizado por la Universidad Michoacana de San Nicolás de Hidalgo, compartiendo cómo funcionan las plantas, el xilema y los ecosistemas de México.",
+   "texto_en": "Participation at Tianguis de la Ciencia, organized by UMSNH, sharing how plants, xylem, and Mexico’s ecosystems work in an open community setting.",
+   "ilustracion": "tianguis",
+   "titulo_pt": "Feira de rua da Ciência",
+   "texto_pt": "Presença no Tianguis de la Ciencia, organizado pela Universidad Michoacana de San Nicolás de Hidalgo, compartilhando como funcionam as plantas, o xilema e os ecossistemas do México.",
+   "titulo_fr": "Marché des sciences",
+   "texto_fr": "Présence au Tianguis de la Ciencia organisé par l’Universidad Michoacana de San Nicolás de Hidalgo, pour partager le fonctionnement des plantes, du xylème et des écosystèmes du Mexique."
+  }
+ ],
+ "seminarios": [],
+ "lecturas_explora": [
+  {
+   "nivel": "imprescindible",
+   "anio": "2012",
+   "revista": "Nature",
+   "referencia": "Choat B, et al. Global convergence in the vulnerability of forests to drought. 491: 752–755.",
+   "url": "https://doi.org/10.1038/nature11688",
+   "nota_es": "Márgenes de seguridad hidráulica a escala global.",
+   "nota_en": "Hydraulic safety margins worldwide.",
+   "nota_pt": "Margens de segurança hidráulica em escala global.",
+   "nota_fr": "Les marges de sécurité hydraulique à l’échelle mondiale."
+  },
+  {
+   "nivel": "imprescindible",
+   "anio": "2004",
+   "revista": "Nature",
+   "referencia": "Wright IJ, et al. The worldwide leaf economics spectrum. 428: 821–827.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15103368/",
+   "nota_es": "Qué significa que una hoja sea «cara» o «barata».",
+   "nota_en": "What a “costly” or “cheap” leaf means.",
+   "nota_pt": "O que significa uma folha ser «cara» ou «barata».",
+   "nota_fr": "Ce que signifie une feuille « chère » ou « bon marché »."
+  },
+  {
+   "nivel": "imprescindible",
+   "anio": "2009",
+   "revista": "Ecology Letters",
+   "referencia": "Chave J, et al. Towards a worldwide wood economics spectrum. 12: 351–366.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19243406/",
+   "nota_es": "El espectro económico de la madera.",
+   "nota_en": "The wood economics spectrum.",
+   "nota_pt": "O espectro econômico da madeira.",
+   "nota_fr": "Le spectre économique du bois."
+  },
+  {
+   "nivel": "imprescindible",
+   "anio": "2006",
+   "revista": "American Journal of Botany",
+   "referencia": "Sperry JS, Hacke UG, Pittermann J. Size and function in conifer tracheids and angiosperm vessels. 93: 1490–1500.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21642096/",
+   "nota_es": "Por qué importa el tamaño del conducto.",
+   "nota_en": "Why conduit size matters.",
+   "nota_pt": "Por que o tamanho do conduto importa.",
+   "nota_fr": "Pourquoi la taille des conduits compte."
+  },
+  {
+   "nivel": "profundizar",
+   "anio": "2016",
+   "revista": "New Phytologist",
+   "referencia": "Gleason SM, et al. Weak tradeoff between xylem safety and xylem-specific hydraulic efficiency across the world’s woody plant species. 209: 123–136.",
+   "url": "https://doi.org/10.1111/nph.13646",
+   "nota_es": "Matiza la idea de seguridad contra eficiencia.",
+   "nota_en": "Nuances the safety-versus-efficiency idea.",
+   "nota_pt": "Matiza a ideia de segurança versus eficiência.",
+   "nota_fr": "Nuance l’idée d’un compromis entre sécurité et efficacité."
+  },
+  {
+   "nivel": "profundizar",
+   "anio": "2013",
+   "revista": "Tree Physiology",
+   "referencia": "Urli M, et al. Xylem embolism threshold for catastrophic hydraulic failure in angiosperm trees. 33: 672–683.",
+   "url": "https://doi.org/10.1093/treephys/tpt030",
+   "nota_es": "El origen del umbral cercano al 88 %.",
+   "nota_en": "Where the ~88 % threshold comes from.",
+   "nota_pt": "A origem do limiar próximo a 88 %.",
+   "nota_fr": "L’origine du seuil proche de 88 %."
+  },
+  {
+   "nivel": "profundizar",
+   "anio": "2013",
+   "revista": "Journal of Experimental Botany",
+   "referencia": "Cochard H, et al. Methods for measuring plant vulnerability to cavitation: a critical review. 64: 4779–4791.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23888067/",
+   "nota_es": "Antes de medir una curva real.",
+   "nota_en": "Read before measuring a real curve.",
+   "nota_pt": "Antes de medir uma curva real.",
+   "nota_fr": "Avant de mesurer une vraie courbe."
+  },
+  {
+   "nivel": "profundizar",
+   "anio": "2010",
+   "revista": "Ecology Letters",
+   "referencia": "Baraloto C, et al. Decoupled leaf and stem economics in rain forest trees. 13: 1338–1347.",
+   "url": "https://doi.org/10.1111/j.1461-0248.2010.01517.x",
+   "nota_es": "Hoja y tallo como ejes independientes.",
+   "nota_en": "Leaf and stem as independent axes.",
+   "nota_pt": "Folha e caule como eixos independentes.",
+   "nota_fr": "Feuille et tige comme axes indépendants."
+  }
+ ],
+ "oportunidades": {
+  "abiertas": true,
+  "modalidades_es": [
+   "tesis",
+   "servicio social",
+   "estancias académicas cortas"
+  ],
+  "modalidades_en": [
+   "thesis",
+   "social service",
+   "short research stays"
+  ],
+  "intro_es": "Aprende a leer cómo una planta vive con poca agua. Revisa los proyectos y, con base en ellos, platicamos qué harías.",
+  "intro_en": "Learn to read how a plant lives with little water. Look at the projects and we will talk about what you would do.",
+  "actividades": [
+   {
+    "titulo_es": "Mirar un árbol por dentro",
+    "titulo_en": "See inside a tree",
+    "texto_es": "Haces cortes histológicos y observas al microscopio los vasos y fibras con los que una planta mueve agua y se sostiene.",
+    "texto_en": "You make histological sections and look under the microscope at the vessels and fibres a plant uses to move water and hold itself up.",
+    "titulo_pt": "Olhar uma árvore por dentro",
+    "texto_pt": "Você faz cortes histológicos e observa ao microscópio os vasos e fibras com os quais uma planta move água e se sustenta.",
+    "titulo_fr": "Voir l’intérieur d’un arbre",
+    "texto_fr": "Vous réalisez des coupes histologiques et observez au microscope les vaisseaux et les fibres avec lesquels une plante transporte l’eau et se soutient."
+   },
+   {
+    "titulo_es": "Medir un árbol vivo",
+    "titulo_en": "Measure a living tree",
+    "texto_es": "Registras variables estructurales, como altura y diámetro, para entender cómo construye su cuerpo.",
+    "texto_en": "You record structural traits, such as height and diameter, to understand how it builds its body.",
+    "titulo_pt": "Medir uma árvore viva",
+    "texto_pt": "Você registra variáveis estruturais, como altura e diâmetro, para entender como ela constrói seu corpo.",
+    "titulo_fr": "Mesurer un arbre vivant",
+    "texto_fr": "Vous relevez des variables structurales, comme la hauteur et le diamètre, pour comprendre comment il construit son corps."
+   },
+   {
+    "titulo_es": "Salir al campo",
+    "titulo_en": "Head into the field",
+    "texto_es": "Encinares, bosque tropical seco y manglar: los lugares donde las plantas enfrentan la falta de agua.",
+    "texto_en": "Oak woodland, tropical dry forest and mangrove: where plants face water shortage.",
+    "titulo_pt": "Ir a campo",
+    "texto_pt": "Bosques de carvalho, floresta tropical seca e manguezal: os lugares onde as plantas enfrentam a falta de água.",
+    "titulo_fr": "Partir sur le terrain",
+    "texto_fr": "Chênaies, forêt tropicale sèche et mangrove : les lieux où les plantes affrontent le manque d’eau."
+   },
+   {
+    "titulo_es": "Leer una hoja",
+    "titulo_en": "Read a leaf",
+    "texto_es": "Escaneas hojas y mides su área; con su masa seca calculas cuánto invierte la planta por cada centímetro que capta luz.",
+    "texto_en": "You scan leaves and measure their area; with dry mass you work out how much the plant invests in each light-catching centimetre.",
+    "titulo_pt": "Ler uma folha",
+    "texto_pt": "Você escaneia folhas e mede sua área; com a massa seca, calcula quanto a planta investe em cada centímetro que capta luz.",
+    "titulo_fr": "Lire une feuille",
+    "texto_fr": "Vous scannez des feuilles et mesurez leur surface ; avec leur masse sèche, vous calculez ce que la plante investit par centimètre qui capte la lumière."
+   },
+   {
+    "titulo_es": "Hacer hablar a los datos",
+    "titulo_en": "Make data talk",
+    "texto_es": "Escribes código y usas estadística para saber qué cambia, cuánto y con qué incertidumbre.",
+    "texto_en": "You write code and use statistics to find what changes, by how much and with what uncertainty.",
+    "titulo_pt": "Fazer os dados falarem",
+    "texto_pt": "Você escreve código e usa estatística para saber o que muda, quanto e com que incerteza.",
+    "titulo_fr": "Faire parler les données",
+    "texto_fr": "Vous écrivez du code et utilisez les statistiques pour savoir ce qui change, de combien et avec quelle incertitude."
+   },
+   {
+    "titulo_es": "Poner a punto una técnica",
+    "titulo_en": "Fine-tune a technique",
+    "texto_es": "Montas métodos de laboratorio: pruebas, corriges y repites hasta que midan bien.",
+    "texto_en": "You set up laboratory methods: test, fix and repeat until they measure well.",
+    "titulo_pt": "Ajustar uma técnica",
+    "texto_pt": "Você monta métodos de laboratório: testa, corrige e repete até que meçam bem.",
+    "titulo_fr": "Mettre au point une technique",
+    "texto_fr": "Vous montez des méthodes de laboratoire : tester, corriger et répéter jusqu’à ce qu’elles mesurent juste."
+   }
+  ],
+  "modalidades_pt": [
+   "teses",
+   "serviço social",
+   "estágios acadêmicos curtos"
+  ],
+  "intro_pt": "Aprenda a ler como uma planta vive com pouca água. Veja os projetos e, a partir deles, conversamos sobre o que você faria.",
+  "modalidades_fr": [
+   "des thèses",
+   "le service social",
+   "de courts séjours académiques"
+  ],
+  "intro_fr": "Apprenez à lire comment une plante vit avec peu d’eau. Regardez les projets et, à partir d’eux, nous discuterons de ce que vous feriez."
+ },
+ "noticias": [
+  {
+   "fecha": "2026-08-01",
+   "tipo": "publicacion",
+   "foto": "fotos/divulgacion-1.webp",
+   "url": "https://sabermas.umich.mx/por-que-algunos-arboles-tiran-sus-hojas-y-otros-no/",
+   "titulo_es": "¿Por qué algunos árboles tiran sus hojas y otros no?",
+   "texto_es": "Hilda Sánchez-Sosa y Fernando Pineda-García publican en Saber Más (UMSNH, núm. 88).",
+   "titulo_en": "Why do some trees shed their leaves and others don’t?",
+   "texto_en": "Hilda Sánchez-Sosa and Fernando Pineda-García publish in Saber Más (UMSNH, no. 88).",
+   "titulo_pt": "Por que algumas árvores perdem as folhas e outras não?",
+   "texto_pt": "Hilda Sánchez-Sosa e Fernando Pineda-García publicam na revista Saber Más (UMSNH, n.º 88).",
+   "titulo_fr": "Pourquoi certains arbres perdent-ils leurs feuilles et d’autres non ?",
+   "texto_fr": "Hilda Sánchez-Sosa et Fernando Pineda-García publient dans Saber Más (UMSNH, n° 88)."
+  },
+  {
+   "fecha": "2026-05-01",
+   "tipo": "congreso",
+   "foto": "fotos/grc-2026-charla.webp",
+   "url": "https://www.grc.org/salt-and-water-stress-in-plants-conference/2026/",
+   "titulo_es": "Mangle negro en la Gordon Research Conference",
+   "texto_es": "Emiliano García Hernández presentó la charla «Hydraulic and Functional Trait Integration of Black Mangrove» en «Salt and Water Stress in Plants», Les Diablerets, Suiza.",
+   "titulo_en": "Black mangrove at the Gordon Research Conference",
+   "texto_en": "Emiliano García Hernández gave the talk “Hydraulic and Functional Trait Integration of Black Mangrove” at “Salt and Water Stress in Plants”, Les Diablerets, Switzerland.",
+   "titulo_pt": "Mangue-preto na Gordon Research Conference",
+   "texto_pt": "Emiliano García Hernández apresentou a palestra “Hydraulic and Functional Trait Integration of Black Mangrove” em “Salt and Water Stress in Plants”, Les Diablerets, Suíça.",
+   "titulo_fr": "Le palétuvier noir à la Gordon Research Conference",
+   "texto_fr": "Emiliano García Hernández a présenté l’exposé « Hydraulic and Functional Trait Integration of Black Mangrove » à « Salt and Water Stress in Plants », aux Diablerets, en Suisse.",
+   "foto2": "fotos/grc-2026-sala.webp"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "app",
+   "foto": "",
+   "foto2": "",
+   "url": "https://lnkd.in/p/eWN9Wg3F",
+   "titulo_es": "Sale Maai Vision",
+   "texto_es": "Emiliano García Hernández publica su herramienta Maai Vision.",
+   "titulo_en": "Maai Vision is out",
+   "texto_en": "Emiliano García Hernández releases his tool, Maai Vision.",
+   "titulo_pt": "Lançamento do Maai Vision",
+   "texto_pt": "Emiliano García Hernández publica a sua ferramenta Maai Vision.",
+   "titulo_fr": "Maai Vision est disponible",
+   "texto_fr": "Emiliano García Hernández publie son outil Maai Vision."
+  },
+  {
+   "fecha": "2026-11-25",
+   "tipo": "curso",
+   "foto": "",
+   "foto2": "",
+   "url": "http://www.iawa-website1.org/en/Meeting/Future_Meetings/article_324.shtml",
+   "titulo_es": "Curso de campo en anatomía funcional del xilema",
+   "texto_es": "Hilda Sánchez Sosa y Sebastián Vargas Rumbo asistieron a la primera edición del curso del Sherwin Carlquist Charitable Trust (Jalisco, 25 de noviembre al 4 de diciembre).",
+   "titulo_en": "Field course in functional xylem biology",
+   "texto_en": "Hilda Sánchez Sosa and Sebastián Vargas Rumbo attended the inaugural Sherwin Carlquist Charitable Trust course (Jalisco, 25 November to 4 December).",
+   "titulo_pt": "Curso de campo em anatomia funcional do xilema",
+   "texto_pt": "Hilda Sánchez Sosa e Sebastián Vargas Rumbo participaram da primeira edição do curso do Sherwin Carlquist Charitable Trust (Jalisco, 25 de novembro a 4 de dezembro).",
+   "titulo_fr": "Stage de terrain en anatomie fonctionnelle du xylème",
+   "texto_fr": "Hilda Sánchez Sosa et Sebastián Vargas Rumbo ont suivi la première édition du stage du Sherwin Carlquist Charitable Trust (Jalisco, du 25 novembre au 4 décembre)."
+  },
+  {
+   "fecha": "2026-10-18",
+   "tipo": "congreso",
+   "foto": "",
+   "foto2": "",
+   "url": "",
+   "titulo_es": "Cartel en el Congreso Mexicano de Ecología",
+   "texto_es": "Hilda Sánchez Sosa presentó un cartel de su trabajo en el X Congreso Mexicano de Ecología y I Congreso de la Red Latinoamericana de Ecología, en Puebla.",
+   "titulo_en": "Poster at the Mexican Congress of Ecology",
+   "texto_en": "Hilda Sánchez Sosa presented a poster on her work at the 10th Mexican Congress of Ecology and 1st Congress of the Latin American Ecology Network, in Puebla.",
+   "titulo_pt": "Pôster no Congresso Mexicano de Ecologia",
+   "texto_pt": "Hilda Sánchez Sosa apresentou um pôster sobre o seu trabalho no X Congresso Mexicano de Ecologia e I Congresso da Rede Latino-Americana de Ecologia, em Puebla.",
+   "titulo_fr": "Poster au Congrès mexicain d’écologie",
+   "texto_fr": "Hilda Sánchez Sosa a présenté un poster sur ses travaux au 10e Congrès mexicain d’écologie et 1er Congrès du Réseau latino-américain d’écologie, à Puebla."
+  }
+ ]
+}

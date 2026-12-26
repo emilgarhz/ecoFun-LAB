@@ -1,0 +1,219 @@
+# Formularios del editor (https://app.pagescms.org)
+media:
+  input: fotos
+  output: fotos
+content:
+  - name: sitio
+    label: Contenido del sitio
+    type: file
+    path: contenido.json
+    format: json
+    fields:
+      - name: general
+        label: "Portada y contacto"
+        type: object
+        fields:
+          - { name: foto_portada, label: "Foto de fondo de Únete", type: image }
+          - { name: titular_es, label: "Titular (español)", type: string }
+          - { name: titular_en, label: "Titular (inglés)", type: string }
+          - { name: titular_pt, label: "Titular (portugués)", type: string }
+          - { name: titular_fr, label: "Titular (francés)", type: string }
+          - { name: intro_es, label: "Introducción (español)", type: text }
+          - { name: intro_en, label: "Introducción (inglés)", type: text }
+          - { name: intro_pt, label: "Introducción (portugués)", type: text }
+          - { name: intro_fr, label: "Introducción (francés)", type: text }
+          - { name: unete_es, label: "Texto de Únete (español)", type: text }
+          - { name: unete_en, label: "Texto de Únete (inglés)", type: text }
+          - { name: unete_pt, label: "Texto de Únete (portugués)", type: text }
+          - { name: unete_fr, label: "Texto de Únete (francés)", type: text }
+          - { name: ideas_es, label: "Invitación a proponer temas (español)", type: text }
+          - { name: ideas_en, label: "Invitación a proponer temas (inglés)", type: text }
+          - { name: ideas_pt, label: "Invitación a proponer temas (portugués)", type: text }
+          - { name: ideas_fr, label: "Invitación a proponer temas (francés)", type: text }
+          - { name: correo, label: "Correo", type: string }
+          - { name: telefono, label: "Teléfono", type: string }
+          - { name: direccion, label: "Dirección", type: string }
+      - name: equipo
+        label: "Equipo"
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: "Nombre", type: string }
+          - { name: foto, label: "Foto", type: image }
+          - { name: estado, label: "Estado", type: select, options: { values: [activo, anterior] } }
+          - { name: rol_es, label: "Rol (español)", type: string }
+          - { name: rol_en, label: "Rol (inglés)", type: string }
+          - { name: rol_pt, label: "Rol (portugués)", type: string }
+          - { name: rol_fr, label: "Rol (francés)", type: string }
+          - { name: sni, label: "Nivel SNI (vacío si no aplica)", type: string }
+          - { name: etiquetas_es, label: "Etiquetas (español)", type: string, list: true }
+          - { name: etiquetas_en, label: "Etiquetas (inglés)", type: string, list: true }
+          - { name: etiquetas_pt, label: "Etiquetas (portugués)", type: string, list: true }
+          - { name: etiquetas_fr, label: "Etiquetas (francés)", type: string, list: true }
+          - { name: semblanza_es, label: "Semblanza (español)", type: text }
+          - { name: semblanza_en, label: "Semblanza (inglés)", type: text }
+          - { name: semblanza_pt, label: "Semblanza (portugués)", type: text }
+          - { name: semblanza_fr, label: "Semblanza (francés)", type: text }
+          - { name: trayectoria_es, label: "Trayectoria (español)", type: text }
+          - { name: trayectoria_en, label: "Trayectoria (inglés)", type: text }
+          - { name: trayectoria_pt, label: "Trayectoria (portugués)", type: text }
+          - { name: trayectoria_fr, label: "Trayectoria (francés)", type: text }
+          - { name: correo, label: "Correo", type: string }
+          - { name: hobbies_es, label: "Fuera del laboratorio (español)", type: string }
+          - { name: hobbies_en, label: "Fuera del laboratorio (inglés)", type: string }
+          - { name: hobbies_pt, label: "Fuera del laboratorio (portugués)", type: string }
+          - { name: hobbies_fr, label: "Fuera del laboratorio (francés)", type: string }
+          - name: publicaciones
+            label: "Publicaciones destacadas (máx. 3)"
+            type: object
+            list: true
+            fields:
+              - { name: anio, label: "Año", type: string }
+              - { name: titulo, label: "Título", type: string }
+              - { name: revista, label: "Revista", type: string }
+              - { name: autores, label: "Autores", type: string }
+          - name: enlaces
+            label: "Enlaces"
+            type: object
+            list: true
+            fields:
+              - { name: nombre, label: "Nombre", type: string }
+              - { name: url, label: "Dirección web", type: string }
+      - name: proyectos
+        label: "Proyectos"
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "Clave interna (no cambiar)", type: string }
+          - { name: corto_es, label: "Nombre corto (español)", type: string }
+          - { name: corto_en, label: "Nombre corto (inglés)", type: string }
+          - { name: corto_pt, label: "Nombre corto (portugués)", type: string }
+          - { name: corto_fr, label: "Nombre corto (francés)", type: string }
+          - { name: foto, label: "Foto", type: image }
+          - { name: etiqueta_es, label: "Etiqueta (español)", type: string }
+          - { name: etiqueta_en, label: "Etiqueta (inglés)", type: string }
+          - { name: etiqueta_pt, label: "Etiqueta (portugués)", type: string }
+          - { name: etiqueta_fr, label: "Etiqueta (francés)", type: string }
+          - { name: titulo_es, label: "Título (español)", type: string }
+          - { name: titulo_en, label: "Título (inglés)", type: string }
+          - { name: titulo_pt, label: "Título (portugués)", type: string }
+          - { name: titulo_fr, label: "Título (francés)", type: string }
+          - { name: dato_es, label: "Dato clave (español)", type: string }
+          - { name: dato_en, label: "Dato clave (inglés)", type: string }
+          - { name: dato_pt, label: "Dato clave (portugués)", type: string }
+          - { name: dato_fr, label: "Dato clave (francés)", type: string }
+          - { name: resumen_es, label: "Resumen (español)", type: text }
+          - { name: resumen_en, label: "Resumen (inglés)", type: text }
+          - { name: resumen_pt, label: "Resumen (portugués)", type: text }
+          - { name: resumen_fr, label: "Resumen (francés)", type: text }
+          - { name: importancia_es, label: "Por qué importa (español)", type: text }
+          - { name: importancia_en, label: "Por qué importa (inglés)", type: text }
+          - { name: importancia_pt, label: "Por qué importa (portugués)", type: text }
+          - { name: importancia_fr, label: "Por qué importa (francés)", type: text }
+          - { name: detalle_es, label: "Panorama (español)", type: text }
+          - { name: detalle_en, label: "Panorama (inglés)", type: text }
+          - { name: detalle_pt, label: "Panorama (portugués)", type: text }
+          - { name: detalle_fr, label: "Panorama (francés)", type: text }
+          - name: lecturas
+            label: "Lecturas clave"
+            type: object
+            list: true
+            fields:
+              - { name: nivel, label: "Nivel", type: select, options: { values: [imprescindible, profundizar] } }
+              - { name: url, label: "Enlace al artículo", type: string }
+              - { name: anio, label: "Año", type: string }
+              - { name: revista, label: "Revista", type: string }
+              - { name: referencia, label: "Referencia", type: text }
+              - { name: nota_es, label: "Por qué leerla (español)", type: string }
+              - { name: nota_en, label: "Por qué leerla (inglés)", type: string }
+              - { name: nota_pt, label: "Por qué leerla (portugués)", type: string }
+              - { name: nota_fr, label: "Por qué leerla (francés)", type: string }
+      - name: lecturas_explora
+        label: "Lecturas de la pestaña Explora"
+        type: object
+        list: true
+        fields:
+          - { name: nivel, label: "Nivel", type: select, options: { values: [imprescindible, profundizar] } }
+          - { name: url, label: "Enlace al artículo", type: string }
+          - { name: anio, label: "Año", type: string }
+          - { name: revista, label: "Revista", type: string }
+          - { name: referencia, label: "Referencia", type: text }
+          - { name: nota_es, label: "Por qué leerla (español)", type: string }
+          - { name: nota_en, label: "Por qué leerla (inglés)", type: string }
+          - { name: nota_pt, label: "Por qué leerla (portugués)", type: string }
+          - { name: nota_fr, label: "Por qué leerla (francés)", type: string }
+      - name: noticias
+        label: "Noticias"
+        type: object
+        list: true
+        fields:
+          - { name: fecha, label: "Fecha", type: date }
+          - { name: tipo, label: "Tipo", type: select, options: { values: [publicacion, congreso, curso, app, logro] } }
+          - { name: foto, label: "Foto (opcional)", type: image }
+          - { name: foto2, label: "Segunda foto (opcional)", type: image }
+          - { name: url, label: "Enlace (opcional, empieza con https://)", type: string }
+          - { name: titulo_es, label: "Título (español)", type: string }
+          - { name: titulo_en, label: "Título (inglés)", type: string }
+          - { name: titulo_pt, label: "Título (portugués)", type: string }
+          - { name: titulo_fr, label: "Título (francés)", type: string }
+          - { name: texto_es, label: "Texto (español)", type: text }
+          - { name: texto_en, label: "Texto (inglés)", type: text }
+          - { name: texto_pt, label: "Texto (portugués)", type: text }
+          - { name: texto_fr, label: "Texto (francés)", type: text }
+      - name: divulgacion
+        label: "Divulgación"
+        type: object
+        list: true
+        fields:
+          - { name: tipo, label: "Tipo", type: select, options: { values: [article, fair, talk, workshop] } }
+          - { name: fecha, label: "Fecha", type: string }
+          - { name: lugar, label: "Lugar", type: string }
+          - { name: foto, label: "Foto", type: image }
+          - { name: ilustracion, label: "Dibujo si no hay foto", type: select, options: { values: [auto, infantil, tianguis] } }
+          - { name: url, label: "Enlace", type: string }
+          - { name: titulo_es, label: "Título (español)", type: string }
+          - { name: titulo_en, label: "Título (inglés)", type: string }
+          - { name: titulo_pt, label: "Título (portugués)", type: string }
+          - { name: titulo_fr, label: "Título (francés)", type: string }
+          - { name: texto_es, label: "Texto (español)", type: text }
+          - { name: texto_en, label: "Texto (inglés)", type: text }
+          - { name: texto_pt, label: "Texto (portugués)", type: text }
+          - { name: texto_fr, label: "Texto (francés)", type: text }
+      - name: oportunidades
+        label: "Oportunidades (dentro de Únete)"
+        type: object
+        fields:
+          - { name: abiertas, label: "¿Convocatoria abierta?", type: boolean }
+          - { name: modalidades_es, label: "Modalidades (español)", type: string, list: true }
+          - { name: modalidades_en, label: "Modalidades (inglés)", type: string, list: true }
+          - { name: modalidades_pt, label: "Modalidades (portugués)", type: string, list: true }
+          - { name: modalidades_fr, label: "Modalidades (francés)", type: string, list: true }
+          - { name: intro_es, label: "Introducción (español)", type: text }
+          - { name: intro_en, label: "Introducción (inglés)", type: text }
+          - { name: intro_pt, label: "Introducción (portugués)", type: text }
+          - { name: intro_fr, label: "Introducción (francés)", type: text }
+          - name: actividades
+            label: "Actividades"
+            type: object
+            list: true
+            fields:
+              - { name: titulo_es, label: "Título (español)", type: string }
+              - { name: titulo_en, label: "Título (inglés)", type: string }
+              - { name: titulo_pt, label: "Título (portugués)", type: string }
+              - { name: titulo_fr, label: "Título (francés)", type: string }
+              - { name: texto_es, label: "Texto (español)", type: text }
+              - { name: texto_en, label: "Texto (inglés)", type: text }
+              - { name: texto_pt, label: "Texto (portugués)", type: text }
+              - { name: texto_fr, label: "Texto (francés)", type: text }
+      - name: seminarios
+        label: "Seminarios (aparece cuando haya al menos uno)"
+        type: object
+        list: true
+        fields:
+          - { name: fecha, label: "Fecha", type: string }
+          - { name: ponente, label: "Ponente", type: string }
+          - { name: lugar, label: "Lugar", type: string }
+          - { name: titulo_es, label: "Título (español)", type: string }
+          - { name: titulo_en, label: "Título (inglés)", type: string }
+          - { name: titulo_pt, label: "Título (portugués)", type: string }
+          - { name: titulo_fr, label: "Título (francés)", type: string }

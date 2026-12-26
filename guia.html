@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Cómo editar el sitio de EcoFun</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:40px 22px;color:#181715;background:#F7F4EE}h1{color:#002B5C;font-size:2rem;line-height:1.1}h2{color:#2C513D;margin-top:34px;border-top:3px solid #C99A2E;padding-top:12px}li{margin:6px 0}code{background:#fff;padding:1px 5px;border-radius:4px}table{border-collapse:collapse;width:100%}td{border:1px solid #d8d2c4;padding:8px;vertical-align:top}@media print{body{background:#fff}}</style></head><body>
+<h1>Cómo editar el sitio de EcoFun</h1>
+<p>Se edita con formularios. No hay que tocar código.</p>
+<h2>Para cualquier integrante</h2>
+<ol><li>Pide a quien administra que te invite con tu correo. No necesitas cuenta de GitHub.</li>
+<li>Abre <a href="https://app.pagescms.org">app.pagescms.org</a> desde la invitación.</li>
+<li>Entra a <b>Contenido del sitio</b>, cambia lo que necesites y pulsa <b>Save</b>.</li>
+<li>Espera unos minutos y recarga el sitio.</li></ol>
+<table>
+<tr><td><b>Llega alguien</b></td><td>Equipo → agregar. Nombre, foto, estado <code>activo</code>. La red y el contorno de la foto se acomodan solos. Sin foto se ven sus iniciales.</td></tr>
+<tr><td><b>Alguien se va</b></td><td>Cambia su estado a <code>anterior</code>. Pasa a «Miembros anteriores».</td></tr>
+<tr><td><b>Nueva actividad</b></td><td>Divulgación → agregar. Si no subes foto, el sitio dibuja una ilustración.</td></tr>
+<tr><td><b>Abrir o cerrar convocatoria</b></td><td>Oportunidades → ¿Convocatoria abierta? Ahí también se cambian las actividades.</td></tr>
+<tr><td><b>Pasatiempos</b></td><td>Equipo → Fuera del laboratorio. Solo lo que cada persona quiera publicar.</td></tr>
+<tr><td><b>Nuevo seminario</b></td><td>Seminarios → agregar. La sección aparece en Divulgación.</td></tr>
+<tr><td><b>Nueva lectura</b></td><td>Dentro del proyecto → Lecturas clave. Nivel: imprescindible o profundizar. Verifica que exista antes de ponerla.</td></tr>
+<tr><td><b>Publicaciones</b></td><td>En cada persona, máximo 3.</td></tr>
+<tr><td><b>Cambiar correo de contacto</b></td><td>Portada y contacto → Correo.</td></tr></table>
+<p>Escribe siempre el texto en español y en inglés. Portugués y francés son opcionales: si faltan, el sitio muestra el inglés. Si cambias un texto, borra sus versiones en portugués y francés o actualízalas, para que no queden desfasadas. Fotos: JPG o WebP, de menos de 500 KB. Pide permiso antes de publicar la foto de alguien.</p>
+<h2>Publicar una noticia</h2>
+<ol><li>En app.pagescms.org abre el sitio → <b>Noticias</b> → agrega un elemento.</li><li>Pon fecha, tipo (publicación, congreso, curso, herramienta o logro), título y texto. Foto y enlace son opcionales.</li><li>Guarda. La más reciente aparece sola en la portada.</li></ol>
+<h2>Subir el sitio por primera vez (una sola vez)</h2>
+<ol><li>Crea tu cuenta en github.com y, desde el menú «+», una organización gratuita para el laboratorio.</li>
+<li>Dentro de la organización crea un repositorio <b>público</b> llamado exactamente <code>NOMBRE-DE-LA-ORGANIZACION.github.io</code>.</li>
+<li>Descomprime el zip. En el repositorio: <b>Add file → Upload files</b> y arrastra el <i>contenido</i> de la carpeta (no la carpeta) → <b>Commit changes</b>.</li>
+<li>Comprueba que se haya subido <code>.pages.yml</code>. Es un archivo oculto: en Mac se muestra con Cmd+Shift+punto.</li>
+<li>En <b>Settings → Pages</b> revisa que la fuente sea la rama <code>main</code>, carpeta raíz. La dirección será https://NOMBRE-DE-LA-ORGANIZACION.github.io</li>
+<li>Entra a app.pagescms.org con GitHub, instala la aplicación en la organización y abre el repositorio.</li></ol>
+<h2>Para quien administra</h2>
+<ol><li>Necesitas una cuenta de GitHub con permiso de escritura en el repositorio del sitio.</li>
+<li>Entra a app.pagescms.org, abre el proyecto → <b>Collaborators</b> → <b>Invite collaborator</b> y escribe los correos.</li>
+<li>Antes de invitar a todo el equipo, invítate a un segundo correo y haz un cambio de prueba.</li>
+<li>Antes de irte: agrega a otra persona como <i>Owner</i> de la organización de GitHub. Que haya siempre dos.</li></ol>
+<h2>Si algo sale mal</h2>
+<p><b>El sitio dice que no pudo leer <code>contenido.json</code>:</b> en GitHub abre el archivo → <i>History</i> y recupera la versión anterior.</p>
+<p><b>Un cambio no aparece:</b> espera unos minutos, recarga sin caché y revisa la pestaña <i>Actions</i> del repositorio.</p>
+</body></html>
